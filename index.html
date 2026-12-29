@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Portal de Datos · Sociedad de Desarrollo</title>
+
+<link rel="preload" as="style" href="./_import/style.195364d8.css">
+<link rel="stylesheet" type="text/css" href="./_import/style.195364d8.css">
+<link rel="modulepreload" href="./_observablehq/client.bff5e309.js">
+<link rel="modulepreload" href="./_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="./_observablehq/stdlib.099e91c9.js">
+<link rel="modulepreload" href="./_import/components/index.fe248205.js">
+<link rel="modulepreload" href="./_import/components/deck.2a36b192.js">
+<link rel="modulepreload" href="./_import/components/stats.26cf804d.js">
+<link rel="modulepreload" href="./_import/components/ui.0c03e468.js">
+<link rel="modulepreload" href="./_import/components/kpi.5c02f6c5.js">
+<link rel="modulepreload" href="./_import/components/bars.99dc83e0.js">
+<link rel="modulepreload" href="./_import/components/lines.525d4cc7.js">
+<link rel="modulepreload" href="./_import/components/lines-evolution.6919eb32.js">
+<link rel="modulepreload" href="./_import/components/distributions.56059407.js">
+<link rel="modulepreload" href="./_import/components/nested-circles.6f656f3e.js">
+<link rel="modulepreload" href="./_import/components/pyramid.a8a5251c.js">
+<link rel="modulepreload" href="./_import/components/cards.42a7d3e6.js">
+<link rel="modulepreload" href="./_import/components/observatorio-views.e35ed253.js">
+<link rel="modulepreload" href="./_import/components/territorial-views.cb6b3e88.js">
+<link rel="modulepreload" href="./_import/components/crossfilter-mirror.b8ede3cf.js">
+<link rel="modulepreload" href="./_import/components/ranking-explorer.24513b86.js">
+<link rel="modulepreload" href="./_import/components/embed.10ae5c43.js">
+<link rel="modulepreload" href="./_import/components/theme.5f229fee.js">
+<link rel="modulepreload" href="./_import/components/dom.515bfffe.js">
+<link rel="modulepreload" href="./_import/components/svg-core.7fbae578.js">
+<link rel="modulepreload" href="./_import/components/lines-shared.f2567c45.js">
+<link rel="modulepreload" href="./_import/components/territorial-shared.910eb4ca.js">
+<link rel="modulepreload" href="./_import/components/mirror-shared.7d6ad410.js">
+<meta name="text-scale" content="scale">
+<script>(function(){var p=new URLSearchParams(location.search);var embedded=false;try{embedded=p.get("embed")==="1"||window.self!==window.top;}catch(e){embedded=true;}if(embedded){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
+<link rel="icon" type="image/svg+xml" href="./_file/images/favicon.19554102.svg">
+<link rel="icon" type="image/png" href="./_file/images/favicon.b62af6e3.png">
+<link rel="apple-touch-icon" href="./_file/images/favicon.b62af6e3.png">
+<link rel="stylesheet" href="./_file/fonts/fonts.a1d6505b.css">
+<script type="module">
+
+import {define} from "./_observablehq/client.bff5e309.js";
+import {registerFile} from "./_observablehq/stdlib.099e91c9.js";
+
+registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798543323350,"size":7491});
+
+define({id: "15353708", inputs: ["FileAttachment","display"], outputs: ["portalHome","catalog"], body: async (FileAttachment,display) => {
+const {portalHome} = await import("./_import/components/index.fe248205.js");
+
+const catalog = await FileAttachment("./data/projects.json").json();
+
+display(
+  portalHome({
+    eyebrow: "PORTAL DE DATOS · SOCIEDAD DE DESARROLLO",
+    title: "Una ciudad,",
+    titleAccent: "muchas perspectivas.",
+    subtitle:
+      "Descubre el impacto de la Sociedad de Desarrollo en Santa Cruz de Tenerife.",
+    audience: catalog.audience,
+    sections: [
+      { id: "observatorio", title: "Observatorio socioeconómico" },
+      { id: "campanas", title: "Campañas y eventos" },
+    ],
+    projects: catalog.projects,
+  })
+);
+return {portalHome,catalog};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+
+      <div class="portal-header">
+        
+        <div class="portal-header-inner">
+          <a class="portal-brand" href="./" aria-label="Sociedad de Desarrollo · Portal de Datos" aria-current="page">
+            <img src="./_file/images/logo-sociedad-desarrollo.78630148.svg" width="520" height="80" fetchpriority="high" alt="Santa Cruz de Tenerife Ayuntamiento · Sociedad de Desarrollo">
+          </a>
+          
+        </div>
+      </div>
+    
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:15353708:--></div>
+</main>
+<footer id="observablehq-footer">
+<div>
+      <div class="portal-footer">
+        <span>Sociedad de Desarrollo de Santa Cruz de Tenerife</span>
+        <span class="portal-footer-claim"><strong>SANTACRUZ</strong> · El corazón de Tenerife</span>
+      </div>
+    </div>
+</footer>
+</div>
+</body>
+</html>

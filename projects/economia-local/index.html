@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Economía Local | Observatorio Socioeconómico | Portal de Datos · Sociedad de Desarrollo</title>
+
+<link rel="preload" as="style" href="../../_import/style.195364d8.css">
+<link rel="stylesheet" type="text/css" href="../../_import/style.195364d8.css">
+<link rel="modulepreload" href="../../_observablehq/client.bff5e309.js">
+<link rel="modulepreload" href="../../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../../_observablehq/stdlib.099e91c9.js">
+<link rel="modulepreload" href="../../_import/components/index.fe248205.js">
+<link rel="modulepreload" href="../../_import/data/economia-local/loaders.360afc74.js">
+<link rel="modulepreload" href="../../_import/components/deck.2a36b192.js">
+<link rel="modulepreload" href="../../_import/components/stats.26cf804d.js">
+<link rel="modulepreload" href="../../_import/components/ui.0c03e468.js">
+<link rel="modulepreload" href="../../_import/components/kpi.5c02f6c5.js">
+<link rel="modulepreload" href="../../_import/components/bars.99dc83e0.js">
+<link rel="modulepreload" href="../../_import/components/lines.525d4cc7.js">
+<link rel="modulepreload" href="../../_import/components/lines-evolution.6919eb32.js">
+<link rel="modulepreload" href="../../_import/components/distributions.56059407.js">
+<link rel="modulepreload" href="../../_import/components/nested-circles.6f656f3e.js">
+<link rel="modulepreload" href="../../_import/components/pyramid.a8a5251c.js">
+<link rel="modulepreload" href="../../_import/components/cards.42a7d3e6.js">
+<link rel="modulepreload" href="../../_import/components/observatorio-views.e35ed253.js">
+<link rel="modulepreload" href="../../_import/components/territorial-views.cb6b3e88.js">
+<link rel="modulepreload" href="../../_import/components/crossfilter-mirror.b8ede3cf.js">
+<link rel="modulepreload" href="../../_import/components/ranking-explorer.24513b86.js">
+<link rel="modulepreload" href="../../_import/components/embed.10ae5c43.js">
+<link rel="modulepreload" href="../../_import/components/theme.5f229fee.js">
+<link rel="modulepreload" href="../../_import/components/dom.515bfffe.js">
+<link rel="modulepreload" href="../../_import/components/svg-core.7fbae578.js">
+<link rel="modulepreload" href="../../_import/components/lines-shared.f2567c45.js">
+<link rel="modulepreload" href="../../_import/components/territorial-shared.910eb4ca.js">
+<link rel="modulepreload" href="../../_import/components/mirror-shared.7d6ad410.js">
+<meta name="text-scale" content="scale">
+<script>(function(){var p=new URLSearchParams(location.search);var embedded=false;try{embedded=p.get("embed")==="1"||window.self!==window.top;}catch(e){embedded=true;}if(embedded){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
+<link rel="icon" type="image/svg+xml" href="../../_file/images/favicon.19554102.svg">
+<link rel="icon" type="image/png" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="apple-touch-icon" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="stylesheet" href="../../_file/fonts/fonts.a1d6505b.css">
+<script type="module">
+
+import {define} from "../../_observablehq/client.bff5e309.js";
+import {registerFile} from "../../_observablehq/stdlib.099e91c9.js";
+
+registerFile("../../data/economia-local/evolution.json", {"name":"../../data/economia-local/evolution.json","mimeType":"application/json","path":"../../_file/data/economia-local/evolution.267db903.json","lastModified":1798543320427,"size":47185});
+registerFile("../../data/economia-local/latest.json", {"name":"../../data/economia-local/latest.json","mimeType":"application/json","path":"../../_file/data/economia-local/latest.b85b3d30.json","lastModified":1798543320427,"size":169795});
+registerFile("../../data/economia-local/periods.json", {"name":"../../data/economia-local/periods.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods.ca8bbdf9.json","lastModified":1798543320427,"size":16549});
+registerFile("../../data/economia-local/periods/2021-01.json", {"name":"../../data/economia-local/periods/2021-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-01.63fab25e.json","lastModified":1798543320483,"size":162662});
+registerFile("../../data/economia-local/periods/2021-02.json", {"name":"../../data/economia-local/periods/2021-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-02.7587bd77.json","lastModified":1798543320531,"size":163721});
+registerFile("../../data/economia-local/periods/2021-03.json", {"name":"../../data/economia-local/periods/2021-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-03.cf2ff523.json","lastModified":1798543320428,"size":162786});
+registerFile("../../data/economia-local/periods/2021-04.json", {"name":"../../data/economia-local/periods/2021-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-04.87c7ebc7.json","lastModified":1798543320429,"size":163680});
+registerFile("../../data/economia-local/periods/2021-05.json", {"name":"../../data/economia-local/periods/2021-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-05.5d835893.json","lastModified":1798543320532,"size":162406});
+registerFile("../../data/economia-local/periods/2021-06.json", {"name":"../../data/economia-local/periods/2021-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-06.4c330ca0.json","lastModified":1798543320428,"size":162578});
+registerFile("../../data/economia-local/periods/2021-07.json", {"name":"../../data/economia-local/periods/2021-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-07.1da224e5.json","lastModified":1798543320430,"size":162435});
+registerFile("../../data/economia-local/periods/2021-08.json", {"name":"../../data/economia-local/periods/2021-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-08.9011b86c.json","lastModified":1798543320529,"size":162528});
+registerFile("../../data/economia-local/periods/2021-09.json", {"name":"../../data/economia-local/periods/2021-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-09.8f2f17e7.json","lastModified":1798543320482,"size":162298});
+registerFile("../../data/economia-local/periods/2021-10.json", {"name":"../../data/economia-local/periods/2021-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-10.afb8846f.json","lastModified":1798543320483,"size":162302});
+registerFile("../../data/economia-local/periods/2021-11.json", {"name":"../../data/economia-local/periods/2021-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-11.b8acbf8c.json","lastModified":1798543320482,"size":162264});
+registerFile("../../data/economia-local/periods/2021-12.json", {"name":"../../data/economia-local/periods/2021-12.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-12.7185f18d.json","lastModified":1798543320529,"size":162313});
+registerFile("../../data/economia-local/periods/2021-S1.json", {"name":"../../data/economia-local/periods/2021-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-S1.1c59fa34.json","lastModified":1798543320529,"size":163981});
+registerFile("../../data/economia-local/periods/2021-S2.json", {"name":"../../data/economia-local/periods/2021-S2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-S2.a1e7ba58.json","lastModified":1798543320531,"size":162635});
+registerFile("../../data/economia-local/periods/2021-T1.json", {"name":"../../data/economia-local/periods/2021-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-T1.bc08cedc.json","lastModified":1798543320429,"size":164093});
+registerFile("../../data/economia-local/periods/2021-T2.json", {"name":"../../data/economia-local/periods/2021-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-T2.afe56247.json","lastModified":1798543320529,"size":163948});
+registerFile("../../data/economia-local/periods/2021-T3.json", {"name":"../../data/economia-local/periods/2021-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-T3.8820b9fa.json","lastModified":1798543320531,"size":162566});
+registerFile("../../data/economia-local/periods/2021-T4.json", {"name":"../../data/economia-local/periods/2021-T4.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021-T4.3912c055.json","lastModified":1798543320480,"size":162418});
+registerFile("../../data/economia-local/periods/2021.json", {"name":"../../data/economia-local/periods/2021.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2021.474550fb.json","lastModified":1798543320429,"size":164277});
+registerFile("../../data/economia-local/periods/2022-01.json", {"name":"../../data/economia-local/periods/2022-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-01.c7c1aaa4.json","lastModified":1798543320430,"size":162325});
+registerFile("../../data/economia-local/periods/2022-02.json", {"name":"../../data/economia-local/periods/2022-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-02.d25a37d0.json","lastModified":1798543320481,"size":162265});
+registerFile("../../data/economia-local/periods/2022-03.json", {"name":"../../data/economia-local/periods/2022-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-03.2df65983.json","lastModified":1798543320429,"size":162248});
+registerFile("../../data/economia-local/periods/2022-04.json", {"name":"../../data/economia-local/periods/2022-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-04.4032ef27.json","lastModified":1798543320430,"size":162276});
+registerFile("../../data/economia-local/periods/2022-05.json", {"name":"../../data/economia-local/periods/2022-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-05.7f17c1b5.json","lastModified":1798543320428,"size":162285});
+registerFile("../../data/economia-local/periods/2022-06.json", {"name":"../../data/economia-local/periods/2022-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-06.93886840.json","lastModified":1798543320530,"size":162196});
+registerFile("../../data/economia-local/periods/2022-07.json", {"name":"../../data/economia-local/periods/2022-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-07.80a514e6.json","lastModified":1798543320528,"size":162256});
+registerFile("../../data/economia-local/periods/2022-08.json", {"name":"../../data/economia-local/periods/2022-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-08.91bca7cc.json","lastModified":1798543320529,"size":162316});
+registerFile("../../data/economia-local/periods/2022-09.json", {"name":"../../data/economia-local/periods/2022-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-09.f1a0813e.json","lastModified":1798543320532,"size":162327});
+registerFile("../../data/economia-local/periods/2022-10.json", {"name":"../../data/economia-local/periods/2022-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-10.856f850f.json","lastModified":1798543320532,"size":162166});
+registerFile("../../data/economia-local/periods/2022-11.json", {"name":"../../data/economia-local/periods/2022-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-11.deb19608.json","lastModified":1798543320483,"size":162395});
+registerFile("../../data/economia-local/periods/2022-12.json", {"name":"../../data/economia-local/periods/2022-12.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-12.887e6ee8.json","lastModified":1798543320480,"size":162408});
+registerFile("../../data/economia-local/periods/2022-S1.json", {"name":"../../data/economia-local/periods/2022-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-S1.367b3309.json","lastModified":1798543320528,"size":162548});
+registerFile("../../data/economia-local/periods/2022-S2.json", {"name":"../../data/economia-local/periods/2022-S2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-S2.117d45a6.json","lastModified":1798543320429,"size":162740});
+registerFile("../../data/economia-local/periods/2022-T1.json", {"name":"../../data/economia-local/periods/2022-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-T1.95e14990.json","lastModified":1798543320482,"size":162485});
+registerFile("../../data/economia-local/periods/2022-T2.json", {"name":"../../data/economia-local/periods/2022-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-T2.718ebef5.json","lastModified":1798543320480,"size":162469});
+registerFile("../../data/economia-local/periods/2022-T3.json", {"name":"../../data/economia-local/periods/2022-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-T3.adbe19a4.json","lastModified":1798543320528,"size":162634});
+registerFile("../../data/economia-local/periods/2022-T4.json", {"name":"../../data/economia-local/periods/2022-T4.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022-T4.ac3e6f42.json","lastModified":1798543320599,"size":162513});
+registerFile("../../data/economia-local/periods/2022.json", {"name":"../../data/economia-local/periods/2022.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2022.b0163999.json","lastModified":1798543320483,"size":162991});
+registerFile("../../data/economia-local/periods/2023-01.json", {"name":"../../data/economia-local/periods/2023-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-01.7c10fb81.json","lastModified":1798543320600,"size":162557});
+registerFile("../../data/economia-local/periods/2023-02.json", {"name":"../../data/economia-local/periods/2023-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-02.ca6a39f5.json","lastModified":1798543320480,"size":162361});
+registerFile("../../data/economia-local/periods/2023-03.json", {"name":"../../data/economia-local/periods/2023-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-03.1e0ea5f8.json","lastModified":1798543320480,"size":162212});
+registerFile("../../data/economia-local/periods/2023-04.json", {"name":"../../data/economia-local/periods/2023-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-04.0dc2b832.json","lastModified":1798543320530,"size":162200});
+registerFile("../../data/economia-local/periods/2023-05.json", {"name":"../../data/economia-local/periods/2023-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-05.ee83e92b.json","lastModified":1798543320428,"size":162338});
+registerFile("../../data/economia-local/periods/2023-06.json", {"name":"../../data/economia-local/periods/2023-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-06.02767ea5.json","lastModified":1798543320429,"size":161244});
+registerFile("../../data/economia-local/periods/2023-07.json", {"name":"../../data/economia-local/periods/2023-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-07.f38cf514.json","lastModified":1798543320530,"size":161245});
+registerFile("../../data/economia-local/periods/2023-08.json", {"name":"../../data/economia-local/periods/2023-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-08.dabc2b17.json","lastModified":1798543320482,"size":161164});
+registerFile("../../data/economia-local/periods/2023-09.json", {"name":"../../data/economia-local/periods/2023-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-09.1010c51f.json","lastModified":1798543320532,"size":162180});
+registerFile("../../data/economia-local/periods/2023-10.json", {"name":"../../data/economia-local/periods/2023-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-10.72e4a6e7.json","lastModified":1798543320531,"size":162224});
+registerFile("../../data/economia-local/periods/2023-11.json", {"name":"../../data/economia-local/periods/2023-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-11.25c3406c.json","lastModified":1798543320529,"size":162176});
+registerFile("../../data/economia-local/periods/2023-12.json", {"name":"../../data/economia-local/periods/2023-12.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-12.608e0142.json","lastModified":1798543320532,"size":161003});
+registerFile("../../data/economia-local/periods/2023-S1.json", {"name":"../../data/economia-local/periods/2023-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-S1.8e3c9b8d.json","lastModified":1798543320482,"size":162956});
+registerFile("../../data/economia-local/periods/2023-S2.json", {"name":"../../data/economia-local/periods/2023-S2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-S2.fb35fe01.json","lastModified":1798543320600,"size":162634});
+registerFile("../../data/economia-local/periods/2023-T1.json", {"name":"../../data/economia-local/periods/2023-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-T1.b1c5bed2.json","lastModified":1798543320529,"size":162703});
+registerFile("../../data/economia-local/periods/2023-T2.json", {"name":"../../data/economia-local/periods/2023-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-T2.5d410503.json","lastModified":1798543320429,"size":162540});
+registerFile("../../data/economia-local/periods/2023-T3.json", {"name":"../../data/economia-local/periods/2023-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-T3.b070fe98.json","lastModified":1798543320430,"size":162608});
+registerFile("../../data/economia-local/periods/2023-T4.json", {"name":"../../data/economia-local/periods/2023-T4.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023-T4.2864ae56.json","lastModified":1798543320528,"size":162364});
+registerFile("../../data/economia-local/periods/2023.json", {"name":"../../data/economia-local/periods/2023.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2023.95d065f8.json","lastModified":1798543320483,"size":163139});
+registerFile("../../data/economia-local/periods/2024-01.json", {"name":"../../data/economia-local/periods/2024-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-01.2b4aac9b.json","lastModified":1798543320532,"size":162103});
+registerFile("../../data/economia-local/periods/2024-02.json", {"name":"../../data/economia-local/periods/2024-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-02.a34d2bcf.json","lastModified":1798543320532,"size":161919});
+registerFile("../../data/economia-local/periods/2024-03.json", {"name":"../../data/economia-local/periods/2024-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-03.ef6096a9.json","lastModified":1798543320530,"size":161934});
+registerFile("../../data/economia-local/periods/2024-04.json", {"name":"../../data/economia-local/periods/2024-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-04.a8b7285c.json","lastModified":1798543320529,"size":161113});
+registerFile("../../data/economia-local/periods/2024-05.json", {"name":"../../data/economia-local/periods/2024-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-05.6493b592.json","lastModified":1798543320600,"size":162001});
+registerFile("../../data/economia-local/periods/2024-06.json", {"name":"../../data/economia-local/periods/2024-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-06.f346790a.json","lastModified":1798543320430,"size":161944});
+registerFile("../../data/economia-local/periods/2024-07.json", {"name":"../../data/economia-local/periods/2024-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-07.31aee3ab.json","lastModified":1798543320481,"size":161032});
+registerFile("../../data/economia-local/periods/2024-08.json", {"name":"../../data/economia-local/periods/2024-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-08.bf13b5f4.json","lastModified":1798543320430,"size":162014});
+registerFile("../../data/economia-local/periods/2024-09.json", {"name":"../../data/economia-local/periods/2024-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-09.1cf47695.json","lastModified":1798543320482,"size":162133});
+registerFile("../../data/economia-local/periods/2024-10.json", {"name":"../../data/economia-local/periods/2024-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-10.2be97e0d.json","lastModified":1798543320483,"size":162086});
+registerFile("../../data/economia-local/periods/2024-11.json", {"name":"../../data/economia-local/periods/2024-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-11.462ddc57.json","lastModified":1798543320530,"size":162228});
+registerFile("../../data/economia-local/periods/2024-12.json", {"name":"../../data/economia-local/periods/2024-12.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-12.3d5f48d6.json","lastModified":1798543320530,"size":162338});
+registerFile("../../data/economia-local/periods/2024-S1.json", {"name":"../../data/economia-local/periods/2024-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-S1.aaf384b8.json","lastModified":1798543320429,"size":162403});
+registerFile("../../data/economia-local/periods/2024-S2.json", {"name":"../../data/economia-local/periods/2024-S2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-S2.f3c32742.json","lastModified":1798543320428,"size":162490});
+registerFile("../../data/economia-local/periods/2024-T1.json", {"name":"../../data/economia-local/periods/2024-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-T1.5805d5f6.json","lastModified":1798543320531,"size":162369});
+registerFile("../../data/economia-local/periods/2024-T2.json", {"name":"../../data/economia-local/periods/2024-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-T2.ea625f53.json","lastModified":1798543320531,"size":162301});
+registerFile("../../data/economia-local/periods/2024-T3.json", {"name":"../../data/economia-local/periods/2024-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-T3.17c6faec.json","lastModified":1798543320530,"size":162339});
+registerFile("../../data/economia-local/periods/2024-T4.json", {"name":"../../data/economia-local/periods/2024-T4.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024-T4.16470c75.json","lastModified":1798543320428,"size":162404});
+registerFile("../../data/economia-local/periods/2024.json", {"name":"../../data/economia-local/periods/2024.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2024.1ec0cded.json","lastModified":1798543320530,"size":162800});
+registerFile("../../data/economia-local/periods/2025-01.json", {"name":"../../data/economia-local/periods/2025-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-01.48125aed.json","lastModified":1798543320529,"size":161019});
+registerFile("../../data/economia-local/periods/2025-02.json", {"name":"../../data/economia-local/periods/2025-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-02.7ed876c0.json","lastModified":1798543320479,"size":162074});
+registerFile("../../data/economia-local/periods/2025-03.json", {"name":"../../data/economia-local/periods/2025-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-03.2acddd85.json","lastModified":1798543320483,"size":162195});
+registerFile("../../data/economia-local/periods/2025-04.json", {"name":"../../data/economia-local/periods/2025-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-04.a2ffaf09.json","lastModified":1798543320531,"size":161061});
+registerFile("../../data/economia-local/periods/2025-05.json", {"name":"../../data/economia-local/periods/2025-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-05.c8e73a1a.json","lastModified":1798543320530,"size":162360});
+registerFile("../../data/economia-local/periods/2025-06.json", {"name":"../../data/economia-local/periods/2025-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-06.1987f968.json","lastModified":1798543320483,"size":162466});
+registerFile("../../data/economia-local/periods/2025-07.json", {"name":"../../data/economia-local/periods/2025-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-07.77d091be.json","lastModified":1798543320428,"size":162316});
+registerFile("../../data/economia-local/periods/2025-08.json", {"name":"../../data/economia-local/periods/2025-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-08.6527f9f3.json","lastModified":1798543320428,"size":161001});
+registerFile("../../data/economia-local/periods/2025-09.json", {"name":"../../data/economia-local/periods/2025-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-09.79055355.json","lastModified":1798543320480,"size":162382});
+registerFile("../../data/economia-local/periods/2025-10.json", {"name":"../../data/economia-local/periods/2025-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-10.7d72657d.json","lastModified":1798543320533,"size":161086});
+registerFile("../../data/economia-local/periods/2025-11.json", {"name":"../../data/economia-local/periods/2025-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-11.408e1dc9.json","lastModified":1798543320427,"size":162271});
+registerFile("../../data/economia-local/periods/2025-12.json", {"name":"../../data/economia-local/periods/2025-12.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-12.15cccb41.json","lastModified":1798543320429,"size":161165});
+registerFile("../../data/economia-local/periods/2025-S1.json", {"name":"../../data/economia-local/periods/2025-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-S1.cad3d365.json","lastModified":1798543320531,"size":162774});
+registerFile("../../data/economia-local/periods/2025-S2.json", {"name":"../../data/economia-local/periods/2025-S2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-S2.5dc5a3c9.json","lastModified":1798543320530,"size":162602});
+registerFile("../../data/economia-local/periods/2025-T1.json", {"name":"../../data/economia-local/periods/2025-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-T1.06202ea5.json","lastModified":1798543320483,"size":162665});
+registerFile("../../data/economia-local/periods/2025-T2.json", {"name":"../../data/economia-local/periods/2025-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-T2.0048da0e.json","lastModified":1798543320528,"size":162544});
+registerFile("../../data/economia-local/periods/2025-T3.json", {"name":"../../data/economia-local/periods/2025-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-T3.9761b511.json","lastModified":1798543320429,"size":162551});
+registerFile("../../data/economia-local/periods/2025-T4.json", {"name":"../../data/economia-local/periods/2025-T4.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025-T4.f5d22767.json","lastModified":1798543320531,"size":162527});
+registerFile("../../data/economia-local/periods/2025.json", {"name":"../../data/economia-local/periods/2025.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2025.bdb35847.json","lastModified":1798543320428,"size":162956});
+registerFile("../../data/economia-local/periods/2026-01.json", {"name":"../../data/economia-local/periods/2026-01.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-01.a6353197.json","lastModified":1798543320532,"size":136702});
+registerFile("../../data/economia-local/periods/2026-02.json", {"name":"../../data/economia-local/periods/2026-02.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-02.9cdd7c42.json","lastModified":1798543320529,"size":136270});
+registerFile("../../data/economia-local/periods/2026-03.json", {"name":"../../data/economia-local/periods/2026-03.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-03.52e91ef6.json","lastModified":1798543320532,"size":169935});
+registerFile("../../data/economia-local/periods/2026-04.json", {"name":"../../data/economia-local/periods/2026-04.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-04.2aa4c764.json","lastModified":1798543320481,"size":171060});
+registerFile("../../data/economia-local/periods/2026-05.json", {"name":"../../data/economia-local/periods/2026-05.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-05.832fdd2f.json","lastModified":1798543320482,"size":169781});
+registerFile("../../data/economia-local/periods/2026-06.json", {"name":"../../data/economia-local/periods/2026-06.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-06.90642af4.json","lastModified":1798543320532,"size":171255});
+registerFile("../../data/economia-local/periods/2026-07.json", {"name":"../../data/economia-local/periods/2026-07.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-07.763b4594.json","lastModified":1798543320531,"size":171084});
+registerFile("../../data/economia-local/periods/2026-08.json", {"name":"../../data/economia-local/periods/2026-08.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-08.622c6822.json","lastModified":1798543320482,"size":171107});
+registerFile("../../data/economia-local/periods/2026-09.json", {"name":"../../data/economia-local/periods/2026-09.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-09.ddce4170.json","lastModified":1798543320530,"size":171098});
+registerFile("../../data/economia-local/periods/2026-10.json", {"name":"../../data/economia-local/periods/2026-10.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-10.9129febc.json","lastModified":1798543320480,"size":169845});
+registerFile("../../data/economia-local/periods/2026-11.json", {"name":"../../data/economia-local/periods/2026-11.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-11.b85b3d30.json","lastModified":1798543320482,"size":169795});
+registerFile("../../data/economia-local/periods/2026-S1.json", {"name":"../../data/economia-local/periods/2026-S1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-S1.db288af9.json","lastModified":1798543320532,"size":136843});
+registerFile("../../data/economia-local/periods/2026-T1.json", {"name":"../../data/economia-local/periods/2026-T1.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-T1.42ca9710.json","lastModified":1798543320430,"size":136724});
+registerFile("../../data/economia-local/periods/2026-T2.json", {"name":"../../data/economia-local/periods/2026-T2.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-T2.d9d7dc1c.json","lastModified":1798543320480,"size":171333});
+registerFile("../../data/economia-local/periods/2026-T3.json", {"name":"../../data/economia-local/periods/2026-T3.json","mimeType":"application/json","path":"../../_file/data/economia-local/periods/2026-T3.58cd776f.json","lastModified":1798543320480,"size":171436});
+
+define({id: "d2e451c3", inputs: ["FileAttachment","display"], outputs: ["buildDeltaStats","createEvolutionPanel","deltaClass","fmtDec","fmtDeltaAbsPct","fmtInt","fmtPctBase","fmtSignedInt","fmtSignedPct","granularityMeta","kpiMatrixView","loadPeriodPayload","methodologySheetView","nestedCirclesStrip","rankedBarsStrip","rankedSpotlightMatrixView","rankingMatrixExplorerView","viewDeck","yearPeriodControls","PERIOD_LOADERS","fmtPct","periodsCatalog","latest","evolution","VIEWS","deck"], body: async (FileAttachment,display) => {
+const [{buildDeltaStats, createEvolutionPanel, deltaClass, fmtDec, fmtDeltaAbsPct, fmtInt, fmtPct: fmtPctBase, fmtSignedInt, fmtSignedPct, granularityMeta, kpiMatrixView, loadPeriodPayload, methodologySheetView, nestedCirclesStrip, rankedBarsStrip, rankedSpotlightMatrixView, rankingMatrixExplorerView, viewDeck, yearPeriodControls}, {PERIOD_LOADERS}] = await Promise.all([import("../../_import/components/index.fe248205.js"), import("../../_import/data/economia-local/loaders.360afc74.js")]);
+
+const fmtPct = (v, smallLtZeroOne = true) => fmtPctBase(v, smallLtZeroOne);
+
+const [periodsCatalog, latest, evolution] = await Promise.all([
+  FileAttachment("../../data/economia-local/periods.json").json(),
+  FileAttachment("../../data/economia-local/latest.json").json(),
+  FileAttachment("../../data/economia-local/evolution.json").json(),
+]);
+
+const VIEWS = [
+  {
+    id: "1",
+    label: "Estructura",
+    title: "Estructura de la economía local",
+    subtitle: "Empresas inscritas, afiliados que cotizan, afiliados que residen, contratos registrados y su peso en Tenerife y Canarias",
+  },
+  {
+    id: "2",
+    label: "Posición territorial",
+    title: "Posición territorial",
+    subtitle: "Comparativa de Santa Cruz frente a los principales municipios de Tenerife y Canarias",
+  },
+  {
+    id: "3",
+    label: "Actividad económica",
+    title: "Radiografía por actividad económica",
+    subtitle: "Empresas, afiliados que cotizan, atracción laboral y contratos por rama, con variación respecto al periodo anterior e interanual. Pulsa una cabecera para ordenar o una fila para abrir su ficha",
+  },
+  {
+    id: "4",
+    label: "Evolución histórica",
+    title: "Evolución histórica del tejido empresarial, el empleo y la contratación",
+    subtitle: "Trayectoria histórica mensual, trimestral, semestral y anual de empresas, afiliación y contratación",
+  },
+  {
+    id: "5",
+    label: "Fuentes",
+    title: "Fuentes oficiales",
+    subtitle: "Organismos, operaciones estadísticas y enlaces directos a los registros oficiales utilizados",
+  },
+];
+
+const deck = viewDeck({
+  title: "Economía local,",
+  titleAccent: "en datos.",
+  subtitle: "Empresas inscritas, afiliación y contratación en Santa Cruz de Tenerife",
+  readingCollapsedByDefault: true,
+  views: VIEWS,
+});
+
+display(deck.element);
+return {buildDeltaStats,createEvolutionPanel,deltaClass,fmtDec,fmtDeltaAbsPct,fmtInt,fmtPctBase,fmtSignedInt,fmtSignedPct,granularityMeta,kpiMatrixView,loadPeriodPayload,methodologySheetView,nestedCirclesStrip,rankedBarsStrip,rankedSpotlightMatrixView,rankingMatrixExplorerView,viewDeck,yearPeriodControls,PERIOD_LOADERS,fmtPct,periodsCatalog,latest,evolution,VIEWS,deck};
+}});
+
+define({id: "3214b735", inputs: ["yearPeriodControls","periodsCatalog","latest","Generators","createEvolutionPanel","evolution","deck","methodologySheetView"], outputs: ["periodControls","selectedPeriod","branchExplorerState","TERR_SERIES_REFS","EVO_CATALOG","evoPanel"], body: (yearPeriodControls,periodsCatalog,latest,Generators,createEvolutionPanel,evolution,deck,methodologySheetView) => {
+const periodControls = yearPeriodControls({
+  periods: periodsCatalog.periods,
+  value: periodsCatalog.default || latest.meta.periodo,
+});
+const selectedPeriod = Generators.input(periodControls.input);
+
+const branchExplorerState = {
+  sortColId: "empresas",
+  sortDir: "desc",
+  activeKey: null,
+  activeDetailTabId: "estructura",
+};
+
+const TERR_SERIES_REFS = [
+  { id: "sc", label: "Santa Cruz de Tenerife", strokeWidth: 2.6 },
+  { id: "tenerife", label: "Tenerife", strokeWidth: 2.0 },
+  { id: "provincia_sc", label: "Provincia de S/C de Tenerife", strokeWidth: 2.0 },
+  { id: "canarias", label: "Canarias", strokeWidth: 2.0 },
+];
+
+const EVO_CATALOG = [
+  {
+    id: "afiliacion_sc",
+    group: "Afiliación",
+    label: "Cotización, residencia y atracción",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "afiliacion",
+    refsTitle: "Series",
+    refs: [
+      { id: "sc", label: "Afiliados que cotizan", strokeWidth: 2.6 },
+      { id: "res_sc", label: "Afiliados que residen", strokeWidth: 2.2 },
+      { id: "saldo_sc", label: "Saldo de atracción", strokeWidth: 2.0 },
+    ],
+    defaults: ["sc", "res_sc", "saldo_sc"],
+    sourceShort: "ISTAC · Seguridad Social",
+    note: () => "Afiliados que cotizan, afiliados que residen y saldo neto de atracción en Santa Cruz",
+  },
+  {
+    id: "afiliacion_terr",
+    group: "Afiliación",
+    label: "Afiliación frente a Tenerife y Canarias",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "afiliacion",
+    refsTitle: "Territorios",
+    refs: TERR_SERIES_REFS,
+    defaults: ["sc", "tenerife", "provincia_sc", "canarias"],
+    sourceShort: "ISTAC · Seguridad Social",
+    note: () => "Afiliados que cotizan en Santa Cruz, Tenerife, la provincia y Canarias",
+  },
+  {
+    id: "afiliacion_situacion",
+    group: "Afiliación",
+    label: "Afiliación por situación profesional",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "composicion",
+    metricKey: "afiliacion_situacion",
+    refsTitle: "Situación profesional",
+    refs: [
+      { id: "asalariados", label: "Asalariados (cuenta ajena)", strokeWidth: 2.5 },
+      { id: "autonomos", label: "Autónomos (cuenta propia)", strokeWidth: 2.2 },
+    ],
+    defaults: ["asalariados", "autonomos"],
+    sourceShort: "ISTAC · Santa Cruz",
+    note: () => "Afiliados que cotizan en Santa Cruz según situación profesional",
+  },
+  {
+    id: "afiliacion_sexo",
+    group: "Afiliación",
+    label: "Afiliación por sexo",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "composicion",
+    metricKey: "afiliacion_sexo",
+    refsTitle: "Sexo",
+    refs: [
+      { id: "mujeres", label: "Mujeres", strokeWidth: 2.4 },
+      { id: "hombres", label: "Hombres", strokeWidth: 2.4 },
+    ],
+    defaults: ["mujeres", "hombres"],
+    sourceShort: "ISTAC · Santa Cruz",
+    note: () => "Afiliados que cotizan en Santa Cruz por sexo",
+  },
+  {
+    id: "afiliacion_municipios",
+    group: "Afiliación",
+    label: "Afiliación por municipio",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "composicion",
+    metricKey: "afiliacion_municipios",
+    refsTitle: "Municipios",
+    refs: [
+      { id: "38038", label: "Santa Cruz de Tenerife", strokeWidth: 2.6 },
+      { id: "35016", label: "Las Palmas de Gran Canaria" },
+      { id: "38023", label: "San Cristóbal de La Laguna" },
+      { id: "35026", label: "Telde" },
+      { id: "35019", label: "San Bartolomé de Tirajana" },
+      { id: "38001", label: "Adeje" },
+      { id: "38006", label: "Arona" },
+    ],
+    defaults: ["38038", "35016", "38023", "38001", "38006"],
+    sourceShort: "ISTAC · Municipios",
+    note: () => "Afiliados que cotizan en los principales municipios de Canarias",
+  },
+  {
+    id: "empresas_terr",
+    group: "Empresas",
+    label: "Empresas frente a Tenerife y Canarias",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "empresas",
+    refsTitle: "Territorios",
+    refs: TERR_SERIES_REFS,
+    defaults: ["sc", "tenerife", "provincia_sc", "canarias"],
+    sourceShort: "ISTAC · Seguridad Social",
+    note: () => "Empresas inscritas en la Seguridad Social en Santa Cruz, Tenerife, la provincia y Canarias",
+  },
+  {
+    id: "empresas_sector",
+    group: "Empresas",
+    label: "Empresas por gran sector",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "composicion",
+    metricKey: "empresas_sector",
+    refsTitle: "Grandes sectores",
+    refs: [
+      { id: "servicios", label: "Servicios", strokeWidth: 2.5 },
+      { id: "construccion", label: "Construcción" },
+      { id: "industria", label: "Industria y energía" },
+      { id: "agricultura", label: "Agricultura y pesca" },
+    ],
+    defaults: ["servicios", "construccion", "industria", "agricultura"],
+    sourceShort: "ISTAC · Santa Cruz",
+    note: () => "Empresas inscritas en Santa Cruz por gran sector de actividad económica",
+  },
+  {
+    id: "empresas_municipios",
+    group: "Empresas",
+    label: "Empresas por municipio",
+    unit: "int",
+    higherBetter: true,
+    sourceBucket: "composicion",
+    metricKey: "empresas_municipios",
+    refsTitle: "Municipios",
+    refs: [
+      { id: "38038", label: "Santa Cruz de Tenerife", strokeWidth: 2.6 },
+      { id: "35016", label: "Las Palmas de Gran Canaria" },
+      { id: "38023", label: "San Cristóbal de La Laguna" },
+      { id: "38006", label: "Arona" },
+      { id: "38001", label: "Adeje" },
+      { id: "38028", label: "Puerto de la Cruz" },
+    ],
+    defaults: ["38038", "35016", "38023", "38006", "38001"],
+    sourceShort: "ISTAC · Municipios",
+    note: () => "Empresas inscritas en la Seguridad Social en los principales municipios de Canarias",
+  },
+  {
+    id: "contratos_sc",
+    group: "Contratación",
+    label: "Contratos totales e indefinidos",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "contratos",
+    refsTitle: "Series",
+    refs: [
+      { id: "sc", label: "Contratos totales", strokeWidth: 2.6 },
+      { id: "indefinidos_sc", label: "Contratos indefinidos", strokeWidth: 2.2 },
+    ],
+    defaults: ["sc", "indefinidos_sc"],
+    sourceShort: "ISTAC · SEPE",
+    note: () => "Contratos registrados totales e indefinidos en centros de trabajo de Santa Cruz de Tenerife",
+  },
+  {
+    id: "contratos_terr",
+    group: "Contratación",
+    label: "Contratos frente a Tenerife y Canarias",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "contratos",
+    refsTitle: "Territorios",
+    refs: TERR_SERIES_REFS,
+    defaults: ["sc", "tenerife", "provincia_sc", "canarias"],
+    sourceShort: "ISTAC · SEPE",
+    note: () => "Contratos registrados en Santa Cruz, Tenerife, la provincia y Canarias",
+  },
+];
+
+const evoPanel = createEvolutionPanel({
+  freqOptions: [
+    { value: "mensual", label: "Mensual" },
+    { value: "trimestral", label: "Trimestral" },
+    { value: "semestral", label: "Semestral" },
+    { value: "anual", label: "Anual" },
+  ],
+  defaultFreq: "mensual",
+  trimLeadingNulls: true,
+  reading: latest.textos?.vista_4 || [],
+  readingLabel: "Síntesis de evolución histórica",
+  catalog: EVO_CATALOG.map((item) => ({
+    ...item,
+    getBlock: (freq) => {
+      const block = evolution?.[item.sourceBucket]?.[freq] || {};
+      return { labels: block.labels || [], dict: block[item.metricKey] || {} };
+    },
+  })),
+});
+
+for (const ctrl of periodControls.controls) {
+  deck.setSharedControl({ targets: ["1", "2", "3"], position: "left", control: ctrl });
+}
+deck.setFilterBar("4", evoPanel.filterBarEl);
+deck.setView("4", () => evoPanel.element);
+
+deck.setView("5", () =>
+  methodologySheetView({
+    caption: "Fuentes oficiales y operaciones estadísticas",
+    sourcesTitle: "",
+    sources: [
+      {
+        entity: "Gobierno de Canarias · Seguridad Social",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Estadística de Empresas Inscritas en la Seguridad Social",
+        variables: "Empresas con al menos un trabajador por cuenta ajena en alta en el municipio por actividad económica y territorio. Excluye autónomos sin empleados a su cargo y administraciones públicas.",
+        url: "https://www.gobiernodecanarias.org/istac/estadisticas/economiageneral/empresas/empresas/E58028A.html",
+        linkLabel: "Consultar empresas en ISTAC",
+      },
+      {
+        entity: "Gobierno de Canarias · Seguridad Social",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Estadística de Afiliación a la Seguridad Social",
+        variables: "Afiliados que cotizan en centros de trabajo y afiliados que residen en el municipio, desglosados por actividad económica (CNAE), situación profesional y sexo.",
+        url: "https://www.gobiernodecanarias.org/istac/estadisticas/empleo/empleo/actividadeconomica/E58015A.html",
+        linkLabel: "Consultar afiliación en ISTAC",
+      },
+      {
+        entity: "Gobierno de Canarias · SEPE",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Estadística de Movimiento Laboral Registrado",
+        variables: "Contratos registrados totales e indefinidos en Santa Cruz de Tenerife, Tenerife, la provincia y Canarias, con desglose municipal por grandes sectores y ramas de actividad económica.",
+        url: "https://www.gobiernodecanarias.org/istac/estadisticas/empleo/empleo/actividadeconomica/E59021A.html",
+        linkLabel: "Consultar contratos en ISTAC",
+      },
+    ],
+  })
+);
+return {periodControls,selectedPeriod,branchExplorerState,TERR_SERIES_REFS,EVO_CATALOG,evoPanel};
+}});
+
+define({id: "758c9768", inputs: ["loadPeriodPayload","selectedPeriod","latest","PERIOD_LOADERS","granularityMeta","buildDeltaStats","fmtSignedPct","deltaClass","fmtDeltaAbsPct","fmtInt","fmtPct","deck","kpiMatrixView","nestedCirclesStrip","rankedBarsStrip","fmtSignedInt","fmtDec","rankedSpotlightMatrixView","rankingMatrixExplorerView","branchExplorerState"], outputs: ["report","m","textos","meta","k","est","ramas","prevLbl","prevShortLbl","isMulti","deltaStats","pctDeltaRow","absPctDeltaRow","scopeExtraRows","prevRow","yoyRow","cnaeYoyBreak","contSectorYoyBreak","buildTerrMatrioska","SHORT_MUN_NAMES","shortMun","SPOT_COL_SPECS","buildSpotlightMatrix"], body: async (loadPeriodPayload,selectedPeriod,latest,PERIOD_LOADERS,granularityMeta,buildDeltaStats,fmtSignedPct,deltaClass,fmtDeltaAbsPct,fmtInt,fmtPct,deck,kpiMatrixView,nestedCirclesStrip,rankedBarsStrip,fmtSignedInt,fmtDec,rankedSpotlightMatrixView,rankingMatrixExplorerView,branchExplorerState) => {
+const report = await loadPeriodPayload(selectedPeriod, latest, PERIOD_LOADERS);
+const m = report.metrics || {};
+const textos = report.textos || {};
+const meta = m.meta || report.meta || {};
+const k = m.kpis || {};
+const est = m.estructura || {};
+const ramas = m.ramas || [];
+const { prevLbl, prevShortLbl, isMulti } = granularityMeta(meta);
+
+const deltaStats = (entry, goodWhenPositive = true) =>
+  buildDeltaStats({
+    prevAbs: entry?.var_prev_abs,
+    prevPct: entry?.var_prev_pct,
+    yoyAbs: entry?.var_anual_abs,
+    yoyPct: entry?.var_anual_pct,
+    prevLabel: prevLbl,
+    goodWhenPositive,
+    mode: "absPct",
+  });
+
+const pctDeltaRow = (label, pctVal, { goodWhenPositive = true, nonComparable = false } = {}) =>
+  pctVal !== null && pctVal !== undefined
+    ? { label, value: fmtSignedPct(pctVal), deltaClass: deltaClass(pctVal, goodWhenPositive), isSub: true }
+    : { label, value: "—", sub: nonComparable ? "(cambio CNAE)" : "", isSub: true };
+
+const absPctDeltaRow = (label, absVal, pctVal, { goodWhenPositive = true, nonComparable = false } = {}) =>
+  absVal !== null && absVal !== undefined
+    ? {
+        label,
+        value: fmtDeltaAbsPct(absVal, pctVal),
+        deltaClass: typeof goodWhenPositive === "boolean" ? deltaClass(absVal, goodWhenPositive) : "",
+        isSub: true,
+      }
+    : { label, value: "—", sub: nonComparable ? "(cambio CNAE)" : "", isSub: true };
+
+const scopeExtraRows = (
+  entry,
+  goodWhenPositive = true,
+  { prevNonComparable = false, yoyNonComparable = false } = {}
+) => [
+  ...(prevLbl
+    ? [pctDeltaRow(`Var. ${prevLbl}`, entry?.var_prev_pct, { goodWhenPositive, nonComparable: prevNonComparable })]
+    : []),
+  pctDeltaRow("Var. interanual", entry?.var_anual_pct, { goodWhenPositive, nonComparable: yoyNonComparable }),
+];
+
+const prevRow = (absVal, pctVal, opts = {}) => (prevLbl ? absPctDeltaRow(`Var. ${prevLbl}`, absVal, pctVal, opts) : null);
+const yoyRow = (absVal, pctVal, opts = {}) => absPctDeltaRow("Var. interanual", absVal, pctVal, opts);
+
+const cnaeYoyBreak = meta.comparacion_ramas_yoy_valida === false;
+const contSectorYoyBreak = meta.comparacion_contratos_sector_yoy_valida === false;
+
+const buildTerrMatrioska = ({
+  title,
+  tone,
+  sc,
+  tf,
+  prov,
+  can,
+  pesoTf,
+  pesoProv,
+  pesoCan,
+  prevNonComparable = false,
+  yoyNonComparable = false,
+}) => {
+  const canVal = can?.valor || 0;
+  const provVal = prov?.valor || 0;
+  const tfVal = tf?.valor || 0;
+  const provCanPct = canVal ? (provVal * 100) / canVal : 0;
+  const tfCanPct = canVal ? (tfVal * 100) / canVal : 0;
+  const tfProvPct = provVal ? (tfVal * 100) / provVal : 0;
+  const extraOpts = { prevNonComparable, yoyNonComparable };
+  return {
+    title,
+    subtitle: "Proporción sobre el total de Canarias",
+    tone,
+    levels: [
+      {
+        label: "Canarias",
+        valueText: fmtInt(can?.valor),
+        sharePct: canVal ? 100 : 0,
+        extraRows: scopeExtraRows(can, true, extraOpts),
+      },
+      {
+        label: "Provincia de Santa Cruz de Tenerife",
+        shortLabel: "Prov. Sta. C.",
+        valueText: fmtInt(prov?.valor),
+        sharePct: provCanPct,
+        extraRows: scopeExtraRows(prov, true, extraOpts),
+      },
+      {
+        label: "Tenerife",
+        valueText: fmtInt(tf?.valor),
+        sharePct: tfCanPct,
+        shareOfParentPct: tfProvPct,
+        parentLabel: "Prov. Sta. C.",
+        extraRows: scopeExtraRows(tf, true, extraOpts),
+      },
+      {
+        label: "Santa Cruz",
+        valueText: fmtInt(sc?.valor),
+        sharePct: pesoCan ?? 0,
+        shareOfParentPct: pesoTf ?? 0,
+        parentLabel: "Tenerife",
+        extraRows: [
+          { label: "% sobre Prov. Sta. C.", value: fmtPct(pesoProv ?? 0, false), isSub: true },
+          ...scopeExtraRows(sc, true, extraOpts),
+        ],
+      },
+    ],
+  };
+};
+
+// View 1 · Estructura (4 normalized KPIs + 3 territorial matrioskas + 3 grand-sector bars)
+deck.setView("1", () => {
+  const keSc = k.empresas_sc || {};
+  const keTf = k.empresas_tenerife || {};
+  const kePr = k.empresas_provincia || {};
+  const keCan = k.empresas_canarias || {};
+  const kaSc = k.afiliados_sc || {};
+  const kaTf = k.afiliados_tenerife || {};
+  const kaPr = k.afiliados_provincia || {};
+  const kaCan = k.afiliados_canarias || {};
+  const krSc = k.residentes_sc || {};
+  const kcSc = k.contratos_sc || {};
+  const kcTf = k.contratos_tenerife || {};
+  const kcPr = k.contratos_provincia || {};
+  const kcCan = k.contratos_canarias || {};
+  const isProvisionalCont = Boolean(meta.contratos_provisional);
+
+  const empMatrioska = buildTerrMatrioska({
+    title: "Peso territorial de las empresas",
+    tone: "green",
+    sc: keSc,
+    tf: keTf,
+    prov: kePr,
+    can: keCan,
+    pesoTf: keSc.peso_tenerife_pct,
+    pesoProv: keSc.peso_provincia_pct,
+    pesoCan: keSc.peso_canarias_pct,
+  });
+
+  const afMatrioska = buildTerrMatrioska({
+    title: "Peso territorial de la afiliación",
+    tone: "teal",
+    sc: kaSc,
+    tf: kaTf,
+    prov: kaPr,
+    can: kaCan,
+    pesoTf: kaSc.peso_tenerife_pct,
+    pesoProv: kaSc.peso_provincia_pct,
+    pesoCan: kaSc.peso_canarias_pct,
+  });
+
+  const contMatrioska = buildTerrMatrioska({
+    title: "Peso territorial de la contratación",
+    tone: "blue",
+    sc: kcSc,
+    tf: kcTf,
+    prov: kcPr,
+    can: kcCan,
+    pesoTf: kcSc.peso_tenerife_pct,
+    pesoProv: kcSc.peso_provincia_pct,
+    pesoCan: kcSc.peso_canarias_pct,
+  });
+
+  const gsList = est.grandes_sectores || [];
+  const gsByEmp = [...gsList].sort((a, b) => (b.empresas || 0) - (a.empresas || 0));
+  const gsByAf = [...gsList].sort((a, b) => (b.afiliados || 0) - (a.afiliados || 0));
+  const gsByCont = [...gsList].sort((a, b) => (b.contratos || 0) - (a.contratos || 0));
+
+  const sectoresEmpGroup = {
+    title: "Empresas por gran sector",
+    subtitle: `${fmtInt(keSc.valor)} empresas inscritas`,
+    legend: [{ tone: "green-deep", label: "Empresas inscritas" }],
+    rows: gsByEmp.map((gs) => ({
+      name: gs.nombre,
+      pct: gs.empresas_pct,
+      tone: "green-deep",
+      countText: fmtInt(gs.empresas),
+      pctText: fmtPct(gs.empresas_pct, true),
+      tooltip: {
+        head: gs.nombre,
+        tone: "green-deep",
+        rows: [
+          { dot: true, label: "Empresas inscritas", value: fmtInt(gs.empresas), sub: `(${fmtPct(gs.empresas_pct, false)})` },
+          { label: "Afiliados que cotizan", value: fmtInt(gs.afiliados), sub: `(${fmtPct(gs.afiliados_pct, false)})`, isSub: true },
+          yoyRow(gs.var_anual_abs, gs.var_anual_pct, { goodWhenPositive: true, nonComparable: cnaeYoyBreak }),
+        ],
+      },
+    })),
+  };
+
+  const sectoresAfGroup = {
+    title: "Afiliados que cotizan por gran sector",
+    subtitle: `${fmtInt(kaSc.valor)} afiliados que cotizan`,
+    legend: [
+      { tone: "teal-deep", label: "Asalariados" },
+      { tone: "teal-light", label: "Autónomos" },
+    ],
+    rows: gsByAf.map((gs) => ({
+      name: gs.nombre,
+      pct: gs.afiliados_pct,
+      subPct: gs.pct_asalariados,
+      seg1Tone: "teal-deep",
+      seg2Tone: "teal-light",
+      fallbackTone: "teal",
+      countText: fmtInt(gs.afiliados),
+      pctText: fmtPct(gs.afiliados_pct, true),
+      tooltip: {
+        head: gs.nombre,
+        tone: "teal-deep",
+        rows: [
+          { dot: true, label: "Afiliados que cotizan", value: fmtInt(gs.afiliados), sub: `(${fmtPct(gs.afiliados_pct, false)})` },
+          { label: "Asalariados", value: fmtInt(gs.afiliados_asalariados), sub: `(${fmtPct(gs.pct_asalariados, false)})`, isSub: true },
+          { label: "Autónomos", value: fmtInt(gs.afiliados_autonomos), sub: `(${fmtPct(Math.max(0, 100 - (gs.pct_asalariados || 0)), false)})`, isSub: true },
+          yoyRow(gs.afiliados_yoy_abs, gs.afiliados_yoy_pct, { goodWhenPositive: true, nonComparable: cnaeYoyBreak }),
+        ],
+      },
+    })),
+  };
+
+  const sectoresContGroup = {
+    title: "Contratos por gran sector",
+    subtitle: `${fmtInt(kcSc.valor)} contratos registrados`,
+    legend: isProvisionalCont
+      ? [{ tone: "blue-light", label: "Contratos registrados (avance provisional)" }]
+      : [
+          { tone: "blue-deep", label: "Indefinidos" },
+          { tone: "blue-light", label: "Temporales y otros" },
+        ],
+    rows: gsByCont.map((gs) => {
+      const hasInd = !isProvisionalCont && gs.pct_indefinidos !== null && gs.pct_indefinidos !== undefined;
+      return {
+        name: gs.nombre,
+        pct: gs.contratos_pct,
+        ...(hasInd
+          ? { subPct: gs.pct_indefinidos, seg1Tone: "blue-deep", seg2Tone: "blue-light", fallbackTone: "blue" }
+          : { tone: "blue-light" }),
+        countText: fmtInt(gs.contratos),
+        pctText: fmtPct(gs.contratos_pct, true),
+        tooltip: {
+          head: gs.nombre,
+          tone: hasInd ? "blue-deep" : "blue-light",
+          rows: [
+            { dot: true, label: "Contratos registrados", value: fmtInt(gs.contratos), sub: `(${fmtPct(gs.contratos_pct, false)})` },
+            ...(hasInd
+              ? [
+                  { label: "Indefinidos", value: fmtInt(gs.contratos_indefinidos), sub: `(${fmtPct(gs.pct_indefinidos, false)})`, isSub: true },
+                  { label: "Temporales y otros", value: fmtInt(gs.contratos_temporales), sub: `(${fmtPct(Math.max(0, 100 - (gs.pct_indefinidos || 0)), false)})`, isSub: true },
+                ]
+              : []),
+            yoyRow(gs.contratos_yoy_abs, gs.contratos_yoy_pct, { goodWhenPositive: true, nonComparable: contSectorYoyBreak }),
+          ],
+        },
+      };
+    }),
+  };
+
+  return kpiMatrixView({
+    rows: 1,
+    cols: 4,
+    reading: textos.vista_1 || [],
+    readingLabel: "Síntesis de la estructura económica",
+    cards: [
+      {
+        type: "simple",
+        tone: "green",
+        label: isMulti ? "Empresas inscritas (media)" : "Empresas inscritas",
+        value: fmtInt(keSc.valor),
+        stats: deltaStats(keSc, true),
+      },
+      {
+        type: "simple",
+        tone: "teal",
+        label: isMulti ? "Afiliados que cotizan (media)" : "Afiliados que cotizan",
+        value: fmtInt(kaSc.valor),
+        stats: deltaStats(kaSc, true),
+      },
+      {
+        type: "simple",
+        tone: "teal",
+        label: isMulti ? "Afiliados que residen (media)" : "Afiliados que residen",
+        value: fmtInt(krSc.valor),
+        stats: deltaStats(krSc, true),
+      },
+      {
+        type: "simple",
+        tone: "blue",
+        label: "Contratos registrados",
+        value: fmtInt(kcSc.valor),
+        stats: deltaStats(kcSc, true),
+      },
+    ],
+    footer: [
+      nestedCirclesStrip({
+        ariaLabel: "Peso territorial de Santa Cruz, Tenerife y la provincia dentro de Canarias en empresas, afiliación y contratación",
+        groups: [empMatrioska, afMatrioska, contMatrioska],
+      }),
+      rankedBarsStrip({
+        cols: 3,
+        compact: true,
+        ariaLabel: "Distribución por grandes sectores en empresas, afiliados que cotizan y contratos registrados",
+        groups: [sectoresEmpGroup, sectoresAfGroup, sectoresContGroup],
+      }),
+    ],
+  });
+});
+
+// View 2 · Posición territorial (2×4 focused spotlight matrix: Tenerife & Canarias × 4 indicators)
+const SHORT_MUN_NAMES = {
+  "38038": "Santa Cruz",
+  "35016": "Las Palmas GC",
+  "38023": "La Laguna",
+  "35019": "S. Bartolomé T.",
+  "38028": "Puerto de la Cruz",
+  "38017": "Granadilla",
+  "38026": "La Orotava",
+  "38035": "Los Realejos",
+};
+const shortMun = (d) => SHORT_MUN_NAMES[d.id] || d.nombre;
+
+const SPOT_COL_SPECS = [
+  {
+    id: "empresas",
+    title: "Empresas inscritas",
+    tone: "green",
+    fmtVal: (v) => fmtInt(v),
+    unitLabel: "Empresas inscritas",
+    diffUnit: "emp.",
+  },
+  {
+    id: "afiliados",
+    title: "Afiliados que cotizan",
+    tone: "teal",
+    fmtVal: (v) => fmtInt(v),
+    unitLabel: "Afiliados que cotizan",
+    diffUnit: "afil.",
+  },
+  {
+    id: "atraccion",
+    title: "Atracción laboral",
+    tone: "teal",
+    fmtVal: (v) => fmtSignedInt(v),
+    unitLabel: "Saldo neto de atracción",
+    diffUnit: "afil.",
+  },
+  {
+    id: "contratos",
+    title: "Contratos registrados",
+    tone: "blue",
+    fmtVal: (v) => fmtInt(v),
+    unitLabel: "Contratos registrados",
+    diffUnit: "cont.",
+  },
+];
+
+const buildSpotlightMatrix = (
+  munData = {},
+  {
+    includeEmp = true,
+    includeCont = true,
+    yoyNonComparable = false,
+    contYoyNonComparable = false,
+    ariaLabel = "",
+    reading = [],
+    readingLabel = "",
+  } = {}
+) => {
+  const colSpecs = SPOT_COL_SPECS.filter(
+    (c) => (c.id !== "empresas" || includeEmp) && (c.id !== "contratos" || includeCont)
+  );
+  const scopeDefs = [
+    { id: "tenerife", label: "Tenerife", showIslandTag: false },
+    { id: "canarias", label: "Canarias", showIslandTag: true },
+  ];
+
+  const rows = scopeDefs.map((scDef) => {
+    const scObj = munData[scDef.id] || {};
+    const nMuns = scObj.total_municipios || 0;
+    const indMap = scObj.indicadores || {};
+
+    const cells = colSpecs.map((col) => {
+      const block = indMap[col.id] || { posicion_sc: 0, total_municipios: nMuns, ventana: [] };
+      const ventana = block.ventana || [];
+      const maxVal = Math.max(1, ...ventana.map((it) => Math.max(0, Number(it.valor) || 0)));
+
+      const items = ventana.map((it) => {
+        const valText = col.fmtVal(it.valor);
+        let subText = "";
+        if (col.id === "atraccion") {
+          subText = it.ratio_atraccion !== null && it.ratio_atraccion !== undefined ? `${fmtDec(it.ratio_atraccion, 2)}×` : "";
+        } else if (it.peso_pct !== null && it.peso_pct !== undefined) {
+          subText = fmtPct(it.peso_pct, false);
+        }
+
+        const tipRows = [
+          {
+            dot: true,
+            label: col.unitLabel,
+            value: valText,
+            sub: col.id !== "atraccion" && it.peso_pct !== null && it.peso_pct !== undefined
+              ? `(${fmtPct(it.peso_pct, false)} de ${scDef.label})`
+              : (col.id === "atraccion" && it.ratio_atraccion !== null && it.ratio_atraccion !== undefined
+                  ? `(${fmtDec(it.ratio_atraccion, 2)}×)`
+                  : ""),
+          },
+        ];
+        if (col.id === "atraccion") {
+          tipRows.push(
+            { label: "Afiliados que cotizan", value: fmtInt(it.cotizacion), isSub: true },
+            { label: "Afiliados que residen", value: fmtInt(it.residencia), isSub: true }
+          );
+        }
+        const colYoyBreak = col.id === "contratos" ? contYoyNonComparable : yoyNonComparable;
+        tipRows.push(
+          yoyRow(it.var_anual_abs, it.var_anual_pct, { goodWhenPositive: true, nonComparable: colYoyBreak })
+        );
+        if (!it.es_sc && it.diff_vs_sc !== null && it.diff_vs_sc !== undefined) {
+          tipRows.push({
+            label: "Diferencia vs. Santa Cruz",
+            value: `${fmtSignedInt(it.diff_vs_sc)} ${col.diffUnit}`,
+            section: true,
+          });
+        }
+
+        return {
+          pos: it.pos,
+          rel: it.rel,
+          name: shortMun(it),
+          valueText: valText,
+          subText,
+          barPct: Number(it.valor) > 0 ? (Number(it.valor) * 100) / maxVal : 0,
+          ariaLabel: `${it.pos}.º de ${block.total_municipios} en ${scDef.label}, ${it.nombre}: ${valText}${subText ? ` (${subText})` : ""}`,
+          tooltip: {
+            head: `${it.pos}.º · ${it.nombre}`,
+            tag: scDef.showIslandTag && it.isla ? it.isla : scDef.label,
+            rows: tipRows,
+          },
+        };
+      });
+
+      return { items };
+    });
+
+    return {
+      id: scDef.id,
+      label: scDef.label,
+      meta: nMuns ? `${nMuns} municipios` : "",
+      cells,
+    };
+  });
+
+  return rankedSpotlightMatrixView({
+    columns: colSpecs.map(({ id, title, tone }) => ({ id, title, tone })),
+    rows,
+    ariaLabel,
+    reading,
+    readingLabel,
+  });
+};
+
+deck.setView("2", () =>
+  buildSpotlightMatrix(m.municipios || {}, {
+    ariaLabel: "Posición territorial de Santa Cruz en Tenerife y Canarias en empresas, afiliados que cotizan, atracción laboral y contratación",
+    reading: textos.vista_2 || [],
+    readingLabel: "Síntesis de posición territorial",
+  })
+);
+
+// View 3 · Actividad económica (4-column borderless sortable matrix with inline variations & all branches)
+deck.setView("3", () => {
+  const contRamasDisp = meta.contratos_ramas_disponibles !== false;
+  const branchesPrevBreak = meta.comparacion_ramas_prev_valida === false;
+  const contBranchesPrevBreak = meta.comparacion_contratos_ramas_prev_valida === false;
+  const saldoTotSc = Number(k.saldo_atraccion_sc?.valor) || 0;
+
+  const branchItems = ramas.map((r) => {
+    const isAapp = Boolean(r.es_aapp);
+    const hasCont = r.contratos !== null && r.contratos !== undefined;
+
+    const tipRows = [];
+    if (isAapp) {
+      tipRows.push({
+        dot: true,
+        tone: "green-deep",
+        label: "Empresas inscritas",
+        value: "No aplica",
+        sub: "(AAPP)",
+      });
+    } else {
+      tipRows.push({
+        dot: true,
+        tone: "green-deep",
+        label: "Empresas inscritas",
+        value: fmtInt(r.empresas),
+        sub: `(${fmtPct(r.empresas_pct, false)})`,
+      });
+      const empPrevRow = prevRow(r.empresas_prev_abs, r.empresas_prev_pct, {
+        goodWhenPositive: true,
+        nonComparable: branchesPrevBreak,
+      });
+      if (empPrevRow) tipRows.push(empPrevRow);
+      tipRows.push(yoyRow(r.empresas_yoy_abs, r.empresas_yoy_pct, { goodWhenPositive: true, nonComparable: cnaeYoyBreak }));
+    }
+
+    const afPrevRow = prevRow(r.afiliados_prev_abs, r.afiliados_prev_pct, {
+      goodWhenPositive: true,
+      nonComparable: branchesPrevBreak,
+    });
+    const saldoPrevRow = prevRow(r.saldo_prev_abs, r.saldo_prev_pct, {
+      goodWhenPositive: true,
+      nonComparable: branchesPrevBreak,
+    });
+    tipRows.push(
+      {
+        dot: true,
+        tone: "teal-deep",
+        label: "Afiliados que cotizan",
+        value: fmtInt(r.afiliados),
+        sub: `(${fmtPct(r.afiliados_pct, false)})`,
+        section: true,
+      },
+      ...(afPrevRow ? [afPrevRow] : []),
+      yoyRow(r.afiliados_yoy_abs, r.afiliados_yoy_pct, { goodWhenPositive: true, nonComparable: cnaeYoyBreak }),
+      {
+        dot: true,
+        tone: "teal",
+        label: "Atracción laboral",
+        value: fmtSignedInt(r.saldo_atraccion),
+        sub: r.ratio_atraccion !== null && r.ratio_atraccion !== undefined ? `(${fmtDec(r.ratio_atraccion, 2)}×)` : "",
+        section: true,
+      },
+      {
+        label: "Afiliados que residen",
+        value: fmtInt(r.residentes),
+        isSub: true,
+      },
+      ...(saldoPrevRow ? [saldoPrevRow] : []),
+      yoyRow(r.saldo_yoy_abs, r.saldo_yoy_pct, { goodWhenPositive: true, nonComparable: cnaeYoyBreak })
+    );
+
+    if (hasCont) {
+      tipRows.push({
+        dot: true,
+        tone: "blue-deep",
+        label: "Contratos registrados",
+        value: fmtInt(r.contratos),
+        sub: r.contratos_pct !== null && r.contratos_pct !== undefined ? `(${fmtPct(r.contratos_pct, false)})` : "",
+        section: true,
+      });
+      const contPrevRow = prevRow(r.contratos_prev_abs, r.contratos_prev_pct, {
+        goodWhenPositive: true,
+        nonComparable: branchesPrevBreak || contBranchesPrevBreak,
+      });
+      if (contPrevRow) tipRows.push(contPrevRow);
+      tipRows.push(yoyRow(r.contratos_yoy_abs, r.contratos_yoy_pct, { goodWhenPositive: true, nonComparable: contSectorYoyBreak }));
+    } else if (!contRamasDisp) {
+      tipRows.push({
+        dot: true,
+        tone: "blue-light",
+        label: "Contratos registrados",
+        value: "—",
+        sub: "(cambio CNAE)",
+        section: true,
+      });
+    }
+
+    return {
+      key: r.codigo,
+      label: r.nombre,
+      shortLabel: r.nombre_corto || r.nombre,
+      tooltip: {
+        head: r.nombre,
+        tag: r.codigo ? `Sección ${r.codigo}` : "",
+        accentTone: "teal-deep",
+        rows: tipRows,
+      },
+      raw: r,
+    };
+  });
+
+  const makeDeltas = (prefix) => [
+    ...(prevShortLbl
+      ? [{
+          id: "prev",
+          label: prevShortLbl,
+          get: (it) => it.raw[`${prefix}_prev_abs`],
+          fmt: (v, it) => fmtDeltaAbsPct(v, it.raw[`${prefix}_prev_pct`]),
+        }]
+      : []),
+    {
+      id: "yoy",
+      label: "anual",
+      get: (it) => it.raw[`${prefix}_yoy_abs`],
+      fmt: (v, it) => fmtDeltaAbsPct(v, it.raw[`${prefix}_yoy_pct`]),
+    },
+  ];
+
+  const columns = [
+    {
+      id: "empresas",
+      label: "Empresas inscritas",
+      tone: "green",
+      toneBase: "green-deep",
+      barScale: "pct100",
+      higherBetter: true,
+      getVal: (it) => it.raw.empresas,
+      getPct: (it) => (it.raw.es_aapp ? null : it.raw.empresas_pct),
+      fmtVal: (v) => fmtInt(v),
+      fmtPct: (p) => fmtPct(p, true),
+      nullLabel: (it) => (it.raw.es_aapp ? "No aplica (AAPP)" : "—"),
+      deltas: makeDeltas("empresas"),
+    },
+    {
+      id: "afiliados",
+      label: "Afiliados que cotizan",
+      tone: "teal",
+      toneBase: "teal-deep",
+      barScale: "pct100",
+      higherBetter: true,
+      getVal: (it) => it.raw.afiliados,
+      getPct: (it) => it.raw.afiliados_pct,
+      fmtVal: (v) => fmtInt(v),
+      fmtPct: (p) => fmtPct(p, true),
+      deltas: makeDeltas("afiliados"),
+    },
+    {
+      id: "atraccion",
+      label: "Atracción laboral",
+      tone: "teal",
+      toneBase: "teal",
+      barScale: "pct100",
+      higherBetter: true,
+      getVal: (it) => it.raw.saldo_atraccion,
+      getPct: (it) => (saldoTotSc > 0 && it.raw.saldo_atraccion > 0 ? (it.raw.saldo_atraccion * 100) / saldoTotSc : 0),
+      getSuffix: (it) =>
+        it.raw.ratio_atraccion !== null && it.raw.ratio_atraccion !== undefined
+          ? `${fmtDec(it.raw.ratio_atraccion, 2)}×`
+          : "",
+      fmtVal: (v) => fmtSignedInt(v),
+      deltas: makeDeltas("saldo"),
+    },
+    {
+      id: "contratos",
+      label: "Contratos registrados",
+      tone: "blue",
+      toneBase: "blue-deep",
+      barScale: "pct100",
+      higherBetter: true,
+      getVal: (it) => it.raw.contratos,
+      getPct: (it) => it.raw.contratos_pct,
+      fmtVal: (v) => fmtInt(v),
+      fmtPct: (p) => fmtPct(p, true),
+      nullLabel: () => (contRamasDisp ? "—" : "Cambio CNAE"),
+      deltas: makeDeltas("contratos"),
+    },
+  ];
+
+  return rankingMatrixExplorerView({
+    columns,
+    initialSortCol: "empresas",
+    initialSortDir: "desc",
+    state: branchExplorerState,
+    centerLabel: "Rama de actividad",
+    groupLabel: "Actividad económica",
+    switchLabel: "Rama",
+    backLabel: "Volver",
+    defaultAccent: "teal-deep",
+    items: branchItems,
+    ariaLabel: `Comparador por ramas de actividad económica (${meta.cnae_referencia})`,
+    reading: textos.vista_3 || [],
+    readingLabel: "Síntesis por ramas de actividad económica",
+    buildDetail: (item) => {
+      const r = item.raw;
+      const isAapp = Boolean(r.es_aapp);
+      const hasCont = r.contratos !== null && r.contratos !== undefined;
+      const titleRef = r.codigo ? `Sección ${r.codigo} · ${meta.cnae_referencia}` : "";
+
+      const branchDeltaStats = (prefix) =>
+        buildDeltaStats({
+          prevAbs: r[`${prefix}_prev_abs`],
+          prevPct: r[`${prefix}_prev_pct`],
+          yoyAbs: r[`${prefix}_yoy_abs`],
+          yoyPct: r[`${prefix}_yoy_pct`],
+          prevLabel: prevLbl,
+          goodWhenPositive: true,
+          mode: "absPct",
+        });
+
+      const empStats = isAapp ? [{ value: "No aplica", label: "sector público excluido" }] : branchDeltaStats("empresas");
+      const afStats = branchDeltaStats("afiliados");
+      const resStats = branchDeltaStats("residentes");
+      const contStats = hasCont
+        ? branchDeltaStats("contratos")
+        : (!contRamasDisp ? [{ value: "Cambio CNAE" }] : []);
+
+      const stats = [
+        {
+          label: isMulti ? "Empresas inscritas (media)" : "Empresas inscritas",
+          tone: "green",
+          value: isAapp ? "—" : fmtInt(r.empresas),
+          stats: empStats,
+        },
+        {
+          label: isMulti ? "Afiliados que cotizan (media)" : "Afiliados que cotizan",
+          tone: "teal",
+          value: fmtInt(r.afiliados),
+          stats: afStats,
+        },
+        {
+          label: isMulti ? "Afiliados que residen (media)" : "Afiliados que residen",
+          tone: "teal",
+          value: fmtInt(r.residentes),
+          stats: resStats,
+        },
+        {
+          label: "Contratos registrados",
+          tone: "blue",
+          value: hasCont ? fmtInt(r.contratos) : "—",
+          stats: contStats,
+        },
+      ];
+
+      const terr = r.territorio || {};
+      const matrioskaGroups = [];
+      if (!isAapp && terr.empresas) {
+        matrioskaGroups.push(
+          buildTerrMatrioska({
+            title: "Peso territorial de las empresas",
+            tone: "green",
+            sc: terr.empresas.sc,
+            tf: terr.empresas.tenerife,
+            prov: terr.empresas.provincia,
+            can: terr.empresas.canarias,
+            pesoTf: terr.empresas.peso_tenerife_pct,
+            pesoProv: terr.empresas.peso_provincia_pct,
+            pesoCan: terr.empresas.peso_canarias_pct,
+            prevNonComparable: branchesPrevBreak,
+            yoyNonComparable: cnaeYoyBreak,
+          })
+        );
+      }
+      if (terr.afiliados) {
+        matrioskaGroups.push(
+          buildTerrMatrioska({
+            title: "Peso territorial de la afiliación",
+            tone: "teal",
+            sc: terr.afiliados.sc,
+            tf: terr.afiliados.tenerife,
+            prov: terr.afiliados.provincia,
+            can: terr.afiliados.canarias,
+            pesoTf: terr.afiliados.peso_tenerife_pct,
+            pesoProv: terr.afiliados.peso_provincia_pct,
+            pesoCan: terr.afiliados.peso_canarias_pct,
+            prevNonComparable: branchesPrevBreak,
+            yoyNonComparable: cnaeYoyBreak,
+          })
+        );
+      }
+      if (terr.contratos) {
+        matrioskaGroups.push(
+          buildTerrMatrioska({
+            title: "Peso territorial de la contratación",
+            tone: "blue",
+            sc: terr.contratos.sc,
+            tf: terr.contratos.tenerife,
+            prov: terr.contratos.provincia,
+            can: terr.contratos.canarias,
+            pesoTf: terr.contratos.peso_tenerife_pct,
+            pesoProv: terr.contratos.peso_provincia_pct,
+            pesoCan: terr.contratos.peso_canarias_pct,
+            prevNonComparable: branchesPrevBreak || contBranchesPrevBreak,
+            yoyNonComparable: cnaeYoyBreak || contSectorYoyBreak,
+          })
+        );
+      }
+
+      const matrioskasEl = matrioskaGroups.length
+        ? nestedCirclesStrip({
+            ariaLabel: `Peso territorial de Santa Cruz, Tenerife y la provincia dentro de Canarias en ${r.nombre}`,
+            groups: matrioskaGroups,
+          })
+        : null;
+
+      const hasContMun = Boolean(r.municipios?.tenerife?.indicadores?.contratos);
+      const posTerrEl = r.municipios
+        ? buildSpotlightMatrix(r.municipios, {
+            includeEmp: !isAapp,
+            includeCont: hasContMun,
+            yoyNonComparable: cnaeYoyBreak,
+            contYoyNonComparable: cnaeYoyBreak || contSectorYoyBreak,
+            ariaLabel: `Posición territorial de Santa Cruz en Tenerife y Canarias en ${r.nombre}`,
+          })
+        : null;
+
+      return {
+        breadcrumbGroup: "Actividad económica",
+        title: r.nombre,
+        titleRef,
+        legend: [],
+        stats,
+        structureTabLabel: "Estructura",
+        profileTabLabel: "Posición territorial",
+        blocks: matrioskasEl ? [{ element: matrioskasEl, fullWidth: true }] : [],
+        profileElement: posTerrEl,
+      };
+    },
+  });
+});
+return {report,m,textos,meta,k,est,ramas,prevLbl,prevShortLbl,isMulti,deltaStats,pctDeltaRow,absPctDeltaRow,scopeExtraRows,prevRow,yoyRow,cnaeYoyBreak,contSectorYoyBreak,buildTerrMatrioska,SHORT_MUN_NAMES,shortMun,SPOT_COL_SPECS,buildSpotlightMatrix};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:d2e451c3:--></div>
+<div class="observablehq observablehq--block"><!--:3214b735:--></div>
+<div class="observablehq observablehq--block"><!--:758c9768:--></div>
+</main>
+</div>
+</body>
+</html>

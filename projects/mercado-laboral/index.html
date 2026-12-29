@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Mercado Laboral | Observatorio Socioeconómico | Portal de Datos · Sociedad de Desarrollo</title>
+
+<link rel="preload" as="style" href="../../_import/style.195364d8.css">
+<link rel="stylesheet" type="text/css" href="../../_import/style.195364d8.css">
+<link rel="modulepreload" href="../../_observablehq/client.bff5e309.js">
+<link rel="modulepreload" href="../../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../../_observablehq/stdlib.099e91c9.js">
+<link rel="modulepreload" href="../../_import/components/index.fe248205.js">
+<link rel="modulepreload" href="../../_import/data/mercado-laboral/loaders.3f1efc2d.js">
+<link rel="modulepreload" href="../../_import/components/deck.2a36b192.js">
+<link rel="modulepreload" href="../../_import/components/stats.26cf804d.js">
+<link rel="modulepreload" href="../../_import/components/ui.0c03e468.js">
+<link rel="modulepreload" href="../../_import/components/kpi.5c02f6c5.js">
+<link rel="modulepreload" href="../../_import/components/bars.99dc83e0.js">
+<link rel="modulepreload" href="../../_import/components/lines.525d4cc7.js">
+<link rel="modulepreload" href="../../_import/components/lines-evolution.6919eb32.js">
+<link rel="modulepreload" href="../../_import/components/distributions.56059407.js">
+<link rel="modulepreload" href="../../_import/components/nested-circles.6f656f3e.js">
+<link rel="modulepreload" href="../../_import/components/pyramid.a8a5251c.js">
+<link rel="modulepreload" href="../../_import/components/cards.42a7d3e6.js">
+<link rel="modulepreload" href="../../_import/components/observatorio-views.e35ed253.js">
+<link rel="modulepreload" href="../../_import/components/territorial-views.cb6b3e88.js">
+<link rel="modulepreload" href="../../_import/components/crossfilter-mirror.b8ede3cf.js">
+<link rel="modulepreload" href="../../_import/components/ranking-explorer.24513b86.js">
+<link rel="modulepreload" href="../../_import/components/embed.10ae5c43.js">
+<link rel="modulepreload" href="../../_import/components/theme.5f229fee.js">
+<link rel="modulepreload" href="../../_import/components/dom.515bfffe.js">
+<link rel="modulepreload" href="../../_import/components/svg-core.7fbae578.js">
+<link rel="modulepreload" href="../../_import/components/lines-shared.f2567c45.js">
+<link rel="modulepreload" href="../../_import/components/territorial-shared.910eb4ca.js">
+<link rel="modulepreload" href="../../_import/components/mirror-shared.7d6ad410.js">
+<meta name="text-scale" content="scale">
+<script>(function(){var p=new URLSearchParams(location.search);var embedded=false;try{embedded=p.get("embed")==="1"||window.self!==window.top;}catch(e){embedded=true;}if(embedded){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
+<link rel="icon" type="image/svg+xml" href="../../_file/images/favicon.19554102.svg">
+<link rel="icon" type="image/png" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="apple-touch-icon" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="stylesheet" href="../../_file/fonts/fonts.a1d6505b.css">
+<script type="module">
+
+import {define} from "../../_observablehq/client.bff5e309.js";
+import {registerFile} from "../../_observablehq/stdlib.099e91c9.js";
+
+registerFile("../../data/mercado-laboral/evolution.json", {"name":"../../data/mercado-laboral/evolution.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/evolution.32778dab.json","lastModified":1798543320600,"size":67543});
+registerFile("../../data/mercado-laboral/latest.json", {"name":"../../data/mercado-laboral/latest.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/latest.2fcf1e1a.json","lastModified":1798543320600,"size":145402});
+registerFile("../../data/mercado-laboral/periods.json", {"name":"../../data/mercado-laboral/periods.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods.3c1480fd.json","lastModified":1798543320600,"size":1681});
+registerFile("../../data/mercado-laboral/periods/2026-03.json", {"name":"../../data/mercado-laboral/periods/2026-03.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-03.7cfea9ae.json","lastModified":1798543320602,"size":145795});
+registerFile("../../data/mercado-laboral/periods/2026-04.json", {"name":"../../data/mercado-laboral/periods/2026-04.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-04.e2f39012.json","lastModified":1798543320601,"size":143335});
+registerFile("../../data/mercado-laboral/periods/2026-05.json", {"name":"../../data/mercado-laboral/periods/2026-05.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-05.96ca3c58.json","lastModified":1798543320601,"size":144128});
+registerFile("../../data/mercado-laboral/periods/2026-06.json", {"name":"../../data/mercado-laboral/periods/2026-06.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-06.b41fef01.json","lastModified":1798543320602,"size":145128});
+registerFile("../../data/mercado-laboral/periods/2026-07.json", {"name":"../../data/mercado-laboral/periods/2026-07.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-07.52df5867.json","lastModified":1798543320602,"size":146250});
+registerFile("../../data/mercado-laboral/periods/2026-08.json", {"name":"../../data/mercado-laboral/periods/2026-08.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-08.64a8725f.json","lastModified":1798543320601,"size":144895});
+registerFile("../../data/mercado-laboral/periods/2026-09.json", {"name":"../../data/mercado-laboral/periods/2026-09.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-09.b70e8a21.json","lastModified":1798543320602,"size":145424});
+registerFile("../../data/mercado-laboral/periods/2026-10.json", {"name":"../../data/mercado-laboral/periods/2026-10.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-10.55b6f522.json","lastModified":1798543320601,"size":146508});
+registerFile("../../data/mercado-laboral/periods/2026-11.json", {"name":"../../data/mercado-laboral/periods/2026-11.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-11.2fcf1e1a.json","lastModified":1798543320601,"size":145402});
+registerFile("../../data/mercado-laboral/periods/2026-T2.json", {"name":"../../data/mercado-laboral/periods/2026-T2.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-T2.eb6942f2.json","lastModified":1798543320601,"size":151440});
+registerFile("../../data/mercado-laboral/periods/2026-T3.json", {"name":"../../data/mercado-laboral/periods/2026-T3.json","mimeType":"application/json","path":"../../_file/data/mercado-laboral/periods/2026-T3.740f3e15.json","lastModified":1798543320601,"size":153387});
+
+define({id: "2f72718d", inputs: ["FileAttachment","display"], outputs: ["buildDeltaStats","createEvolutionPanel","crossFilterMirrorView","deltaClass","filterBar","fmtDeltaAbsPct","fmtInt","fmtPctBase","fmtSignedPct","granularityMeta","kpiMatrixView","loadPeriodPayload","methodologySheetView","nestedCirclesStrip","rankedBarsStrip","rankingMatrixExplorerView","viewDeck","yearPeriodControls","PERIOD_LOADERS","fmtPct","periodsCatalog","latest","evolution","VIEWS","deck"], body: async (FileAttachment,display) => {
+const [{buildDeltaStats, createEvolutionPanel, crossFilterMirrorView, deltaClass, filterBar, fmtDeltaAbsPct, fmtInt, fmtPct: fmtPctBase, fmtSignedPct, granularityMeta, kpiMatrixView, loadPeriodPayload, methodologySheetView, nestedCirclesStrip, rankedBarsStrip, rankingMatrixExplorerView, viewDeck, yearPeriodControls}, {PERIOD_LOADERS}] = await Promise.all([import("../../_import/components/index.fe248205.js"), import("../../_import/data/mercado-laboral/loaders.3f1efc2d.js")]);
+
+const fmtPct = (v, smallLtZeroOne = true) => fmtPctBase(v, smallLtZeroOne);
+
+const [periodsCatalog, latest, evolution] = await Promise.all([
+  FileAttachment("../../data/mercado-laboral/periods.json").json(),
+  FileAttachment("../../data/mercado-laboral/latest.json").json(),
+  FileAttachment("../../data/mercado-laboral/evolution.json").json(),
+]);
+
+const VIEWS = [
+  {
+    id: "1",
+    label: "Estructura",
+    title: "Estructura del mercado laboral",
+    subtitle: "Visión general del paro y los contratos en Santa Cruz, su peso territorial y cómo se distribuyen",
+  },
+  {
+    id: "2",
+    label: "Perfil sociodemográfico",
+    title: "Perfil sociodemográfico",
+    subtitle: "Quién está en paro y a quién se contrata. Pulsa cualquier fila para filtrar y cruzar sexo, edad, estudios y nacionalidad",
+  },
+  {
+    id: "3",
+    label: "Actividad económica",
+    title: "Radiografía por actividad económica",
+    subtitle: "Paro registrado y contratación por rama, con variación respecto al periodo anterior e interanual. Pulsa una cabecera para ordenar o una fila para abrir su detalle",
+  },
+  {
+    id: "4",
+    label: "Ocupaciones",
+    title: "Radiografía por ocupaciones",
+    subtitle: "Paro registrado y contratación por grupo ocupacional, con variación respecto al periodo anterior e interanual. Pulsa una cabecera para ordenar o una fila para abrir su detalle",
+  },
+  {
+    id: "5",
+    label: "Evolución histórica",
+    title: "Evolución histórica del paro y de la contratación",
+    subtitle: "Trayectoria histórica del paro y la contratación en Santa Cruz, comparativa territorial y desglose por colectivos",
+  },
+  {
+    id: "6",
+    label: "Fuentes",
+    title: "Fuentes oficiales",
+    subtitle: "Organismos, operaciones estadísticas y enlaces directos a los registros oficiales utilizados",
+  },
+];
+
+const deck = viewDeck({
+  title: "Mercado laboral,",
+  titleAccent: "en datos.",
+  subtitle: "Paro y contratos registrados en Santa Cruz de Tenerife",
+  readingCollapsedByDefault: true,
+  views: VIEWS,
+});
+
+display(deck.element);
+return {buildDeltaStats,createEvolutionPanel,crossFilterMirrorView,deltaClass,filterBar,fmtDeltaAbsPct,fmtInt,fmtPctBase,fmtSignedPct,granularityMeta,kpiMatrixView,loadPeriodPayload,methodologySheetView,nestedCirclesStrip,rankedBarsStrip,rankingMatrixExplorerView,viewDeck,yearPeriodControls,PERIOD_LOADERS,fmtPct,periodsCatalog,latest,evolution,VIEWS,deck};
+}});
+
+define({id: "a56efe8c", inputs: ["yearPeriodControls","periodsCatalog","latest","Generators","createEvolutionPanel","evolution","deck","filterBar","methodologySheetView"], outputs: ["periodControls","selectedPeriod","viewState","TERR_SERIES_REFS","EVO_CATALOG","evoPanel"], body: (yearPeriodControls,periodsCatalog,latest,Generators,createEvolutionPanel,evolution,deck,filterBar,methodologySheetView) => {
+const periodControls = yearPeriodControls({
+  periods: periodsCatalog.periods,
+  value: periodsCatalog.default || latest.meta.periodo,
+});
+const selectedPeriod = Generators.input(periodControls.input);
+
+const viewState = {
+  demo: { filters: [] },
+  cnae: { sortColId: "paro", sortDir: "desc", activeKey: null, activeDetailTabId: "estructura" },
+  cno: { sortColId: "paro", sortDir: "desc", activeKey: null, activeDetailTabId: "estructura" },
+  cnaeProfile: { key: null, filters: [] },
+  cnoProfile: { key: null, filters: [] },
+};
+
+const TERR_SERIES_REFS = [
+  { id: "sc", label: "Santa Cruz de Tenerife", strokeWidth: 2.6 },
+  { id: "tenerife", label: "Tenerife", strokeWidth: 2.0 },
+  { id: "provincia_sc", label: "Provincia de S/C de Tenerife", strokeWidth: 2.0 },
+  { id: "canarias", label: "Canarias", strokeWidth: 2.0 },
+];
+
+const EVO_CATALOG = [
+  {
+    id: "paro_sc",
+    group: "Paro registrado",
+    label: "Paro total y larga duración",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "territorial",
+    metricKey: "paro",
+    refsTitle: "Series",
+    refs: [
+      { id: "sc", label: "Paro total", strokeWidth: 2.6 },
+      { id: "pld_sc", label: "Larga duración (>12m)", strokeWidth: 2.2 },
+    ],
+    defaults: ["sc", "pld_sc"],
+    sourceShort: "SEPE / OBECAN",
+    note: () => "Personas registradas en paro en Santa Cruz y paro de larga duración (>12 meses)",
+  },
+  {
+    id: "paro_terr",
+    group: "Paro registrado",
+    label: "Paro frente a Tenerife y Canarias",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "territorial",
+    metricKey: "paro",
+    refsTitle: "Territorios",
+    refs: TERR_SERIES_REFS,
+    defaults: ["sc", "tenerife", "provincia_sc", "canarias"],
+    sourceShort: "SEPE / ISTAC",
+    note: () => "Personas registradas en paro en Santa Cruz, Tenerife, la provincia y Canarias",
+  },
+  {
+    id: "paro_cobertura",
+    group: "Paro registrado",
+    label: "Paro por prestaciones",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "colectivos",
+    metricKey: "paro_cobertura",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "sin_prestacion", label: "Sin prestación" },
+      { id: "subsidio_rai", label: "Subsidio y RAI" },
+      { id: "contributiva", label: "Prestación contributiva" },
+    ],
+    defaults: ["sin_prestacion", "subsidio_rai", "contributiva"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Personas en paro en Santa Cruz según cobertura prestacional",
+  },
+  {
+    id: "paro_sexo",
+    group: "Paro registrado",
+    label: "Paro por sexo",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "colectivos",
+    metricKey: "paro_sexo",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "mujeres", label: "Mujeres" },
+      { id: "hombres", label: "Hombres" },
+    ],
+    defaults: ["mujeres", "hombres"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Personas en paro en Santa Cruz por sexo",
+  },
+  {
+    id: "paro_edad",
+    group: "Paro registrado",
+    label: "Paro por edad",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "colectivos",
+    metricKey: "paro_edad",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "mas_45", label: "45 o más años" },
+      { id: "de_25_a_44", label: "De 25 a 44 años" },
+      { id: "menor_25", label: "Menores de 25 años" },
+    ],
+    defaults: ["mas_45", "de_25_a_44", "menor_25"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Personas en paro en Santa Cruz por grupos de edad",
+  },
+  {
+    id: "paro_nivel",
+    group: "Paro registrado",
+    label: "Paro por nivel formativo",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "colectivos",
+    metricKey: "paro_nivel",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "primaria", label: "Educación primaria" },
+      { id: "secundaria", label: "Educación secundaria" },
+      { id: "universitarios", label: "Estudios universitarios" },
+      { id: "fp", label: "Formación Profesional" },
+      { id: "sin_estudios", label: "Sin estudios" },
+      { id: "desconocido", label: "No consta" },
+    ],
+    defaults: ["primaria", "secundaria", "universitarios", "fp"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Personas en paro en Santa Cruz por nivel formativo",
+  },
+  {
+    id: "paro_nacionalidad",
+    group: "Paro registrado",
+    label: "Paro por nacionalidad",
+    unit: "pers.",
+    higherBetter: false,
+    sourceBucket: "colectivos",
+    metricKey: "paro_nacionalidad",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "espanola", label: "Española" },
+      { id: "extranjera_no_ue", label: "Extranjera no comunitaria" },
+      { id: "extranjera_ue", label: "Extranjera comunitaria (UE)" },
+    ],
+    defaults: ["espanola", "extranjera_no_ue", "extranjera_ue"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Personas en paro en Santa Cruz por nacionalidad",
+  },
+  {
+    id: "contratos_sc",
+    group: "Contratación",
+    label: "Contratos totales e indefinidos",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "contratos",
+    refsTitle: "Series",
+    refs: [
+      { id: "sc", label: "Contratos totales", strokeWidth: 2.6 },
+      { id: "indefinidos_sc", label: "Contratos indefinidos", strokeWidth: 2.2 },
+    ],
+    defaults: ["sc", "indefinidos_sc"],
+    sourceShort: "SEPE / OBECAN",
+    note: () => "Contratos registrados en Santa Cruz y contratos indefinidos",
+  },
+  {
+    id: "contratos_terr",
+    group: "Contratación",
+    label: "Contratos frente a Tenerife y Canarias",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "territorial",
+    metricKey: "contratos",
+    refsTitle: "Territorios",
+    refs: TERR_SERIES_REFS,
+    defaults: ["sc", "tenerife", "provincia_sc", "canarias"],
+    sourceShort: "SEPE / ISTAC",
+    note: () => "Contratos registrados en Santa Cruz, Tenerife, la provincia y Canarias",
+  },
+  {
+    id: "contratos_modalidad",
+    group: "Contratación",
+    label: "Contratos por modalidad",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "colectivos",
+    metricKey: "contratos_modalidad",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "temp_completo", label: "Temporal tiempo completo" },
+      { id: "temp_parcial", label: "Temporal tiempo parcial" },
+      { id: "indef_inicial", label: "Indefinido inicial" },
+      { id: "conversion", label: "Conversión a indefinido" },
+      { id: "otros", label: "Otros contratos" },
+    ],
+    defaults: ["temp_completo", "indef_inicial", "temp_parcial"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Contratos registrados en Santa Cruz por modalidad y jornada",
+  },
+  {
+    id: "contratos_sexo",
+    group: "Contratación",
+    label: "Contratos por sexo",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "colectivos",
+    metricKey: "contratos_sexo",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "mujeres", label: "Mujeres" },
+      { id: "hombres", label: "Hombres" },
+    ],
+    defaults: ["mujeres", "hombres"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Contratos registrados en Santa Cruz por sexo",
+  },
+  {
+    id: "contratos_edad",
+    group: "Contratación",
+    label: "Contratos por edad",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "colectivos",
+    metricKey: "contratos_edad",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "de_25_a_44", label: "De 25 a 44 años" },
+      { id: "mas_45", label: "45 o más años" },
+      { id: "menor_25", label: "Menores de 25 años" },
+    ],
+    defaults: ["de_25_a_44", "mas_45", "menor_25"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Contratos registrados en Santa Cruz por grupos de edad",
+  },
+  {
+    id: "contratos_nivel",
+    group: "Contratación",
+    label: "Contratos por nivel formativo",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "colectivos",
+    metricKey: "contratos_nivel",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "secundaria", label: "Educación secundaria" },
+      { id: "primaria", label: "Educación primaria" },
+      { id: "universitarios", label: "Estudios universitarios" },
+      { id: "fp", label: "Formación Profesional" },
+      { id: "sin_estudios", label: "Sin estudios" },
+      { id: "desconocido", label: "No consta" },
+    ],
+    defaults: ["secundaria", "primaria", "universitarios", "fp"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Contratos registrados en Santa Cruz por nivel formativo",
+  },
+  {
+    id: "contratos_nacionalidad",
+    group: "Contratación",
+    label: "Contratos por nacionalidad",
+    unit: "cont.",
+    higherBetter: true,
+    sourceBucket: "colectivos",
+    metricKey: "contratos_nacionalidad",
+    refsTitle: "Categorías",
+    refs: [
+      { id: "espanola", label: "Española" },
+      { id: "extranjera_no_ue", label: "Extranjera no comunitaria" },
+      { id: "extranjera_ue", label: "Extranjera comunitaria (UE)" },
+    ],
+    defaults: ["espanola", "extranjera_no_ue", "extranjera_ue"],
+    sourceShort: "OBECAN · Santa Cruz",
+    note: () => "Contratos registrados en Santa Cruz por nacionalidad",
+  },
+];
+
+const evoPanel = createEvolutionPanel({
+  freqOptions: [
+    { value: "mensual", label: "Mensual" },
+    { value: "trimestral", label: "Trimestral" },
+    { value: "semestral", label: "Semestral" },
+    { value: "anual", label: "Anual" },
+  ],
+  defaultFreq: "mensual",
+  reading: latest.textos?.vista_5 || [],
+  readingLabel: "Síntesis de evolución histórica",
+  catalog: EVO_CATALOG.map((item) => ({
+    ...item,
+    getBlock: (freq) => {
+      const block = evolution?.[item.sourceBucket]?.[freq] || {};
+      return { labels: block.labels || [], dict: block[item.metricKey] || {} };
+    },
+  })),
+});
+
+deck.setFilterBar(["1", "2", "3", "4"], filterBar({ left: periodControls.controls }));
+deck.setFilterBar("5", evoPanel.filterBarEl);
+deck.setView("5", () => evoPanel.element);
+
+deck.setView("6", () =>
+  methodologySheetView({
+    caption: "Fuentes oficiales y operaciones estadísticas",
+    sourcesTitle: "",
+    sources: [
+      {
+        entity: "Ministerio de Trabajo y Economía Social",
+        name: "Servicio Público de Empleo Estatal",
+        acronym: "SEPE",
+        operation: "Estadística mensual de Paro Registrado y Contratos por municipios",
+        variables: "Series históricas mensuales de paro registrado total y contratos registrados totales e indefinidos en Santa Cruz de Tenerife, Tenerife, provincia y Canarias.",
+        url: "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-estadisticos/municipios.html",
+        linkLabel: "Consultar en SEPE",
+      },
+      {
+        entity: "Servicio Canario de Empleo",
+        name: "Observatorio Canario de Empleo",
+        acronym: "OBECAN",
+        operation: "Registros ampliados de demanda de empleo, prestaciones y contratación municipal",
+        variables: "Desgloses municipales: antigüedad (&gt;12 meses), cobertura prestacional, modalidades y duración temporal, actividades económicas CNAE, ocupaciones CNO y perfil sociodemográfico.",
+        url: "https://obecan.es/datos/",
+        linkLabel: "Consultar en OBECAN",
+      },
+      {
+        entity: "Gobierno de Canarias",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Estadística de Movimiento Laboral Registrado",
+        variables: "Series consolidadas y contraste territorial entre Santa Cruz de Tenerife, Tenerife, la provincia de Santa Cruz de Tenerife y Canarias.",
+        url: "https://www.gobiernodecanarias.org/istac/estadisticas/empleo/empleo/actividadeconomica/E59021A.html",
+        linkLabel: "Consultar en ISTAC",
+      },
+    ],
+  })
+);
+return {periodControls,selectedPeriod,viewState,TERR_SERIES_REFS,EVO_CATALOG,evoPanel};
+}});
+
+define({id: "622bed10", inputs: ["loadPeriodPayload","selectedPeriod","latest","PERIOD_LOADERS","granularityMeta","buildDeltaStats","fmtSignedPct","deltaClass","deck","fmtDeltaAbsPct","fmtInt","fmtPct","kpiMatrixView","nestedCirclesStrip","rankedBarsStrip","crossFilterMirrorView","viewState","rankingMatrixExplorerView"], outputs: ["report","m","textos","meta","k","prevLbl","prevShortLbl","paroLegend","contLegend","bothLegend","deltaStats","scopeExtraRows","DEMO_DIM_META","buildDemoMirror","catalogos","secCat","ocCat","isProvisional","catalogLegend","catalogMetrics","cnoRef","mapCatalogItem","mapDetailRows","makeCatalogDeltas","catalogColumns"], body: async (loadPeriodPayload,selectedPeriod,latest,PERIOD_LOADERS,granularityMeta,buildDeltaStats,fmtSignedPct,deltaClass,deck,fmtDeltaAbsPct,fmtInt,fmtPct,kpiMatrixView,nestedCirclesStrip,rankedBarsStrip,crossFilterMirrorView,viewState,rankingMatrixExplorerView) => {
+const report = await loadPeriodPayload(selectedPeriod, latest, PERIOD_LOADERS);
+const m = report.metrics || {};
+const textos = report.textos || {};
+const meta = m.meta || report.meta || {};
+const k = m.kpis || {};
+const { prevLbl, prevShortLbl } = granularityMeta(meta);
+
+const paroLegend = [
+  { tone: "green-deep", label: "Paro larga duración (>12m)" },
+  { tone: "green-light", label: "Paro corta y media (<12m)" },
+];
+const contLegend = [
+  { tone: "blue-deep", label: "Contratos indefinidos" },
+  { tone: "blue-light", label: "Contratos temporales y otros" },
+];
+const bothLegend = [...paroLegend, ...contLegend];
+
+const deltaStats = (entry, goodWhenPositive) =>
+  buildDeltaStats({
+    prevAbs: entry?.var_mensual_abs,
+    prevPct: entry?.var_mensual_pct,
+    yoyAbs: entry?.var_anual_abs,
+    yoyPct: entry?.var_anual_pct,
+    prevLabel: prevLbl,
+    goodWhenPositive,
+    mode: "absPct",
+  });
+
+const scopeExtraRows = (entry, goodWhenPositive) => {
+  const rows = [];
+  if (prevLbl && entry?.var_mensual_pct !== null && entry?.var_mensual_pct !== undefined) {
+    rows.push({
+      label: `Var. ${prevLbl}`,
+      value: fmtSignedPct(entry.var_mensual_pct),
+      deltaClass: deltaClass(entry.var_mensual_pct, goodWhenPositive),
+      isSub: true,
+    });
+  }
+  if (entry?.var_anual_pct !== null && entry?.var_anual_pct !== undefined) {
+    rows.push({
+      label: "Var. interanual",
+      value: fmtSignedPct(entry.var_anual_pct),
+      deltaClass: deltaClass(entry.var_anual_pct, goodWhenPositive),
+      isSub: true,
+    });
+  }
+  return rows;
+};
+
+// View 1 · Indicadores clave (prototype: 3 KPIs + compact matrioska per row, 3 bar blocks below)
+deck.setView("1", () => {
+  const kParoSc = k.paro_sc || {};
+  const kParoTf = k.paro_tenerife || {};
+  const kParoPr = k.paro_provincia || {};
+  const kParoCan = k.paro_canarias || {};
+  const kPldSc = k.pld_sc || {};
+  const kContSc = k.contratos_sc || {};
+  const kContTf = k.contratos_tenerife || {};
+  const kContPr = k.contratos_provincia || {};
+  const kContCan = k.contratos_canarias || {};
+  const kIndefSc = k.indefinidos_sc || {};
+
+  const paroProvCanPct = kParoCan.valor ? (kParoPr.valor * 100) / kParoCan.valor : 0;
+  const paroTfCanPct = kParoCan.valor ? (kParoTf.valor * 100) / kParoCan.valor : 0;
+  const paroTfProvPct = kParoPr.valor ? (kParoTf.valor * 100) / kParoPr.valor : 0;
+  const contProvCanPct = kContCan.valor ? (kContPr.valor * 100) / kContCan.valor : 0;
+  const contTfCanPct = kContCan.valor ? (kContTf.valor * 100) / kContCan.valor : 0;
+  const contTfProvPct = kContPr.valor ? (kContTf.valor * 100) / kContPr.valor : 0;
+
+  const est = m.estructura || {};
+  const cobList = est.cobertura_prestacional || [];
+  const modList = est.modalidades_5grupos || [];
+  const dur = est.duracion_temporales || { total_temporales: 0, tramos: [] };
+
+  const yoyRows = (it, goodWhenPositive = null) => {
+    if (it.var_anual_abs === null || it.var_anual_abs === undefined) return [];
+    return [
+      {
+        label: "Var. interanual",
+        value: fmtDeltaAbsPct(it.var_anual_abs, it.var_anual_pct),
+        deltaClass: typeof goodWhenPositive === "boolean" ? deltaClass(it.var_anual_abs, goodWhenPositive) : "",
+        isSub: true,
+      },
+    ];
+  };
+
+  const indefItems = modList.filter((it) => it.es_indefinido);
+  const tempItems = modList.filter((it) => !it.es_indefinido && !String(it.nombre || "").includes("formativos"));
+  const otherItems = modList.filter((it) => !it.es_indefinido && String(it.nombre || "").includes("formativos"));
+
+  const modRow = (it, tone) => ({
+    name: it.nombre,
+    pct: it.pct,
+    tone,
+    countText: fmtInt(it.contratos),
+    pctText: fmtPct(it.pct, true),
+    tooltip: {
+      head: it.nombre,
+      tone,
+      rows: [
+        { dot: true, label: "Contratos", value: fmtInt(it.contratos), sub: `(${fmtPct(it.pct, false)})` },
+        ...yoyRows(it, it.es_indefinido ? true : null),
+      ],
+    },
+  });
+
+  const paroMatrioskaGroup = {
+    title: "Peso territorial del paro",
+    subtitle: "Proporción sobre el total de Canarias",
+    tone: "green",
+    levels: [
+      {
+        label: "Canarias",
+        valueText: fmtInt(kParoCan.valor),
+        sharePct: 100,
+        extraRows: scopeExtraRows(kParoCan, false),
+      },
+      {
+        label: "Provincia de Santa Cruz de Tenerife",
+        shortLabel: "Prov. Sta. C.",
+        valueText: fmtInt(kParoPr.valor),
+        sharePct: paroProvCanPct,
+        extraRows: scopeExtraRows(kParoPr, false),
+      },
+      {
+        label: "Tenerife",
+        valueText: fmtInt(kParoTf.valor),
+        sharePct: paroTfCanPct,
+        shareOfParentPct: paroTfProvPct,
+        parentLabel: "Prov. Sta. C.",
+        extraRows: scopeExtraRows(kParoTf, false),
+      },
+      {
+        label: "Santa Cruz",
+        valueText: fmtInt(kParoSc.valor),
+        sharePct: kParoSc.peso_canarias_pct,
+        shareOfParentPct: kParoSc.peso_tenerife_pct,
+        parentLabel: "Tenerife",
+        extraRows: [
+          { label: "% sobre Prov. Sta. C.", value: fmtPct(kParoSc.peso_provincia_pct, false), isSub: true },
+          ...scopeExtraRows(kParoSc, false),
+        ],
+      },
+    ],
+  };
+
+  const contMatrioskaGroup = {
+    title: "Peso territorial de la contratación",
+    subtitle: "Proporción sobre el total de Canarias",
+    tone: "blue",
+    levels: [
+      {
+        label: "Canarias",
+        valueText: fmtInt(kContCan.valor),
+        sharePct: 100,
+        extraRows: scopeExtraRows(kContCan, true),
+      },
+      {
+        label: "Provincia de Santa Cruz de Tenerife",
+        shortLabel: "Prov. Sta. C.",
+        valueText: fmtInt(kContPr.valor),
+        sharePct: contProvCanPct,
+        extraRows: scopeExtraRows(kContPr, true),
+      },
+      {
+        label: "Tenerife",
+        valueText: fmtInt(kContTf.valor),
+        sharePct: contTfCanPct,
+        shareOfParentPct: contTfProvPct,
+        parentLabel: "Prov. Sta. C.",
+        extraRows: scopeExtraRows(kContTf, true),
+      },
+      {
+        label: "Santa Cruz",
+        valueText: fmtInt(kContSc.valor),
+        sharePct: kContSc.peso_canarias_pct,
+        shareOfParentPct: kContSc.peso_tenerife_pct,
+        parentLabel: "Tenerife",
+        extraRows: [
+          { label: "% sobre Prov. Sta. C.", value: fmtPct(kContSc.peso_provincia_pct, false), isSub: true },
+          ...scopeExtraRows(kContSc, true),
+        ],
+      },
+    ],
+  };
+
+  const coberturaGroup = {
+    title: "Cobertura prestacional",
+    subtitle: `${fmtInt(kParoSc.valor)} personas`,
+    legend: [
+      { tone: "green-deep", label: "Larga duración (>12m)" },
+      { tone: "green-light", label: "Menos de 12 meses" },
+    ],
+    rows: cobList.map((it) => {
+      const pldVal = Number(it.larga_duracion ?? 0);
+      const shortVal = Math.max(0, Number(it.valor ?? 0) - pldVal);
+      const hasPld = it.pct_larga_duracion !== null && it.pct_larga_duracion !== undefined;
+      const pldPct = hasPld ? Number(it.pct_larga_duracion) : 0;
+      const shortPct = Math.max(0, 100 - pldPct);
+      return {
+        name: it.nombre,
+        pct: it.pct,
+        subPct: it.pct_larga_duracion,
+        seg1Tone: "green-deep",
+        seg2Tone: "green-light",
+        fallbackTone: "green",
+        countText: fmtInt(it.valor),
+        pctText: fmtPct(it.pct, true),
+        tooltip: {
+          head: it.nombre,
+          tone: "green-deep",
+          rows: [
+            { dot: true, label: "Personas en paro", value: fmtInt(it.valor), sub: `(${fmtPct(it.pct, false)})` },
+            ...(hasPld
+              ? [
+                  { label: "Larga duración (>12m)", value: fmtInt(pldVal), sub: `(${fmtPct(pldPct, false)})`, isSub: true },
+                  { label: "Menos de 12 meses", value: fmtInt(shortVal), sub: `(${fmtPct(shortPct, false)})`, isSub: true },
+                ]
+              : []),
+            ...yoyRows(it, false),
+          ],
+        },
+      };
+    }),
+  };
+
+  const modalidadesGroupCompact = {
+    title: "Modalidad y jornada de los contratos",
+    subtitle: `${fmtInt(kContSc.valor)} contratos`,
+    legend: [
+      { tone: "blue-deep", label: "Indefinidos" },
+      { tone: "blue-light", label: "Temporales" },
+      { tone: "gray", label: "Otros" },
+    ],
+    rows: [
+      ...indefItems.map((it) => modRow(it, "blue-deep")),
+      ...tempItems.map((it) => modRow(it, "blue-light")),
+      ...otherItems.map((it) => modRow(it, "gray")),
+    ],
+  };
+
+  const duracionGroup = {
+    title: "Duración de los contratos temporales",
+    subtitle: `Desglose de los ${fmtInt(dur.total_temporales)} temporales (${fmtPct(dur.tasa_temporalidad_pct, false)} del total)`,
+    legend: [
+      { tone: "blue-light", label: "Duración declarada" },
+      { tone: "gray", label: "Indeterminada / s/i" },
+    ],
+    rows: (dur.tramos || []).map((tr) => {
+      const tone = tr.es_indeterminada ? "gray" : "blue-light";
+      const pctOfTotal = kContSc.valor ? (Number(tr.contratos ?? 0) * 100) / kContSc.valor : 0;
+      return {
+        name: tr.etiqueta,
+        pct: tr.pct,
+        tone,
+        countText: fmtInt(tr.contratos),
+        pctText: fmtPct(tr.pct, true),
+        tooltip: {
+          head: tr.etiqueta,
+          tone,
+          rows: [
+            { dot: true, label: "Contratos", value: fmtInt(tr.contratos), sub: `(${fmtPct(tr.pct, false)})` },
+            { label: "% sobre total contratos", value: fmtPct(pctOfTotal, false), isSub: true },
+            ...yoyRows(tr),
+          ],
+        },
+      };
+    }),
+  };
+
+  return kpiMatrixView({
+    rows: 1,
+    cols: 4,
+    reading: textos.vista_1 || [],
+    readingLabel: "Síntesis de la estructura del mercado laboral",
+    cards: [
+      {
+        type: "simple",
+        tone: "green",
+        label: "Paro registrado",
+        value: fmtInt(kParoSc.valor),
+        stats: deltaStats(kParoSc, false),
+      },
+      {
+        type: "simple",
+        tone: "green",
+        label: "Paro de larga duración (&gt;12m)",
+        value: fmtInt(kPldSc.valor),
+        suffix: kPldSc.peso_pct != null ? `${fmtPct(kPldSc.peso_pct, false)} de ${fmtInt(kPldSc.total_ref)}` : "",
+        stats: deltaStats(kPldSc, false),
+      },
+      {
+        type: "simple",
+        tone: "blue",
+        label: "Contratos registrados",
+        value: fmtInt(kContSc.valor),
+        stats: deltaStats(kContSc, true),
+      },
+      {
+        type: "simple",
+        tone: "blue",
+        label: "Contratos indefinidos",
+        value: fmtInt(kIndefSc.valor),
+        suffix: kIndefSc.peso_pct != null ? `${fmtPct(kIndefSc.peso_pct, false)} de ${fmtInt(kIndefSc.total_ref)}` : "",
+        stats: deltaStats(kIndefSc, true),
+      },
+    ],
+    footer: [
+      nestedCirclesStrip({
+        ariaLabel: "Peso territorial de Santa Cruz, Tenerife y la provincia dentro de Canarias",
+        groups: [paroMatrioskaGroup, contMatrioskaGroup],
+      }),
+      rankedBarsStrip({
+        cols: 3,
+        compact: true,
+        ariaLabel: "Cobertura del paro, modalidades y duración temporal",
+        groups: [coberturaGroup, modalidadesGroupCompact, duracionGroup],
+      }),
+    ],
+  });
+});
+
+const DEMO_DIM_META = {
+  sexo: {
+    title: "Sexo",
+    shortLabel: "Sexo",
+    subtitle: "Reparto entre mujeres y hombres en paro y contratación",
+  },
+  edad: {
+    title: "Grupos de edad",
+    shortLabel: "Edad",
+    subtitle: "Reparto por edad en paro y contratación",
+  },
+  nivel_formativo: {
+    title: "Nivel formativo",
+    shortLabel: "Estudios",
+    subtitle: "Reparto por estudios en paro y contratación",
+  },
+  nacionalidad: {
+    title: "Nacionalidad",
+    shortLabel: "Nacionalidad",
+    subtitle: "Española, extracomunitaria y comunitaria (UE)",
+  },
+};
+
+function buildDemoMirror({
+  rawCeldas = [],
+  hasYoy = false,
+  state = null,
+  ariaLabel = "Perfil sociodemográfico interactivo",
+  reading = [],
+  readingLabel = "",
+} = {}) {
+  const cubo = m.perfil_demografico?.cubo_4d || { dimensiones: [] };
+  const dimensions = (cubo.dimensiones || []).map((d) => {
+    const metaInfo = DEMO_DIM_META[d.id] || { title: d.id, shortLabel: d.id, subtitle: "" };
+    return {
+      id: d.id,
+      title: metaInfo.title,
+      shortLabel: metaInfo.shortLabel,
+      subtitle: metaInfo.subtitle,
+      labels: d.etiquetas || [],
+    };
+  });
+  const cells = (rawCeldas || []).map((c) => ({
+    dims: [c[0], c[1], c[2], c[3]],
+    left: c[4],
+    leftSub: c[5],
+    right: c[6],
+    rightSub: c[7],
+    prevLeft: hasYoy ? c[8] : 0,
+    prevRight: hasYoy ? c[9] : 0,
+  }));
+  return crossFilterMirrorView({
+    dimensions,
+    cells,
+    hasYoy,
+    cols: 2,
+    state,
+    legend: bothLegend,
+    leftHeader: "Paro",
+    centerHeader: "Categoría",
+    rightHeader: "Contratos",
+    leftLabel: "Paro",
+    leftSubLabel: "Larga duración (>12m)",
+    leftUnit: "paro",
+    rightLabel: "Contratos",
+    rightSubLabel: "Indefinidos",
+    rightUnit: "contratos",
+    hintText: "",
+    clearLabel: "Limpiar",
+    removeDimLabel: "Quitar",
+    ariaLabel,
+    reading,
+    readingLabel,
+  });
+}
+
+// View 2 · Perfil sociodemográfico (linked 2×2 cross-filter mirrors)
+deck.setView("2", () => {
+  const cubo = m.perfil_demografico?.cubo_4d || { tiene_yoy: false, celdas: [] };
+  return buildDemoMirror({
+    rawCeldas: cubo.celdas || [],
+    hasYoy: Boolean(cubo.tiene_yoy),
+    state: viewState.demo,
+    ariaLabel: "Perfil sociodemográfico interactivo: sexo, edad, nivel formativo y nacionalidad",
+    reading: textos.vista_2 || [],
+    readingLabel: "Síntesis sociodemográfica del paro y de la contratación",
+  });
+});
+
+// Views 3 & 4 · Actividad económica (CNAE) and Ocupaciones (CNO)
+const catalogos = m.catalogos || {};
+const secCat = catalogos.secciones || [];
+const ocCat = catalogos.ocupaciones || [];
+const isProvisional = Boolean(meta.tiene_powerbi);
+
+const catalogLegend = isProvisional
+  ? [
+      { tone: "green-deep", label: "Paro registrado (avance provisional)" },
+      { tone: "blue-deep", label: "Contratos registrados (avance provisional)" },
+    ]
+  : bothLegend;
+
+const catalogMetrics = {
+  isProvisional,
+  prevLabel: prevLbl,
+  shareSuffix: "del total",
+  a: {
+    label: "Paro registrado",
+    shortLabel: "paro",
+    subLabel: "Paro de larga duración (>12m)",
+    subShortLabel: "Larga duración (>12m)",
+    higherBetter: false,
+    tone: "green-deep",
+  },
+  b: {
+    label: "Contratos registrados",
+    shortLabel: "contratos",
+    subLabel: "Contratos indefinidos",
+    subShortLabel: "Indefinidos",
+    higherBetter: true,
+    tone: "blue-deep",
+  },
+};
+
+const cnoRef = meta.cno_referencia || "CNO-11";
+
+const mapCatalogItem = (entry) => ({
+  key: entry.codigo,
+  label: entry.nombre,
+  shortLabel: entry.nombre_corto || entry.nombre,
+  aVal: entry.paro,
+  bVal: entry.contratos,
+  aPct: entry.paro_pct,
+  bPct: entry.contratos_pct,
+  aPrevAbs: entry.paro_prev_abs,
+  aPrevPct: entry.paro_prev_pct,
+  aYoyAbs: entry.paro_yoy_abs,
+  aYoyPct: entry.paro_yoy_pct,
+  aSubVal: entry.pld,
+  aSubPct: entry.pct_pld,
+  aSubPrevAbs: entry.pld_prev_abs,
+  aSubPrevPct: entry.pld_prev_pct,
+  aSubYoyAbs: entry.pld_yoy_abs,
+  aSubYoyPct: entry.pld_yoy_pct,
+  bPrevAbs: entry.contratos_prev_abs,
+  bPrevPct: entry.contratos_prev_pct,
+  bYoyAbs: entry.contratos_yoy_abs,
+  bYoyPct: entry.contratos_yoy_pct,
+  bSubVal: entry.indefinidos,
+  bSubPct: entry.pct_indef,
+  bSubPrevAbs: entry.indef_prev_abs,
+  bSubPrevPct: entry.indef_prev_pct,
+  bSubYoyAbs: entry.indef_yoy_abs,
+  bSubYoyPct: entry.indef_yoy_pct,
+  raw: entry,
+});
+
+const mapDetailRows = (rows) =>
+  rows.map((r) => ({
+    label: r.nombre,
+    aVal: Number(r.paro_pct) || 0,
+    aSubPct: r.pct_pld ?? null,
+    bVal: Number(r.contratos_pct) || 0,
+    bSubPct: r.pct_indef ?? null,
+    aCount: Number(r.paro) || 0,
+    bCount: Number(r.contratos) || 0,
+  }));
+
+const makeCatalogDeltas = (prefix) => [
+  ...(prevShortLbl
+    ? [{
+        id: "prev",
+        label: prevShortLbl,
+        get: (it) => it.raw[`${prefix}_prev_abs`],
+        fmt: (v, it) => fmtDeltaAbsPct(v, it.raw[`${prefix}_prev_pct`]),
+      }]
+    : []),
+  {
+    id: "yoy",
+    label: "anual",
+    get: (it) => it.raw[`${prefix}_yoy_abs`],
+    fmt: (v, it) => fmtDeltaAbsPct(v, it.raw[`${prefix}_yoy_pct`]),
+  },
+];
+
+const catalogColumns = [
+  {
+    id: "paro",
+    label: "Paro registrado",
+    tone: "green",
+    toneBase: "green-deep",
+    barScale: "pct100",
+    higherBetter: false,
+    getVal: (it) => it.raw.paro,
+    getPct: (it) => it.raw.paro_pct,
+    fmtVal: (v) => fmtInt(v),
+    fmtPct: (p) => fmtPct(p, true),
+    deltas: makeCatalogDeltas("paro"),
+  },
+  {
+    id: "contratos",
+    label: "Contratos registrados",
+    tone: "blue",
+    toneBase: "blue-deep",
+    barScale: "pct100",
+    higherBetter: true,
+    getVal: (it) => it.raw.contratos,
+    getPct: (it) => it.raw.contratos_pct,
+    fmtVal: (v) => fmtInt(v),
+    fmtPct: (p) => fmtPct(p, true),
+    deltas: makeCatalogDeltas("contratos"),
+  },
+];
+
+deck.setView("3", () => {
+  const secItems = secCat.map(mapCatalogItem);
+
+  return rankingMatrixExplorerView({
+    columns: catalogColumns,
+    metrics: catalogMetrics,
+    metricALabel: "Paro",
+    metricBLabel: "Contratos",
+    toneADeep: "green-deep",
+    toneALight: "green-light",
+    toneBDeep: "blue-deep",
+    toneBLight: "blue-light",
+    initialSortCol: "paro",
+    initialSortDir: "desc",
+    state: viewState.cnae,
+    centerLabel: "Rama de actividad",
+    groupLabel: "Actividad económica",
+    switchLabel: "Rama",
+    backLabel: "Volver",
+    defaultAccent: "green-deep",
+    items: secItems,
+    ariaLabel: `Radiografía por ramas de actividad económica (${meta.cnae_referencia})`,
+    reading: textos.vista_3 || [],
+    readingLabel: "Síntesis por ramas de actividad económica",
+    buildDetail: (item) => {
+      const s = item.raw;
+      const titleRef = s.codigo && s.codigo !== "_" ? `Sección ${s.codigo}` : "";
+      const blocks = [];
+
+      const topOc = (s.top_ocupaciones || []).slice(0, 8);
+      if (topOc.length) {
+        blocks.push({
+          title: "Principales ocupaciones",
+          subtitle: "Reparto del paro y de los contratos por ocupación concreta",
+          centerHeader: "Ocupación",
+          mode: "pct",
+          tooltipALabel: "Paro",
+          tooltipBLabel: "Contratos",
+          accentTone: "green-deep",
+          items: mapDetailRows(topOc),
+        });
+      }
+
+      const subs = (s.subactividades || []).slice(0, 8);
+      const showSubs =
+        subs.length > 0 &&
+        !(subs.length === 1 && String(subs[0].nombre || "").toLowerCase() === String(s.nombre || "").toLowerCase());
+      if (showSubs) {
+        blocks.push({
+          title: "Desglose por actividad económica",
+          subtitle: "Reparto del paro y de los contratos por actividad económica concreta",
+          centerHeader: "Actividad",
+          mode: "pct",
+          tooltipALabel: "Paro",
+          tooltipBLabel: "Contratos",
+          accentTone: "blue-deep",
+          items: mapDetailRows(subs),
+        });
+      }
+
+      const has4d = Array.isArray(s.celdas_4d) && s.celdas_4d.length > 0;
+      if (viewState.cnaeProfile.key !== item.key) {
+        viewState.cnaeProfile.key = item.key;
+        viewState.cnaeProfile.filters = [];
+      }
+      return {
+        breadcrumbGroup: "Actividad económica",
+        title: s.nombre,
+        titleRef,
+        legend: catalogLegend,
+        structureTabLabel: "Estructura",
+        profileTabLabel: "Perfil sociodemográfico",
+        blocks,
+        profileElement: has4d
+          ? buildDemoMirror({
+              rawCeldas: s.celdas_4d,
+              hasYoy: false,
+              state: viewState.cnaeProfile,
+              ariaLabel: `Perfil sociodemográfico de ${s.nombre}`,
+            })
+          : null,
+      };
+    },
+  });
+});
+
+// View 4 · Ocupaciones (17 CNO major groups A–Q)
+deck.setView("4", () => {
+  const ocItems = ocCat.map(mapCatalogItem);
+
+  return rankingMatrixExplorerView({
+    columns: catalogColumns,
+    metrics: catalogMetrics,
+    metricALabel: "Paro",
+    metricBLabel: "Contratos",
+    toneADeep: "green-deep",
+    toneALight: "green-light",
+    toneBDeep: "blue-deep",
+    toneBLight: "blue-light",
+    initialSortCol: "paro",
+    initialSortDir: "desc",
+    state: viewState.cno,
+    centerLabel: "Grupo ocupacional",
+    groupLabel: "Ocupaciones",
+    switchLabel: "Grupo",
+    backLabel: "Volver",
+    defaultAccent: "blue-deep",
+    items: ocItems,
+    ariaLabel: `Radiografía por grupos ocupacionales (${cnoRef})`,
+    reading: textos.vista_4 || [],
+    readingLabel: "Síntesis por grupos ocupacionales",
+    buildDetail: (item) => {
+      const o = item.raw;
+      const titleRef = o.codigo && o.codigo !== "_" ? `Grupo ${o.codigo}` : cnoRef;
+      const blocks = [];
+
+      const topActs = (o.top_actividades || []).slice(0, 8);
+      if (topActs.length) {
+        blocks.push({
+          title: "Principales actividades económicas",
+          subtitle: "Reparto del paro y de los contratos por actividad económica concreta",
+          centerHeader: "Actividad",
+          mode: "pct",
+          tooltipALabel: "Paro",
+          tooltipBLabel: "Contratos",
+          accentTone: "blue-deep",
+          items: mapDetailRows(topActs),
+        });
+      }
+
+      const subOcs = (o.subocupaciones || []).slice(0, 8);
+      if (subOcs.length) {
+        blocks.push({
+          title: "Desglose por ocupación",
+          subtitle: "Reparto del paro y de los contratos por ocupación concreta",
+          centerHeader: "Ocupación",
+          mode: "pct",
+          tooltipALabel: "Paro",
+          tooltipBLabel: "Contratos",
+          accentTone: "green-deep",
+          items: mapDetailRows(subOcs),
+        });
+      }
+
+      const has4d = Array.isArray(o.celdas_4d) && o.celdas_4d.length > 0;
+      if (viewState.cnoProfile.key !== item.key) {
+        viewState.cnoProfile.key = item.key;
+        viewState.cnoProfile.filters = [];
+      }
+      return {
+        breadcrumbGroup: "Ocupaciones",
+        title: o.nombre,
+        titleRef,
+        legend: catalogLegend,
+        structureTabLabel: "Estructura",
+        profileTabLabel: "Perfil sociodemográfico",
+        blocks,
+        profileElement: has4d
+          ? buildDemoMirror({
+              rawCeldas: o.celdas_4d,
+              hasYoy: false,
+              state: viewState.cnoProfile,
+              ariaLabel: `Perfil sociodemográfico de ${o.nombre}`,
+            })
+          : null,
+      };
+    },
+  });
+});
+return {report,m,textos,meta,k,prevLbl,prevShortLbl,paroLegend,contLegend,bothLegend,deltaStats,scopeExtraRows,DEMO_DIM_META,buildDemoMirror,catalogos,secCat,ocCat,isProvisional,catalogLegend,catalogMetrics,cnoRef,mapCatalogItem,mapDetailRows,makeCatalogDeltas,catalogColumns};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:2f72718d:--></div>
+<div class="observablehq observablehq--block"><!--:a56efe8c:--></div>
+<div class="observablehq observablehq--block"><!--:622bed10:--></div>
+</main>
+</div>
+</body>
+</html>

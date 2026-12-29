@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Población | Observatorio Socioeconómico | Portal de Datos · Sociedad de Desarrollo</title>
+
+<link rel="preload" as="style" href="../../_import/style.195364d8.css">
+<link rel="preload" as="style" href="../../_npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" type="text/css" href="../../_import/style.195364d8.css">
+<link rel="stylesheet" type="text/css" href="../../_npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="modulepreload" href="../../_observablehq/client.bff5e309.js">
+<link rel="modulepreload" href="../../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../../_observablehq/stdlib.099e91c9.js">
+<link rel="modulepreload" href="../../_import/components/index.fe248205.js">
+<link rel="modulepreload" href="../../_import/components/maps.a215d1ee.js">
+<link rel="modulepreload" href="../../_import/components/world-map.57e31c56.js">
+<link rel="modulepreload" href="../../_import/data/poblacion/loaders.5c6b774f.js">
+<link rel="modulepreload" href="../../_import/components/deck.2a36b192.js">
+<link rel="modulepreload" href="../../_import/components/stats.26cf804d.js">
+<link rel="modulepreload" href="../../_import/components/ui.0c03e468.js">
+<link rel="modulepreload" href="../../_import/components/kpi.5c02f6c5.js">
+<link rel="modulepreload" href="../../_import/components/bars.99dc83e0.js">
+<link rel="modulepreload" href="../../_import/components/lines.525d4cc7.js">
+<link rel="modulepreload" href="../../_import/components/lines-evolution.6919eb32.js">
+<link rel="modulepreload" href="../../_import/components/distributions.56059407.js">
+<link rel="modulepreload" href="../../_import/components/nested-circles.6f656f3e.js">
+<link rel="modulepreload" href="../../_import/components/pyramid.a8a5251c.js">
+<link rel="modulepreload" href="../../_import/components/cards.42a7d3e6.js">
+<link rel="modulepreload" href="../../_import/components/observatorio-views.e35ed253.js">
+<link rel="modulepreload" href="../../_import/components/territorial-views.cb6b3e88.js">
+<link rel="modulepreload" href="../../_import/components/crossfilter-mirror.b8ede3cf.js">
+<link rel="modulepreload" href="../../_import/components/ranking-explorer.24513b86.js">
+<link rel="modulepreload" href="../../_import/components/dom.515bfffe.js">
+<link rel="modulepreload" href="../../_import/components/map-styles.04aea6aa.js">
+<link rel="modulepreload" href="../../_import/components/territorial-shared.910eb4ca.js">
+<link rel="modulepreload" href="../../_import/components/theme.5f229fee.js">
+<link rel="modulepreload" href="../../_npm/leaflet@1.9.4/b6187c6b.js">
+<link rel="modulepreload" href="../../_import/components/svg-core.7fbae578.js">
+<link rel="modulepreload" href="../../_import/components/embed.10ae5c43.js">
+<link rel="modulepreload" href="../../_import/components/lines-shared.f2567c45.js">
+<link rel="modulepreload" href="../../_import/components/mirror-shared.7d6ad410.js">
+<meta name="text-scale" content="scale">
+<script>(function(){var p=new URLSearchParams(location.search);var embedded=false;try{embedded=p.get("embed")==="1"||window.self!==window.top;}catch(e){embedded=true;}if(embedded){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
+<link rel="icon" type="image/svg+xml" href="../../_file/images/favicon.19554102.svg">
+<link rel="icon" type="image/png" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="apple-touch-icon" href="../../_file/images/favicon.b62af6e3.png">
+<link rel="stylesheet" href="../../_file/fonts/fonts.a1d6505b.css">
+<script type="module">
+
+import {define} from "../../_observablehq/client.bff5e309.js";
+import {registerFile} from "../../_observablehq/stdlib.099e91c9.js";
+
+registerFile("../../data/poblacion/evolution.json", {"name":"../../data/poblacion/evolution.json","mimeType":"application/json","path":"../../_file/data/poblacion/evolution.581baf9a.json","lastModified":1798543320604,"size":178035});
+registerFile("../../data/poblacion/geo.json", {"name":"../../data/poblacion/geo.json","mimeType":"application/json","path":"../../_file/data/poblacion/geo.3cd45b58.json","lastModified":1798543320605,"size":418245});
+registerFile("../../data/poblacion/latest.json", {"name":"../../data/poblacion/latest.json","mimeType":"application/json","path":"../../_file/data/poblacion/latest.11498d23.json","lastModified":1798543320604,"size":483535});
+registerFile("../../data/poblacion/periods.json", {"name":"../../data/poblacion/periods.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods.5fe5b2ae.json","lastModified":1798543320604,"size":1423});
+registerFile("../../data/poblacion/periods/2016.json", {"name":"../../data/poblacion/periods/2016.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2016.467bbb13.json","lastModified":1798543320606,"size":369799});
+registerFile("../../data/poblacion/periods/2017.json", {"name":"../../data/poblacion/periods/2017.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2017.62a1537c.json","lastModified":1798543320608,"size":367062});
+registerFile("../../data/poblacion/periods/2019.json", {"name":"../../data/poblacion/periods/2019.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2019.0d221699.json","lastModified":1798543320606,"size":370096});
+registerFile("../../data/poblacion/periods/2020.json", {"name":"../../data/poblacion/periods/2020.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2020.8862e55e.json","lastModified":1798543320607,"size":367152});
+registerFile("../../data/poblacion/periods/2021.json", {"name":"../../data/poblacion/periods/2021.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2021.76851213.json","lastModified":1798543320605,"size":478740});
+registerFile("../../data/poblacion/periods/2022.json", {"name":"../../data/poblacion/periods/2022.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2022.15862368.json","lastModified":1798543320607,"size":476418});
+registerFile("../../data/poblacion/periods/2023.json", {"name":"../../data/poblacion/periods/2023.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2023.b1ff6b4e.json","lastModified":1798543320607,"size":480951});
+registerFile("../../data/poblacion/periods/2024.json", {"name":"../../data/poblacion/periods/2024.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2024.11498d23.json","lastModified":1798543320608,"size":483535});
+registerFile("../../data/poblacion/periods/2025.json", {"name":"../../data/poblacion/periods/2025.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2025.22eef4e9.json","lastModified":1798543320605,"size":459521});
+registerFile("../../data/poblacion/periods/2026.json", {"name":"../../data/poblacion/periods/2026.json","mimeType":"application/json","path":"../../_file/data/poblacion/periods/2026.0d9eb6c0.json","lastModified":1798543320606,"size":460669});
+
+define({id: "640f6c3c", inputs: ["FileAttachment","display"], outputs: ["createEvolutionPanel","deltaClass","filterBar","fmtDec","fmtDeltaAbsPct","fmtDeltaEurPct","fmtEur","fmtInt","fmtPct","fmtSignedEur","fmtSignedPp","fmtSignedUnit","loadPeriodPayload","methodologySheetView","rankedMetricExplorerView","selectControl","summaryPyramidView","viewDeck","yoyDiff","createChoroplethMapView","createWorldChoroplethView","PERIOD_LOADERS","periodsCatalog","latest","geo","evolution","getCensalDistrictMetaMap","ADMIN_METRICS","CENSAL_METRICS","VIEWS","deck"], body: async (FileAttachment,display) => {
+const [{createEvolutionPanel, deltaClass, filterBar, fmtDec, fmtDeltaAbsPct, fmtDeltaEurPct, fmtEur, fmtInt, fmtPct, fmtSignedEur, fmtSignedPp, fmtSignedUnit, loadPeriodPayload, methodologySheetView, rankedMetricExplorerView, selectControl, summaryPyramidView, viewDeck, yoyDiff}, {createChoroplethMapView}, {createWorldChoroplethView}, {PERIOD_LOADERS}] = await Promise.all([import("../../_import/components/index.fe248205.js"), import("../../_import/components/maps.a215d1ee.js"), import("../../_import/components/world-map.57e31c56.js"), import("../../_import/data/poblacion/loaders.5c6b774f.js")]);
+
+const [periodsCatalog, latest, geo, evolution] = await Promise.all([
+  FileAttachment("../../data/poblacion/periods.json").json(),
+  FileAttachment("../../data/poblacion/latest.json").json(),
+  FileAttachment("../../data/poblacion/geo.json").json(),
+  FileAttachment("../../data/poblacion/evolution.json").json(),
+]);
+
+function getCensalDistrictMetaMap(rep) {
+  const out = new Map();
+  const raw = rep?.distritos_censales || {};
+  for (const dc of Object.keys(raw).sort((a, b) => a.localeCompare(b, "es"))) {
+    const rec = raw[dc];
+    const hint = rec.barrios_hint || "";
+    out.set(dc, {
+      dc,
+      shortLabel: rec.nombre || `Distrito censal ${dc}`,
+      label: hint ? `Distrito ${dc} (${hint})` : `Distrito ${dc}`,
+      hint,
+    });
+  }
+  return out;
+}
+
+const ADMIN_METRICS = [
+  { id: "poblacion", label: "Población residente", palette: "blue", fmt: fmtInt, unit: "hab", higherBetter: true, evoMetric: "poblacion" },
+  { id: "edad_media", label: "Edad media (años)", palette: "blue", fmt: fmtDec, unit: "años", evoMetric: "edad_media" },
+  { id: "p65mas_pct", label: "Población de 65 y más años (%)", palette: "blue", fmt: fmtPct, unit: "%", evoMetric: "p65mas_pct" },
+  { id: "extranjeros_pct", label: "Población extranjera (%)", palette: "blue", fmt: fmtPct, unit: "%", evoMetric: "extranjeros_pct" },
+  { id: "estudios_superiores_pct", label: "Estudios superiores (%)", palette: "blue", fmt: fmtPct, unit: "%", higherBetter: true, evoMetric: "estudios_superiores_pct" },
+  { id: "tasa_paro", label: "Tasa de paro anual (%)", palette: "coral", fmt: fmtPct, unit: "%", higherBetter: false, evoMetric: "tasa_paro" },
+];
+
+const CENSAL_METRICS = [
+  { id: "poblacion", label: "Población residente", palette: "blue", fmt: fmtInt, unit: "hab", higherBetter: true, evoMetric: "poblacion" },
+  { id: "densidad", label: "Densidad de población (hab/km²)", palette: "blue", fmt: fmtInt, unit: "hab/km²", evoMetric: "densidad" },
+  { id: "edad_media", label: "Edad media (años)", palette: "blue", fmt: fmtDec, unit: "años", evoMetric: "edad_media" },
+  { id: "p65mas_pct", label: "Población de 65 y más años (%)", palette: "blue", fmt: fmtPct, unit: "%", evoMetric: "p65mas_pct" },
+  { id: "extranjera_pct", label: "Población extranjera (%)", palette: "blue", fmt: fmtPct, unit: "%", evoMetric: "extranjera_pct" },
+  { id: "estudios_superiores_pct", label: "Estudios superiores (%)", palette: "blue", fmt: fmtPct, unit: "%", higherBetter: true, evoMetric: "estudios_superiores_pct" },
+  { id: "tasa_paro_censo", label: "Tasa de paro censal (%)", palette: "coral", fmt: fmtPct, unit: "%", higherBetter: false, evoMetric: "tasa_paro_censo" },
+  { id: "renta_uc_mediana", label: "Renta mediana equivalente (€)", palette: "blue", fmt: fmtEur, unit: "€", higherBetter: true, evoMetric: "renta_uc_mediana" },
+  { id: "baja_renta_pct", label: "Baja renta (<60 % mediana) (%)", palette: "coral", fmt: fmtPct, unit: "%", higherBetter: false, getValue: (r) => r?.umbrales_renta?.[1] ?? null, evoMetric: "baja_renta_pct" },
+  { id: "gini", label: "Índice de Gini", palette: "coral", fmt: fmtDec, unit: "pts", higherBetter: false, evoMetric: "gini" },
+  { id: "hogares_unipersonales_pct", label: "Hogares unipersonales (%)", palette: "blue", fmt: fmtPct, unit: "%", evoMetric: "hogares_unipersonales_pct" },
+];
+
+const VIEWS = [
+  {
+    id: "1",
+    label: "El municipio",
+    title: "Radiografía de Santa Cruz de Tenerife",
+    subtitle: "Indicadores clave de población, empleo, renta y formación, estructura por edad y población extranjera por continente",
+  },
+  {
+    id: "2",
+    label: "Los distritos",
+    title: "Comparativa de los 5 distritos administrativos",
+    subtitle: "Posición de cada distrito frente a la media municipal en los 6 indicadores clave",
+  },
+  {
+    id: "3",
+    label: "Los territorios",
+    title: "Explorador territorial: distritos, barrios y secciones censales",
+    subtitle: "Consulta demografía, empleo y renta en división administrativa o censal y selecciona cualquier región del mapa para abrir su ficha completa",
+  },
+  {
+    id: "4",
+    label: "Evolución histórica",
+    title: "Evolución histórica por indicador y territorio",
+    subtitle: "Compara la trayectoria anual de hasta 6 regiones de forma simultánea (municipio, distritos, barrios o secciones censales)",
+  },
+  {
+    id: "5",
+    label: "Fuentes",
+    title: "Fuentes oficiales",
+    subtitle: "Organismos, operaciones estadísticas y enlaces directos a los registros oficiales utilizados",
+  },
+];
+
+const deck = viewDeck({
+  title: "Población,",
+  titleAccent: "en datos.",
+  subtitle: "Demografía, nacionalidades, formación, empleo, renta y territorio en Santa Cruz de Tenerife",
+  views: VIEWS,
+});
+
+display(deck.element);
+return {createEvolutionPanel,deltaClass,filterBar,fmtDec,fmtDeltaAbsPct,fmtDeltaEurPct,fmtEur,fmtInt,fmtPct,fmtSignedEur,fmtSignedPp,fmtSignedUnit,loadPeriodPayload,methodologySheetView,rankedMetricExplorerView,selectControl,summaryPyramidView,viewDeck,yoyDiff,createChoroplethMapView,createWorldChoroplethView,PERIOD_LOADERS,periodsCatalog,latest,geo,evolution,getCensalDistrictMetaMap,ADMIN_METRICS,CENSAL_METRICS,VIEWS,deck};
+}});
+
+define({id: "2a328d8b", inputs: ["getCensalDistrictMetaMap","latest","selectControl","periodsCatalog","Generators","ADMIN_METRICS","CENSAL_METRICS","deck","filterBar"], outputs: ["latestDcMeta","yearInput","selectedYear","MAP_GRAN_OPTIONS","MAP_DIST_OPTIONS","mapModeInput","mapGranInput","mapDistInput","mapMetricAdminInput","mapMetricCensalInput","controllers","mapCtx","distState"], body: (getCensalDistrictMetaMap,latest,selectControl,periodsCatalog,Generators,ADMIN_METRICS,CENSAL_METRICS,deck,filterBar) => {
+const latestDcMeta = getCensalDistrictMetaMap(latest);
+
+const yearInput = selectControl({
+  label: "Año",
+  options: (periodsCatalog.periods || []).map((p) => ({ value: p.code, label: p.short || p.code })),
+  value: periodsCatalog.default || latest.meta.periodo,
+});
+const selectedYear = Generators.input(yearInput);
+
+const MAP_GRAN_OPTIONS = {
+  admin: [
+    { value: "barrios", label: "Barrios" },
+    { value: "distritos", label: "Distritos" },
+  ],
+  censal: [
+    { value: "distritos", label: "Distritos" },
+    { value: "secciones", label: "Secciones" },
+  ],
+};
+const MAP_DIST_OPTIONS = {
+  admin: [
+    { value: "all", label: "Todo Santa Cruz" },
+    ...latest.distritos.map((d) => ({ value: d.id, label: d.nombre })),
+  ],
+  censal: [
+    { value: "all", label: "Todo Santa Cruz" },
+    ...[...latestDcMeta.values()].map((d) => ({ value: d.dc, label: d.label })),
+  ],
+};
+
+const mapModeInput = selectControl({
+  label: "Jerarquía",
+  options: [
+    { value: "admin", label: "Administrativa (Padrón)" },
+    { value: "censal", label: "Censal (INE)" },
+  ],
+  value: "admin",
+});
+const mapGranInput = selectControl({ label: "Nivel", options: MAP_GRAN_OPTIONS.admin, value: "barrios" });
+const mapDistInput = selectControl({ label: "Ámbito", options: MAP_DIST_OPTIONS.admin, value: "all" });
+const mapMetricAdminInput = selectControl({
+  label: "Indicador",
+  options: ADMIN_METRICS.map((m) => ({ value: m.id, label: m.label })),
+  value: "poblacion",
+});
+const mapMetricCensalInput = selectControl({
+  label: "Indicador",
+  options: CENSAL_METRICS.map((m) => ({ value: m.id, label: m.label })),
+  value: "poblacion",
+});
+mapMetricCensalInput.hidden = true;
+
+const controllers = { map: null };
+const mapCtx = { report: latest };
+const distState = { activeMetricId: "poblacion" };
+
+deck.setSharedControl({ targets: ["1", "2", "3"], position: "left", control: yearInput });
+deck.setFilterBar("3", filterBar({ left: [mapModeInput, mapMetricAdminInput, mapMetricCensalInput, mapGranInput, mapDistInput] }));
+return {latestDcMeta,yearInput,selectedYear,MAP_GRAN_OPTIONS,MAP_DIST_OPTIONS,mapModeInput,mapGranInput,mapDistInput,mapMetricAdminInput,mapMetricCensalInput,controllers,mapCtx,distState};
+}});
+
+define({id: "d58d0c82", inputs: ["evolution","latest","latestDcMeta","createEvolutionPanel","ADMIN_METRICS","CENSAL_METRICS","deck","methodologySheetView","mapModeInput","mapGranInput","MAP_GRAN_OPTIONS","mapDistInput","MAP_DIST_OPTIONS","mapMetricAdminInput","mapMetricCensalInput","filterBar","controllers","fmtSignedPp","fmtPct","deltaClass","mapCtx","fmtInt","fmtDeltaAbsPct","fmtDec","fmtSignedUnit","createWorldChoroplethView","geo","fmtEur","fmtDeltaEurPct","createChoroplethMapView"], outputs: ["buildEvoTree","shortSourceName","buildEvoModeConfig","evoPanel","syncMapFilterVisibility","reportBenchCache","getReportBenchmarks","diffPpRow","vecSharePct","buildTramosFromUmbrales","buildPoblacionDetail","getMapController"], body: (evolution,latest,latestDcMeta,createEvolutionPanel,ADMIN_METRICS,CENSAL_METRICS,deck,methodologySheetView,mapModeInput,mapGranInput,MAP_GRAN_OPTIONS,mapDistInput,MAP_DIST_OPTIONS,mapMetricAdminInput,mapMetricCensalInput,filterBar,controllers,fmtSignedPp,fmtPct,deltaClass,mapCtx,fmtInt,fmtDeltaAbsPct,fmtDec,fmtSignedUnit,createWorldChoroplethView,geo,fmtEur,fmtDeltaEurPct,createChoroplethMapView) => {
+function buildEvoTree(mode, indicator) {
+  const hasBench = Boolean(evolution?.[mode]?.[indicator]?.bench);
+  const refs = [{ id: "ref:santa_cruz", label: "Santa Cruz de Tenerife" }];
+  if (hasBench) refs.push({ id: "ref:tenerife", label: "Tenerife" }, { id: "ref:canarias", label: "Canarias" });
+
+  if (mode === "admin") {
+    const byDist = new Map();
+    for (const b of Object.values(latest.barrios || {})) {
+      if (!byDist.has(b.distrito_id)) byDist.set(b.distrito_id, []);
+      byDist.get(b.distrito_id).push({ id: `unit:${b.code}`, label: b.nombre });
+    }
+    const branches = (latest.distritos || []).map((d) => {
+      const children = (byDist.get(d.id) || []).sort((a, b) => a.label.localeCompare(b.label, "es"));
+      return { id: `dist:${d.id}`, label: d.nombre, meta: `${children.length} barrios`, children };
+    });
+    return { refs, branches, branchSectionTitle: "Distritos y barrios", childNoun: "barrios" };
+  }
+
+  const byDc = new Map();
+  for (const s of Object.values(latest.secciones || {})) {
+    const dc = s.dist_censal || s.code.slice(0, 2);
+    if (!byDc.has(dc)) byDc.set(dc, []);
+    byDc.get(dc).push({ id: `unit:${s.code}`, label: `Sección ${s.code}`, hint: s.barrio_ref_nombre || "" });
+  }
+  const branches = [...latestDcMeta.values()].map((d) => {
+    const children = (byDc.get(d.dc) || []).sort((a, b) => a.id.localeCompare(b.id));
+    return { id: `dist:${d.dc}`, label: d.shortLabel, hint: d.hint, meta: `${children.length} sec.`, children };
+  });
+  return { refs, branches, branchSectionTitle: "Distritos y secciones censales", childNoun: "secciones" };
+}
+
+function shortSourceName(raw) {
+  const s = String(raw || "");
+  if (s.includes("Padrón Municipal")) return "Padrón Municipal";
+  if (s.includes("EPAREG")) return "ISTAC EPAREG";
+  if (s.includes("ADRH")) return "INE ADRH";
+  if (s.includes("ISTAC") && s.includes("INE")) return "ISTAC / Censo INE";
+  if (s.includes("Censo Anual")) return "Censo INE";
+  if (s.includes("ISTAC")) return "ISTAC";
+  return s;
+}
+
+function buildEvoModeConfig(mode, metrics, initialIndicator) {
+  const labelFor = (id) => {
+    if (id === "ref:santa_cruz") return "Santa Cruz de Tenerife";
+    if (id === "ref:tenerife") return "Tenerife";
+    if (id === "ref:canarias") return "Canarias";
+    if (id.startsWith("dist:")) {
+      const key = id.slice(5);
+      return mode === "admin"
+        ? (latest.distritos?.find((d) => d.id === key)?.nombre || key)
+        : (latestDcMeta.get(key)?.shortLabel || `Distrito censal ${key}`);
+    }
+    if (id.startsWith("unit:")) {
+      const key = id.slice(5);
+      if (mode === "admin") return latest.barrios?.[key]?.nombre || key;
+      const s = latest.secciones?.[key];
+      return s?.barrio_ref_nombre ? `Sec. ${key} (${s.barrio_ref_nombre})` : `Sección ${key}`;
+    }
+    return id;
+  };
+
+  return {
+    metrics,
+    initialIndicator,
+    defaultSelected: ["ref:santa_cruz"],
+    sanitizeSelection: (selected, indId) =>
+      evolution?.[mode]?.[indId]?.bench
+        ? selected
+        : selected.filter((id) => id !== "ref:tenerife" && id !== "ref:canarias"),
+    getData: (indId, activeIds) => {
+      const indData = evolution?.[mode]?.[indId];
+      if (!indData || !activeIds.length) {
+        return { labels: [], series: [], sourceShort: shortSourceName(indData?.source), note: "", fallbackPeriod: latest.meta.periodo };
+      }
+      const hasBench = Boolean(indData.bench);
+      const hasExtBench = activeIds.some((id) => id === "ref:tenerife" || id === "ref:canarias");
+      const hasSubMun = activeIds.some((id) => id.startsWith("dist:") || id.startsWith("unit:"));
+      const useBenchDirectly = hasBench && !hasSubMun && (hasExtBench || indData.bench.years.length > indData.years.length);
+
+      let labels;
+      let series;
+      let sourceShort;
+      let note = "";
+
+      if (useBenchDirectly) {
+        labels = indData.bench.years;
+        sourceShort = shortSourceName(indData.bench.source);
+        series = activeIds.map((id) => ({
+          id,
+          label: labelFor(id),
+          strokeWidth: id === "ref:santa_cruz" ? 2.6 : 2.1,
+          values: indData.bench[id.slice(4)] || [],
+        }));
+      } else if (hasExtBench && hasSubMun && hasBench) {
+        const benchIdx = new Map(indData.bench.years.map((y, i) => [y, i]));
+        const mainIdx = new Map(indData.years.map((y, i) => [y, i]));
+        labels = indData.years.filter((y) => benchIdx.has(y));
+        const sMain = shortSourceName(indData.source);
+        const sBench = shortSourceName(indData.bench.source);
+        sourceShort = sMain === sBench ? sMain : `${sMain} y ${sBench}`;
+        if (sMain !== sBench) note = "Series alineadas en años comunes (trazo discontinuo para Tenerife y Canarias).";
+        series = activeIds.map((id) => ({
+          id,
+          label: labelFor(id),
+          strokeWidth: id === "ref:santa_cruz" ? 2.6 : 2.1,
+          dashed: id === "ref:tenerife" || id === "ref:canarias",
+          values: labels.map((y) => {
+            if (id.startsWith("ref:")) return indData.bench[id.slice(4)]?.[benchIdx.get(y)] ?? null;
+            if (id.startsWith("dist:")) return indData.distritos?.[id.slice(5)]?.[mainIdx.get(y)] ?? null;
+            if (id.startsWith("unit:")) return indData.unidades?.[id.slice(5)]?.[mainIdx.get(y)] ?? null;
+            return null;
+          }),
+        }));
+      } else {
+        labels = indData.years;
+        sourceShort = shortSourceName(indData.source);
+        series = activeIds.map((id) => ({
+          id,
+          label: labelFor(id),
+          strokeWidth: id === "ref:santa_cruz" ? 2.6 : 2.1,
+          values:
+            id === "ref:santa_cruz"
+              ? (indData.municipio || [])
+              : id.startsWith("dist:")
+                ? (indData.distritos?.[id.slice(5)] || [])
+                : (indData.unidades?.[id.slice(5)] || []),
+        }));
+      }
+
+      return {
+        labels,
+        series,
+        sourceShort,
+        note,
+        fallbackPeriod: latest.meta.periodo,
+      };
+    },
+  };
+}
+
+const evoPanel = createEvolutionPanel({
+  initialMode: "admin",
+  modeLabel: "Jerarquía",
+  modeOptions: [
+    { value: "admin", label: "Administrativa (Padrón)" },
+    { value: "censal", label: "Censal (INE)" },
+  ],
+  seriesLabel: "Regiones",
+  seriesPlaceholder: "Buscar distrito, barrio o sección…",
+  showScale: false,
+  showTitleMeta: true,
+  rangePresets: null,
+  maxSeries: 6,
+  emptyTitle: "Ninguna región seleccionada.",
+  emptyHint: "Abre Regiones en la barra superior para elegir hasta 6 territorios.",
+  missingValueNote: "Sin dato",
+  modes: {
+    admin: buildEvoModeConfig("admin", ADMIN_METRICS, "tasa_paro"),
+    censal: buildEvoModeConfig("censal", CENSAL_METRICS, "renta_uc_mediana"),
+  },
+  buildTree: (mode, indicator) => buildEvoTree(mode, indicator),
+});
+
+deck.setFilterBar("4", evoPanel.filterBarEl);
+deck.setView("4", () => evoPanel.element);
+
+deck.setView("5", () =>
+  methodologySheetView({
+    caption: "Fuentes oficiales y operaciones estadísticas",
+    sourcesTitle: "",
+    sources: [
+      {
+        entity: "Servicio de Estadística y Población",
+        name: "Ayuntamiento de Santa Cruz de Tenerife",
+        operation: "Padrón Municipal de Habitantes",
+        variables: "Población residente por edad quinquenal y sexo, nivel de estudios (8 tramos) y residentes extranjeros por continente en el municipio, los 5 distritos administrativos y 80 barrios.",
+        url: "https://www.santacruzdetenerife.es/web/areas-municipales/atencion-ciudadana/estadisticas-de-poblacion",
+        linkLabel: "Consultar padrón municipal",
+      },
+      {
+        entity: "Gobierno de Canarias",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Indicadores laborales (media anual · EPA-Reg)",
+        variables: "Series anuales territoriales de tasa de paro, paro de larga duración, situación profesional y sectores en barrios, distritos, municipio, Tenerife y Canarias.",
+        url: "https://datos.canarias.es/catalogos/estadisticas/dataset?tags=Indicadores+laborales&tags=Cubo+estad%C3%ADstico&sort=metadata_modified+desc",
+        linkLabel: "Consultar indicadores laborales en ISTAC",
+      },
+      {
+        entity: "Gobierno de Canarias",
+        name: "Instituto Canario de Estadística",
+        acronym: "ISTAC",
+        operation: "Indicadores Demográficos y Cartografía Oficial",
+        variables: "Límites oficiales de los 80 barrios y 166 secciones censales, densidad, edad media, lugar de nacimiento y serie histórica de población.",
+        url: "https://datos.canarias.es/catalogos/estadisticas/dataset?tags=Indicadores+Demogr%C3%A1ficos&tags=Cubo+estad%C3%ADstico&sort=metadata_modified+desc",
+        linkLabel: "Consultar indicadores demográficos en ISTAC",
+      },
+      {
+        entity: "Ministerio de Economía, Comercio y Empresa",
+        name: "Instituto Nacional de Estadística",
+        acronym: "INE",
+        operation: "Censo Anual de Población",
+        variables: "Cifras oficiales de población, pirámide de edad, principales nacionalidades, nivel de estudios (≥15 años), actividad y paro censal (≥16 años) por sección censal y territorio.",
+        url: "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176992&menu=ultiDatos&idp=1254735572981",
+        linkLabel: "Consultar censo en INE",
+      },
+      {
+        entity: "Ministerio de Economía, Comercio y Empresa",
+        name: "Instituto Nacional de Estadística",
+        acronym: "INE",
+        operation: "Atlas de Distribución de Renta de los Hogares (ADRH)",
+        variables: "Renta mediana y media equivalente, baja renta (&lt;60% de la mediana), fuentes de ingreso, índice de Gini y hogares unipersonales por sección censal, municipio, Tenerife y Canarias.",
+        url: "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+        linkLabel: "Consultar renta en INE",
+      },
+    ],
+  })
+);
+
+function syncMapFilterVisibility(preferredGran = null, preferredDist = null) {
+  const isAdmin = mapModeInput.value === "admin";
+  const nextGran = mapGranInput.setOptions(
+    isAdmin ? MAP_GRAN_OPTIONS.admin : MAP_GRAN_OPTIONS.censal,
+    preferredGran,
+    isAdmin ? "barrios" : "secciones"
+  );
+  const nextDist = mapDistInput.setOptions(
+    isAdmin ? MAP_DIST_OPTIONS.admin : MAP_DIST_OPTIONS.censal,
+    preferredDist,
+    "all"
+  );
+  mapMetricAdminInput.hidden = !isAdmin;
+  mapMetricCensalInput.hidden = isAdmin;
+  deck.setFilterBar("3", filterBar({ left: [mapModeInput, mapMetricAdminInput, mapMetricCensalInput, mapGranInput, mapDistInput] }));
+  return { granularity: nextGran, districtFilter: nextDist };
+}
+
+mapModeInput.addEventListener("input", () => {
+  const { granularity, districtFilter } = syncMapFilterVisibility();
+  controllers.map?.setFilters({ mode: mapModeInput.value, granularity, districtFilter }, { closeOnChange: true });
+});
+mapGranInput.addEventListener("input", () => {
+  const gran = mapGranInput.value;
+  if (gran === "distritos" && mapDistInput.value !== "all") {
+    mapDistInput.value = "all";
+    controllers.map?.setFilters({ granularity: gran, districtFilter: "all" });
+    return;
+  }
+  controllers.map?.setFilters({ granularity: gran });
+});
+mapDistInput.addEventListener("input", () => {
+  const dist = mapDistInput.value;
+  if (dist !== "all" && mapGranInput.value === "distritos") {
+    const subGran = mapModeInput.value === "admin" ? "barrios" : "secciones";
+    mapGranInput.value = subGran;
+    controllers.map?.setFilters({ districtFilter: dist, granularity: subGran });
+    return;
+  }
+  controllers.map?.setFilters({ districtFilter: dist });
+});
+mapMetricAdminInput.addEventListener("input", () => controllers.map?.setFilters({ metricAdmin: mapMetricAdminInput.value }, { fitAll: false }));
+mapMetricCensalInput.addEventListener("input", () => controllers.map?.setFilters({ metricCensal: mapMetricCensalInput.value }, { fitAll: false }));
+
+const reportBenchCache = new WeakMap();
+
+function getReportBenchmarks(rep) {
+  if (!rep) return {};
+  if (reportBenchCache.has(rep)) return reportBenchCache.get(rep);
+
+  const dists = rep.distritos || [];
+  const secs = Object.values(rep.secciones || {});
+  const mun = rep.municipio || {};
+
+  const weightedDistPct = (weightKey, getPct) => {
+    let num = 0;
+    let den = 0;
+    for (const d of dists) {
+      const w = Number(d?.[weightKey]);
+      const p = getPct(d);
+      if (Number.isFinite(w) && w > 0 && p !== null && p !== undefined && Number.isFinite(Number(p))) {
+        num += w * Number(p);
+        den += w;
+      }
+    }
+    return den > 0 ? num / den : null;
+  };
+
+  const sumVecPcts = (records, key, len) => {
+    const sums = Array(len).fill(0);
+    let hasAny = false;
+    for (const r of records) {
+      const arr = r?.[key];
+      if (!Array.isArray(arr) || arr.length < len) continue;
+      hasAny = true;
+      for (let i = 0; i < len; i++) sums[i] += Number(arr[i]) || 0;
+    }
+    const tot = sums.reduce((a, b) => a + b, 0);
+    return hasAny && tot > 0 ? sums.map((v) => (v * 100) / tot) : null;
+  };
+
+  const weightedSecPct = (getVal) => {
+    let num = 0;
+    let den = 0;
+    for (const s of secs) {
+      const w = Number(s?.poblacion);
+      const v = getVal(s);
+      if (Number.isFinite(w) && w > 0 && v !== null && v !== undefined && Number.isFinite(Number(v))) {
+        num += w * Number(v);
+        den += w;
+      }
+    }
+    return den > 0 ? num / den : null;
+  };
+
+  const scUmb = [0, 1, 2, 3].map((idx) =>
+    weightedSecPct((s) =>
+      Array.isArray(s.umbrales_renta) && s.umbrales_renta.length === 4 ? s.umbrales_renta[idx] : null
+    )
+  );
+  const scTramosRenta = scUmb.every((v) => v !== null)
+    ? [
+        Math.max(0, scUmb[0]),
+        Math.max(0, scUmb[1] - scUmb[0]),
+        Math.max(0, 100 - scUmb[1] - scUmb[2]),
+        Math.max(0, scUmb[2] - scUmb[3]),
+        Math.max(0, scUmb[3]),
+      ]
+    : null;
+
+  const nacCan = weightedSecPct((s) => s.nacida_canarias_pct);
+  const nacExt = weightedSecPct((s) => s.nacida_extranjero_pct);
+  const scLugarNac =
+    nacCan !== null && nacExt !== null ? [nacCan, nacExt, Math.max(0, 100 - nacCan - nacExt)] : null;
+
+  const bench = {
+    estudios8Pct: Array.isArray(mun.estudios_8) ? mun.estudios_8.map((e) => e?.pct ?? null) : null,
+    paradosLdPct: weightedDistPct("parados", (d) => d.epareg?.parados_ld_pct),
+    sectoresPct: {
+      servicios_pct: weightedDistPct("ocupados", (d) => d.epareg?.sectores?.servicios_pct),
+      construccion_pct: weightedDistPct("ocupados", (d) => d.epareg?.sectores?.construccion_pct),
+      industria_pct: weightedDistPct("ocupados", (d) => d.epareg?.sectores?.industria_pct),
+      agricultura_pct: weightedDistPct("ocupados", (d) => d.epareg?.sectores?.agricultura_pct),
+    },
+    empleoEstPct: {
+      asalariados_priv_pct: weightedDistPct("ocupados", (d) => d.epareg?.asalariados_priv_pct),
+      asalariados_pub_pct: weightedDistPct("ocupados", (d) => d.epareg?.asalariados_pub_pct),
+      autonomos_pct: weightedDistPct("ocupados", (d) => d.epareg?.autonomos_pct),
+    },
+    actividadPct: sumVecPcts(secs, "actividad", 5),
+    ramasPct: sumVecPcts(secs, "ramas", 4),
+    situacionInePct: sumVecPcts(secs, "situacion_ine", 2),
+    estudiosInePct: sumVecPcts(secs, "estudios_ine", 4),
+    ocupacionInePct: sumVecPcts(secs, "ocupacion_ine", 3),
+    fuentesRentaPct: Array.isArray(mun.fuentes_renta) ? mun.fuentes_renta.map((f) => f?.pct ?? null) : null,
+    tramosRentaPct: scTramosRenta,
+    lugarNacPct: scLugarNac,
+  };
+
+  reportBenchCache.set(rep, bench);
+  return bench;
+}
+
+function diffPpRow(label, curPct, refPct, { higherBetter = null, section = false } = {}) {
+  if (curPct === null || curPct === undefined || refPct === null || refPct === undefined) return null;
+  const c = Number(curPct);
+  const r = Number(refPct);
+  if (!Number.isFinite(c) || !Number.isFinite(r)) return null;
+  const diff = c - r;
+  return {
+    label,
+    value: fmtSignedPp(diff),
+    sub: `(${fmtPct(r)})`,
+    isSub: !section,
+    section,
+    deltaClass: typeof higherBetter === "boolean" ? deltaClass(diff, higherBetter) : "",
+  };
+}
+
+function vecSharePct(arr, idx) {
+  if (!Array.isArray(arr) || idx >= arr.length) return null;
+  const tot = arr.reduce((a, b) => a + (Number(b) || 0), 0);
+  if (tot <= 0) return null;
+  return ((Number(arr[idx]) || 0) * 100) / tot;
+}
+
+function buildTramosFromUmbrales(umb) {
+  if (!Array.isArray(umb) || umb.length !== 4 || !umb.every((v) => v !== null && v !== undefined)) return null;
+  const u = umb.map(Number);
+  return [
+    Math.max(0, u[0]),
+    Math.max(0, u[1] - u[0]),
+    Math.max(0, 100 - u[1] - u[2]),
+    Math.max(0, u[2] - u[3]),
+    Math.max(0, u[3]),
+  ];
+}
+
+function buildPoblacionDetail(sel) {
+  const rep = mapCtx.report;
+  const meta = rep.meta;
+  const cat = rep.catalogs;
+  const scBench = getReportBenchmarks(rep);
+  const isSec = sel.type === "seccion";
+  const isDistCensal = sel.type === "distrito_censal";
+  const isCensal = isSec || isDistCensal;
+  const isDist = sel.type === "distrito";
+  const rec = isSec
+    ? rep.secciones[sel.id]
+    : isDistCensal
+      ? rep.distritos_censales?.[sel.id]
+      : isDist
+        ? rep.distritos.find((d) => d.id === sel.id)
+        : rep.barrios[sel.id];
+  if (!rec) return null;
+
+  const title = isSec ? `Sección censal ${rec.code}` : rec.nombre;
+  const titleRef = isSec ? (rec.barrio_ref_nombre || "") : isDistCensal ? (rec.barrios_hint || "") : "";
+
+  let parentCrumb = null;
+  if (isSec) {
+    const parentRec = rep.distritos_censales?.[rec.dist_censal];
+    parentCrumb = {
+      label: `Distrito censal ${rec.dist_censal}`,
+      labelRef: parentRec?.barrios_hint || "",
+      sel: { type: "distrito_censal", id: rec.dist_censal },
+    };
+  } else if (!isDist && !isDistCensal) {
+    parentCrumb = { label: rec.distrito_nombre, sel: { type: "distrito", id: rec.distrito_id } };
+  }
+
+  let switcher;
+  if (!isCensal) {
+    const distId = isDist ? rec.id : rec.distrito_id;
+    const barrios = Object.values(rep.barrios || {})
+      .filter((b) => b.distrito_id === distId)
+      .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+    switcher = {
+      label: isDist ? "Ir a barrio" : "Barrio",
+      placeholder: isDist ? `Elegir barrio (${barrios.length})…` : "",
+      options: barrios.map((b) => ({ value: b.code, label: b.nombre, selected: !isDist && b.code === rec.code })),
+      onSelect: (code) => ({ type: "barrio", id: code }),
+    };
+  } else {
+    const dc = rec.dist_censal;
+    const secs = Object.values(rep.secciones || {})
+      .filter((s) => (s.dist_censal || String(s.code || "").slice(0, 2)) === dc)
+      .sort((a, b) => a.code.localeCompare(b.code, "es"));
+    switcher = {
+      label: isDistCensal ? "Ir a sección" : "Sección",
+      placeholder: isDistCensal ? `Elegir sección (${secs.length})…` : "",
+      options: secs.map((s) => ({ value: s.code, label: s.barrio_ref_nombre ? `${s.code} (${s.barrio_ref_nombre})` : s.code, selected: isSec && s.code === rec.code })),
+      onSelect: (code) => ({ type: "seccion", id: code }),
+    };
+  }
+
+  const y = rec.yoy || {};
+  if (!isCensal) {
+    const ep = rec.epareg || {};
+    const parentDist = !isDist ? rep.distritos.find((d) => d.id === rec.distrito_id) : null;
+    const estTotal = (rec.estudios || []).reduce((a, b) => a + b, 0);
+    const contTotal = (rec.continentes || []).reduce((a, b) => a + b, 0);
+    const topConts = cat.continentes_6.map((lbl, i) => ({ label: lbl, value: rec.continentes?.[i] || 0 })).sort((a, b) => b.value - a.value);
+
+    const ownRateLabel = isDist ? "Frente a media del distrito" : "Frente a media del barrio";
+    const paroSexo = [
+      { label: "Mujeres", value: rec.tasa_paro_f, parentRef: parentDist?.tasa_paro_f, scRef: rep.municipio?.tasa_paro_f },
+      { label: "Hombres", value: rec.tasa_paro_m, parentRef: parentDist?.tasa_paro_m, scRef: rep.municipio?.tasa_paro_m },
+    ]
+      .filter((x) => x.value !== null && x.value !== undefined)
+      .map((x) => ({
+        label: x.label,
+        value: x.value,
+        tooltip: {
+          head: x.label,
+          rows: [
+            { dot: true, label: "Tasa de paro", value: fmtPct(x.value) },
+            diffPpRow(ownRateLabel, x.value, rec.tasa_paro, { higherBetter: false }),
+            parentDist ? diffPpRow(`Frente a ${parentDist.nombre}`, x.value, x.parentRef, { higherBetter: false }) : null,
+            diffPpRow("Frente a Santa Cruz", x.value, x.scRef, { higherBetter: false }),
+          ].filter(Boolean),
+        },
+      }));
+
+    const brechaSexoStr =
+      rec.tasa_paro_f !== null && rec.tasa_paro_f !== undefined && rec.tasa_paro_m !== null && rec.tasa_paro_m !== undefined
+        ? `Brecha mujeres frente a hombres: ${fmtSignedPp(rec.tasa_paro_f - rec.tasa_paro_m)}`
+        : "Tasa de paro por sexo";
+
+    const ldPct = ep.parados_ld_pct;
+    const parentLdPct = parentDist?.epareg?.parados_ld_pct ?? null;
+    const scLdPct = scBench.paradosLdPct ?? null;
+    const duracionItems = ldPct !== null && ldPct !== undefined
+      ? [
+          {
+            label: "Larga duración (≥12 meses)",
+            value: Number(ldPct),
+            parentRef: parentLdPct,
+            scRef: scLdPct,
+            higherBetter: false,
+          },
+          {
+            label: "Menos de 12 meses",
+            value: Math.max(0, 100 - Number(ldPct)),
+            parentRef: parentLdPct !== null ? Math.max(0, 100 - Number(parentLdPct)) : null,
+            scRef: scLdPct !== null ? Math.max(0, 100 - Number(scLdPct)) : null,
+            higherBetter: null,
+          },
+        ].map((it) => {
+          const estPers = rec.parados != null ? Math.round((rec.parados * it.value) / 100) : null;
+          return {
+            label: it.label,
+            value: it.value,
+            tooltip: {
+              head: it.label,
+              rows: [
+                {
+                  dot: true,
+                  label: "Peso sobre parados",
+                  value: fmtPct(it.value),
+                  sub: estPers !== null ? `(~${fmtInt(estPers)} pers.)` : "",
+                },
+                parentDist ? diffPpRow(`Frente a ${parentDist.nombre}`, it.value, it.parentRef, { higherBetter: it.higherBetter }) : null,
+                diffPpRow("Frente a Santa Cruz", it.value, it.scRef, { higherBetter: it.higherBetter }),
+              ].filter(Boolean),
+            },
+          };
+        })
+      : [];
+
+    const empleoEstructura = [
+      { label: "Asalariados sector privado", key: "asalariados_priv_pct", value: ep.asalariados_priv_pct },
+      { label: "Asalariados sector público", key: "asalariados_pub_pct", value: ep.asalariados_pub_pct },
+      { label: "Trabajadores autónomos", key: "autonomos_pct", value: ep.autonomos_pct },
+    ]
+      .filter((x) => x.value !== null && x.value !== undefined)
+      .map((x) => {
+        const estPers = rec.ocupados != null ? Math.round((rec.ocupados * Number(x.value)) / 100) : null;
+        return {
+          label: x.label,
+          value: x.value,
+          tooltip: {
+            head: x.label,
+            rows: [
+              {
+                dot: true,
+                label: "Peso sobre ocupados",
+                value: fmtPct(x.value),
+                sub: estPers !== null ? `(~${fmtInt(estPers)} pers.)` : "",
+              },
+              parentDist ? diffPpRow(`Frente a ${parentDist.nombre}`, x.value, parentDist.epareg?.[x.key]) : null,
+              diffPpRow("Frente a Santa Cruz", x.value, scBench.empleoEstPct?.[x.key]),
+            ].filter(Boolean),
+          },
+        };
+      });
+
+    const sectoresItems = ep.sectores && Object.values(ep.sectores).some((v) => v !== null && v !== undefined)
+      ? [
+          { label: "Servicios", key: "servicios_pct", value: ep.sectores.servicios_pct },
+          { label: "Construcción", key: "construccion_pct", value: ep.sectores.construccion_pct },
+          { label: "Industria", key: "industria_pct", value: ep.sectores.industria_pct },
+          { label: "Agricultura", key: "agricultura_pct", value: ep.sectores.agricultura_pct },
+        ].map((x) => {
+          const estPers = rec.ocupados != null && x.value != null ? Math.round((rec.ocupados * Number(x.value)) / 100) : null;
+          return {
+            label: x.label,
+            value: x.value,
+            tooltip: {
+              head: x.label,
+              rows: [
+                {
+                  dot: true,
+                  label: "Peso sobre ocupados",
+                  value: fmtPct(x.value),
+                  sub: estPers !== null ? `(~${fmtInt(estPers)} pers.)` : "",
+                },
+                parentDist ? diffPpRow(`Frente a ${parentDist.nombre}`, x.value, parentDist.epareg?.sectores?.[x.key]) : null,
+                diffPpRow("Frente a Santa Cruz", x.value, scBench.sectoresPct?.[x.key]),
+              ].filter(Boolean),
+            },
+          };
+        })
+      : [];
+
+    const estBlock = {
+      type: "bars",
+      title: "Nivel de estudios",
+      source: "Padrón Municipal",
+      subtitle: estTotal > 0 ? `Distribución por nivel formativo (${fmtInt(estTotal)} hab.)` : "Distribución por nivel formativo",
+      items: cat.estudios_8.map((lbl, i) => {
+        const val = rec.estudios?.[i] || 0;
+        const share = estTotal > 0 ? (val * 100) / estTotal : null;
+        return {
+          label: lbl,
+          value: val,
+          tooltip: {
+            head: lbl,
+            rows: [
+              { dot: true, label: "Residentes", value: fmtInt(val), sub: share !== null ? `(${fmtPct(share)})` : "" },
+              parentDist ? diffPpRow(`Frente a ${parentDist.nombre}`, share, vecSharePct(parentDist.estudios, i)) : null,
+              diffPpRow("Frente a Santa Cruz", share, scBench.estudios8Pct?.[i]),
+            ].filter(Boolean),
+          },
+        };
+      }),
+      totalForPct: Math.max(1, estTotal),
+    };
+
+    const hasEpareg = Boolean(meta.istac_epareg_year);
+    const isSecreto = Boolean(hasEpareg && rec.secreto_estadistico);
+
+    return {
+      title,
+      titleRef,
+      parentCrumb,
+      switcher,
+      tabs: [
+        {
+          id: "demog",
+          label: "Demografía y origen",
+          layout: contTotal > 0 ? "pyramid-map" : "pyramid-rank",
+          kpis: [
+            { label: "Población residente", source: "Padrón Municipal", value: fmtInt(rec.poblacion), lines: [[fmtDeltaAbsPct(y.poblacion_abs, y.poblacion_pct), "interanual", deltaClass(y.poblacion_abs, true)]] },
+            { label: "Edad media", source: "Padrón Municipal", value: fmtDec(rec.edad_media), unit: "años", lines: [[fmtSignedUnit(y.edad_media, " años"), "interanual"]] },
+            { label: "Población extranjera", source: "Padrón Municipal", value: fmtPct(rec.extranjeros_pct), lines: [[fmtSignedPp(y.extranjeros_pp), "interanual"]] },
+          ],
+          blocks: [
+            { type: "pyramid", title: "Pirámide de población", source: "Padrón Municipal", subtitle: `0–14 años: ${fmtPct(rec.p00a14_pct)} · 15–64 años: ${fmtPct(rec.p15a64_pct)} · 65+ años: ${fmtPct(rec.p65mas_pct)}`, data: rec.piramide, ageLabels: cat.age_groups_21 },
+            {
+              type: "element",
+              element: createWorldChoroplethView({
+                atlas: geo.world,
+                useRegions: true,
+                headingTag: "h4",
+                title: "Extranjeros por continente",
+                source: "Padrón Municipal",
+                subtitle: rec.extranjeros != null ? `${fmtInt(rec.extranjeros)} residentes extranjeros (${fmtPct(rec.extranjeros_pct)} del total)` : "Distribución por continente de nacionalidad",
+                legendTitle: "Residentes (hab.)",
+                metricLabel: "Residentes",
+                unit: "hab.",
+                referenceId: "724",
+                referenceLabel: "España (país de residencia)",
+                items: contTotal > 0 ? topConts.map((c) => ({ id: c.label, label: c.label, value: c.value })) : [],
+                totalForPct: Math.max(1, contTotal),
+                badgeCount: 6,
+                ariaLabel: `Mapa mundial de extranjeros por continente en ${title}`,
+                emptyText: "Sin datos de nacionalidad publicados para este periodo.",
+              }),
+            },
+          ],
+        },
+        {
+          id: "laboral",
+          label: "Empleo y formación",
+          layout: isSecreto || !hasEpareg ? "cols-2" : "cols-3",
+          kpis: [
+            { label: "Tasa de paro anual", source: "ISTAC EPAREG", value: isSecreto || !hasEpareg ? "Sin dato" : fmtPct(rec.tasa_paro), lines: isSecreto ? [["Secreto", "estadístico ISTAC"]] : !hasEpareg ? [["Pendiente", "de publicación"]] : [[fmtSignedPp(rec.tasa_paro_yoy_pp), "interanual", deltaClass(rec.tasa_paro_yoy_pp, false)]] },
+            { label: "Población activa", source: "ISTAC EPAREG", value: !hasEpareg || rec.activos === null || rec.activos === undefined ? "Sin dato" : fmtInt(rec.activos), lines: isSecreto ? [["Secreto", "estadístico ISTAC"]] : !hasEpareg ? [["Pendiente", "de publicación"]] : [[fmtDeltaAbsPct(y.activos_abs, y.activos_pct), "interanual", deltaClass(y.activos_abs, true)]] },
+            { label: "Estudios superiores", source: "Padrón Municipal", value: fmtPct(rec.estudios_superiores_pct), lines: [[fmtSignedPp(y.estudios_superiores_pp), "interanual", deltaClass(y.estudios_superiores_pp, true)]] },
+          ],
+          blocks: isSecreto
+            ? [
+                estBlock,
+                {
+                  type: "callout",
+                  title: "Sin dato (secreto estadístico):",
+                  text: "ISTAC no publica indicadores de paro ni sectores en núcleos rurales con muy baja población activa para garantizar la confidencialidad.",
+                  action: !isDist && rec.distrito_id ? { label: `Ver empleo y formación de ${rec.distrito_nombre} →`, drillType: "distrito", drillId: rec.distrito_id } : null,
+                },
+              ]
+            : !hasEpareg
+              ? [
+                  estBlock,
+                  {
+                    type: "callout",
+                    title: "Indicadores laborales pendientes:",
+                    text: "ISTAC todavía no ha publicado los datos anuales de empleo y paro registrado (EPA-Reg) para este periodo.",
+                  },
+                ]
+              : [
+                  {
+                    type: "stack",
+                    blocks: [
+                      { type: "bars", title: "Tasa de paro por sexo", source: "ISTAC EPAREG", subtitle: brechaSexoStr, items: paroSexo, suffix: "%", emptyText: "Desglose por sexo no disponible para este periodo." },
+                      { type: "bars", title: "Duración del desempleo", source: "ISTAC EPAREG", subtitle: `Peso del paro de larga duración sobre ${fmtInt(rec.parados)} parados`, items: duracionItems, suffix: "%", scaleMax: 100, emptyText: "Desglose por duración no disponible para este periodo." },
+                    ],
+                  },
+                  {
+                    type: "stack",
+                    blocks: [
+                      { type: "bars", title: "Ocupados por gran sector", source: "ISTAC EPAREG", subtitle: `Distribución sectorial de ${fmtInt(rec.ocupados)} ocupados`, items: sectoresItems, suffix: "%", emptyText: "Desglose sectorial no disponible para este periodo." },
+                      { type: "bars", title: "Situación profesional", source: "ISTAC EPAREG", subtitle: "Asalariados privados, sector público y cuenta propia", items: empleoEstructura, suffix: "%", emptyText: "Desglose por situación profesional no disponible para este periodo." },
+                    ],
+                  },
+                  estBlock,
+                ],
+        },
+      ],
+    };
+  }
+
+  // Census (census district or section)
+  const parentDc = isSec ? rep.distritos_censales?.[rec.dist_censal] : null;
+  const parentDcLabel = parentDc ? `Distrito censal ${rec.dist_censal}` : null;
+  const actTot = (rec.actividad || []).reduce((a, b) => a + b, 0);
+  const estTot = (rec.estudios_ine || []).reduce((a, b) => a + b, 0);
+  const ramTot = (rec.ramas || []).reduce((a, b) => a + b, 0);
+  const ocupTot = (rec.ocupacion_ine || []).reduce((a, b) => a + b, 0);
+  const sitTot = (rec.situacion_ine || []).reduce((a, b) => a + b, 0);
+  const censoSource = meta.ine_censo_year ? "Censo INE" : "ISTAC";
+  const restoEspPct =
+    rec.nacida_canarias_pct !== null && rec.nacida_canarias_pct !== undefined && rec.nacida_extranjero_pct !== null && rec.nacida_extranjero_pct !== undefined
+      ? Math.max(0, 100 - Number(rec.nacida_canarias_pct) - Number(rec.nacida_extranjero_pct))
+      : null;
+  const parentRestoEspPct =
+    parentDc && parentDc.nacida_canarias_pct != null && parentDc.nacida_extranjero_pct != null
+      ? Math.max(0, 100 - Number(parentDc.nacida_canarias_pct) - Number(parentDc.nacida_extranjero_pct))
+      : null;
+  const ocupLabels = cat.ocupacion_ine_3 || ["Directores y técnicos", "Cualificados y operarios", "Ocupaciones elementales"];
+  const sitLabels = cat.situacion_ine_2 || ["Cuenta ajena y otros", "Cuenta propia"];
+  const activosCenso = rec.actividad?.length ? (rec.actividad[0] || 0) + (rec.actividad[1] || 0) : null;
+
+  const buildCountBarItems = (labels, vals, total, { primaryLabel, parentArr, scPcts, higherBetterAt = null } = {}) =>
+    vals?.length
+      ? labels.map((lbl, i) => {
+          const val = vals[i] || 0;
+          const share = total > 0 ? (val * 100) / total : null;
+          const hb = typeof higherBetterAt === "function" ? higherBetterAt(i) : null;
+          return {
+            label: lbl,
+            value: val,
+            tooltip: {
+              head: lbl,
+              rows: [
+                { dot: true, label: primaryLabel, value: fmtInt(val), sub: share !== null ? `(${fmtPct(share)})` : "" },
+                parentDcLabel ? diffPpRow(`Frente a ${parentDcLabel}`, share, vecSharePct(parentArr, i), { higherBetter: hb }) : null,
+                diffPpRow("Frente a Santa Cruz", share, scPcts?.[i], { higherBetter: hb }),
+              ].filter(Boolean),
+            },
+          };
+        })
+      : [];
+
+  const umb = Array.isArray(rec.umbrales_renta) && rec.umbrales_renta.length === 4 && rec.umbrales_renta.every((v) => v !== null && v !== undefined)
+    ? rec.umbrales_renta.map(Number)
+    : null;
+  const recTramosVals = buildTramosFromUmbrales(umb);
+  const parentTramosVals = buildTramosFromUmbrales(parentDc?.umbrales_renta);
+  const tramosLabels = [
+    "Muy baja (<40 % mediana)",
+    "Baja (40–60 % mediana)",
+    "Intermedia (60–140 % mediana)",
+    "Media-alta (140–200 % mediana)",
+    "Alta (>200 % mediana)",
+  ];
+  const tramosRenta = recTramosVals
+    ? tramosLabels.map((lbl, i) => ({
+        label: lbl,
+        value: recTramosVals[i],
+        tooltip: {
+          head: lbl,
+          rows: [
+            { dot: true, label: "Peso sobre residentes", value: fmtPct(recTramosVals[i]) },
+            parentDcLabel ? diffPpRow(`Frente a ${parentDcLabel}`, recTramosVals[i], parentTramosVals?.[i]) : null,
+            diffPpRow("Frente a Santa Cruz", recTramosVals[i], scBench.tramosRentaPct?.[i]),
+          ].filter(Boolean),
+        },
+      }))
+    : [];
+
+  const fuentesRentaItems = cat.fuentes_renta_5.map((lbl, i) => {
+    const val = rec.fuentes_renta?.[i];
+    return {
+      label: lbl,
+      value: val,
+      tooltip: {
+        head: lbl,
+        rows: [
+          { dot: true, label: "Peso sobre renta bruta", value: fmtPct(val) },
+          parentDcLabel ? diffPpRow(`Frente a ${parentDcLabel}`, val, parentDc?.fuentes_renta?.[i]) : null,
+          diffPpRow("Frente a Santa Cruz", val, scBench.fuentesRentaPct?.[i]),
+        ].filter(Boolean),
+      },
+    };
+  });
+
+  const lugarNacItems = restoEspPct !== null
+    ? [
+        { label: "Nacidos en Canarias", value: rec.nacida_canarias_pct, parentRef: parentDc?.nacida_canarias_pct, scRef: scBench.lugarNacPct?.[0] },
+        { label: "Nacidos en el extranjero", value: rec.nacida_extranjero_pct, parentRef: parentDc?.nacida_extranjero_pct, scRef: scBench.lugarNacPct?.[1] },
+        { label: "Nacidos en el resto de España", value: restoEspPct, parentRef: parentRestoEspPct, scRef: scBench.lugarNacPct?.[2] },
+      ].map((it) => ({
+        label: it.label,
+        value: it.value,
+        tooltip: {
+          head: it.label,
+          rows: [
+            { dot: true, label: "Peso sobre residentes", value: fmtPct(it.value) },
+            parentDcLabel ? diffPpRow(`Frente a ${parentDcLabel}`, it.value, it.parentRef) : null,
+            diffPpRow("Frente a Santa Cruz", it.value, it.scRef),
+          ].filter(Boolean),
+        },
+      }))
+    : [];
+
+  const hasWorldNac = Boolean(rec.top_nac?.some((n) => n.iso));
+
+  return {
+    title,
+    titleRef,
+    parentCrumb,
+    switcher,
+    tabs: [
+      {
+        id: "demog",
+        label: "Demografía y origen",
+        layout: hasWorldNac ? "pyramid-map" : "pyramid-rank",
+        kpis: [
+          { label: "Población residente", source: censoSource, value: fmtInt(rec.poblacion), lines: [[fmtDeltaAbsPct(y.poblacion_abs, y.poblacion_pct), "interanual", deltaClass(y.poblacion_abs, true)]] },
+          { label: "Edad media", source: "ISTAC", value: fmtDec(rec.edad_media), unit: "años", lines: [[fmtSignedUnit(y.edad_media, " años"), "interanual"]] },
+          { label: "Nacidos en el extranjero", source: "ISTAC", value: fmtPct(rec.nacida_extranjero_pct), lines: [[fmtSignedPp(y.nacida_extranjero_pp), "interanual"]] },
+          { label: "Nacionalidad extranjera", source: censoSource, value: fmtPct(rec.extranjera_pct), lines: [[fmtSignedPp(y.extranjera_pp), "interanual"]] },
+        ],
+        blocks: [
+          { type: "pyramid", title: "Pirámide de población", source: censoSource, subtitle: `0–14 años: ${fmtPct(rec.p00a14_pct)} · 15–64 años: ${fmtPct(rec.p15a64_pct)} · 65+ años: ${fmtPct(rec.p65mas_pct)}`, data: rec.piramide, ageLabels: cat.age_groups_21 },
+          hasWorldNac
+            ? {
+                type: "element",
+                element: createWorldChoroplethView({
+                  atlas: geo.world,
+                  headingTag: "h4",
+                  title: "Principales nacionalidades",
+                  source: "Censo INE",
+                  subtitle: rec.extranjeros
+                    ? `${fmtInt(rec.extranjeros)} residentes extranjeros (${fmtPct(rec.extranjera_pct)} del total)`
+                    : "Países extranjeros con mayor número de residentes censados",
+                  legendTitle: "Residentes (hab.)",
+                  metricLabel: "Residentes",
+                  unit: "hab.",
+                  referenceId: "724",
+                  referenceLabel: "España (país de residencia)",
+                  items: rec.top_nac.map((n) => ({
+                    id: n.iso,
+                    label: n.pais,
+                    value: n.poblacion,
+                  })),
+                  totalForPct: rec.extranjeros ? Math.max(1, rec.extranjeros) : null,
+                  badgeCount: 10,
+                  ariaLabel: `Mapa mundial de principales nacionalidades extranjeras en ${title}`,
+                }),
+              }
+            : { type: "bars", isRankCol: true, title: "Lugar de nacimiento", source: "ISTAC", subtitle: "Distribución de residentes según lugar de nacimiento", items: lugarNacItems, suffix: "%" },
+        ],
+      },
+      {
+        id: "laboral",
+        label: "Empleo y formación",
+        layout: "cols-3",
+        kpis: [
+          { label: "Tasa de actividad", source: "Censo INE", value: fmtPct(rec.tasa_actividad_censo), lines: activosCenso !== null ? [[fmtSignedPp(y.tasa_actividad_pp), "interanual", deltaClass(y.tasa_actividad_pp, true)]] : [["Sin dato", "en este periodo"]] },
+          { label: "Tasa de paro censal", source: "Censo INE", value: fmtPct(rec.tasa_paro_censo), lines: rec.actividad?.length ? [[fmtSignedPp(y.tasa_paro_pp), "interanual", deltaClass(y.tasa_paro_pp, false)]] : [["Sin dato", "en este periodo"]] },
+          { label: "Población ocupada", source: "Censo INE", value: rec.actividad?.length ? fmtInt(rec.actividad[0]) : "—", lines: rec.actividad?.length ? [[fmtDeltaAbsPct(y.ocupados_abs, y.ocupados_pct), "interanual", deltaClass(y.ocupados_abs, true)]] : [["Sin dato", "en este periodo"]] },
+          { label: "Estudios superiores", source: "Censo INE", value: fmtPct(rec.estudios_superiores_pct), lines: rec.estudios_ine?.length ? [[fmtSignedPp(y.estudios_superiores_pp), "interanual", deltaClass(y.estudios_superiores_pp, true)]] : [["Sin dato", "en este periodo"]] },
+        ],
+        blocks: [
+          {
+            type: "bars",
+            title: "Situación laboral",
+            source: "Censo INE",
+            subtitle: actTot > 0 ? `Población residente de 16 y más años (${fmtInt(actTot)} hab.)` : "Población residente de 16 y más años",
+            items: buildCountBarItems(cat.actividad_ine_5, rec.actividad, actTot, {
+              primaryLabel: "Población (≥16 años)",
+              parentArr: parentDc?.actividad,
+              scPcts: scBench.actividadPct,
+              higherBetterAt: (i) => (i === 0 ? true : i === 1 ? false : null),
+            }),
+            totalForPct: Math.max(1, actTot),
+            emptyText: "Sin datos publicados para este periodo.",
+          },
+          {
+            type: "stack",
+            blocks: [
+              {
+                type: "bars",
+                title: "Rama de actividad",
+                source: "Censo INE",
+                subtitle: ramTot > 0 ? `Distribución sectorial de ${fmtInt(ramTot)} ocupados` : "Distribución sectorial de la población ocupada",
+                items: buildCountBarItems(cat.ramas_4, rec.ramas, ramTot, {
+                  primaryLabel: "Ocupados",
+                  parentArr: parentDc?.ramas,
+                  scPcts: scBench.ramasPct,
+                }),
+                totalForPct: Math.max(1, ramTot),
+                emptyText: "Sin datos publicados para este periodo.",
+              },
+              {
+                type: "bars",
+                title: "Situación profesional",
+                source: "Censo INE",
+                subtitle: sitTot > 0 ? `Cuenta ajena frente a cuenta propia (${fmtInt(sitTot)} ocupados)` : "Cuenta ajena frente a cuenta propia",
+                items: buildCountBarItems(sitLabels, rec.situacion_ine, sitTot, {
+                  primaryLabel: "Ocupados",
+                  parentArr: parentDc?.situacion_ine,
+                  scPcts: scBench.situacionInePct,
+                }),
+                totalForPct: Math.max(1, sitTot),
+                emptyText: "Sin datos publicados para este periodo.",
+              },
+            ],
+          },
+          {
+            type: "stack",
+            blocks: [
+              {
+                type: "bars",
+                title: "Nivel de estudios",
+                source: "Censo INE",
+                subtitle: estTot > 0 ? `Población residente de 15 y más años (${fmtInt(estTot)} hab.)` : "Población residente de 15 y más años",
+                items: buildCountBarItems(cat.estudios_ine_4, rec.estudios_ine, estTot, {
+                  primaryLabel: "Población (≥15 años)",
+                  parentArr: parentDc?.estudios_ine,
+                  scPcts: scBench.estudiosInePct,
+                  higherBetterAt: (i) => (i === 0 ? true : null),
+                }),
+                totalForPct: Math.max(1, estTot),
+                emptyText: "Sin datos publicados para este periodo.",
+              },
+              {
+                type: "bars",
+                title: "Nivel de ocupación",
+                source: "Censo INE",
+                subtitle: ocupTot > 0 ? `Cualificación ocupacional (${fmtInt(ocupTot)} ocupados)` : "Cualificación ocupacional",
+                items: buildCountBarItems(ocupLabels, rec.ocupacion_ine, ocupTot, {
+                  primaryLabel: "Ocupados",
+                  parentArr: parentDc?.ocupacion_ine,
+                  scPcts: scBench.ocupacionInePct,
+                }),
+                totalForPct: Math.max(1, ocupTot),
+                emptyText: "Sin datos publicados para este periodo.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "renta",
+        label: "Renta y hogares",
+        kpiCols: 3,
+        layout: "cols-2",
+        kpis: [
+          { label: "Renta mediana equivalente", source: "INE ADRH", value: fmtEur(rec.renta_uc_mediana), lines: [[fmtDeltaEurPct(y.renta_uc_mediana_eur, y.renta_uc_mediana_pct), "interanual", deltaClass(y.renta_uc_mediana_eur, true)]] },
+          { label: "Renta media equivalente", source: "INE ADRH", value: fmtEur(rec.renta_uc_media), lines: [[fmtDeltaEurPct(y.renta_uc_media_eur, y.renta_uc_media_pct), "interanual", deltaClass(y.renta_uc_media_eur, true)]] },
+          { label: "Índice de Gini", source: "INE ADRH", value: fmtDec(rec.gini), lines: [[fmtSignedUnit(y.gini, " pts"), "interanual", deltaClass(y.gini, false)]] },
+          { label: "Renta neta / persona", source: "INE ADRH", value: fmtEur(rec.renta_neta_persona), lines: [[fmtDeltaEurPct(y.renta_neta_persona_eur, y.renta_neta_persona_pct), "interanual", deltaClass(y.renta_neta_persona_eur, true)]] },
+          { label: "Renta neta / hogar", source: "INE ADRH", value: fmtEur(rec.renta_neta_hogar), lines: [[fmtDeltaEurPct(y.renta_neta_hogar_eur, y.renta_neta_hogar_pct), "interanual", deltaClass(y.renta_neta_hogar_eur, true)]] },
+          { label: "Hogares unipersonales", source: "INE ADRH", value: fmtPct(rec.hogares_unipersonales_pct), lines: [[fmtSignedPp(y.hogares_unipersonales_pp), "interanual"]] },
+        ],
+        blocks: [
+          { type: "bars", title: "Fuentes de ingreso del hogar", source: "INE ADRH", subtitle: "Peso de salarios, pensiones y prestaciones sobre la renta bruta", items: fuentesRentaItems, suffix: "%", emptyText: "Sin datos publicados para este periodo." },
+          { type: "bars", title: "Distribución por nivel de renta", source: "INE ADRH", subtitle: umb ? `Baja renta (<60 % mediana): ${fmtPct(umb[1])} · Renta alta (>140 %): ${fmtPct(umb[2])}` : "Tramos respecto a la mediana por unidad de consumo", items: tramosRenta, suffix: "%", emptyText: "Sin datos publicados para este periodo." },
+        ],
+      },
+    ],
+  };
+}
+
+const getMapController = () => {
+  if (!controllers.map) {
+    controllers.map = createChoroplethMapView({
+      initialState: { mode: "admin", granularity: "barrios", districtFilter: "all", metricAdmin: "poblacion", metricCensal: "poblacion" },
+      getLayerSpec: (st) => {
+        const rep = mapCtx.report;
+        const isCensal = st.mode === "censal";
+        const isDist = st.granularity === "distritos";
+        const fc = isCensal ? (isDist ? geo.distritos_censales : geo.secciones) : (isDist ? geo.distritos : geo.barrios);
+        const list = isCensal ? CENSAL_METRICS : ADMIN_METRICS;
+        const metricId = isCensal ? st.metricCensal : st.metricAdmin;
+        const metric = list.find((m) => m.id === metricId) || list[0];
+        const features = (fc?.features || []).filter((f) => {
+          if (st.districtFilter === "all") return true;
+          if (isCensal) return f.properties.dist_censal === st.districtFilter;
+          return isDist ? f.properties.id === st.districtFilter : f.properties.distrito_id === st.districtFilter;
+        });
+        const distById = new Map((rep.distritos || []).map((d) => [d.id, d]));
+        const getRec = (feat) => {
+          const p = feat.properties;
+          if (isCensal) return isDist ? rep.distritos_censales?.[p.code] : rep.secciones?.[p.code];
+          return isDist ? distById.get(p.id) : rep.barrios?.[p.code];
+        };
+        const isEparegSecrecy = !isCensal && metric.id === "tasa_paro" && Boolean(rep.meta?.istac_epareg_year);
+        return {
+          features,
+          scaleFeatures: fc?.features || [],
+          metric,
+          polygonWeight: isDist ? 1.5 : 0.9,
+          nullLabel: isEparegSecrecy ? "Sin dato (secreto estadístico)" : "Sin dato",
+          evoTarget: metric.evoMetric ? { mode: st.mode, indicator: metric.evoMetric, districtFilter: st.districtFilter } : null,
+          getKey: (feat) => (!isCensal && isDist ? feat.properties.id : feat.properties.code),
+          getSelectionType: () => (isCensal ? (isDist ? "distrito_censal" : "seccion") : (isDist ? "distrito" : "barrio")),
+          getValue: (feat) => {
+            const rec = getRec(feat);
+            if (!rec) return null;
+            return typeof metric.getValue === "function" ? metric.getValue(rec) : (rec[metric.id] ?? null);
+          },
+          getTooltipTitle: (feat) => {
+            const p = feat.properties;
+            if (!isCensal) return p.nombre;
+            if (isDist) {
+              const rec = getRec(feat);
+              return `${p.nombre}${rec?.barrios_hint ? ` (${rec.barrios_hint})` : ""} · ${p.num_secciones} secciones`;
+            }
+            return `Sección ${p.code}${p.barrio_ref_nombre ? ` (${p.barrio_ref_nombre})` : ""}`;
+          },
+        };
+      },
+      buildDetail: buildPoblacionDetail,
+      onJumpToEvolution: (target) => {
+        const mode = target?.mode === "censal" ? "censal" : "admin";
+        const ind = target?.indicator || (mode === "censal" ? "renta_uc_mediana" : "tasa_paro");
+        const selected = target?.districtFilter && target.districtFilter !== "all" ? ["ref:santa_cruz", `dist:${target.districtFilter}`] : undefined;
+        evoPanel.controller.setFilters({ mode, indicator: ind, selected });
+        deck.switchView("4");
+      },
+    });
+  }
+  return controllers.map;
+};
+
+// View 3 · Territorial map (mounted once so year changes refresh in place without detaching Leaflet)
+deck.setView("3", () => getMapController().element);
+return {buildEvoTree,shortSourceName,buildEvoModeConfig,evoPanel,syncMapFilterVisibility,reportBenchCache,getReportBenchmarks,diffPpRow,vecSharePct,buildTramosFromUmbrales,buildPoblacionDetail,getMapController};
+}});
+
+define({id: "f11d7e38", inputs: ["loadPeriodPayload","selectedYear","latest","PERIOD_LOADERS","mapCtx","controllers","deck","summaryPyramidView","fmtInt","fmtDeltaAbsPct","deltaClass","fmtDec","fmtSignedUnit","fmtPct","fmtSignedPp","fmtEur","fmtDeltaEurPct","fmtSignedEur","createWorldChoroplethView","geo","rankedMetricExplorerView","distState","getMapController","mapModeInput","syncMapFilterVisibility","yoyDiff","diffPpRow"], outputs: ["report"], body: async (loadPeriodPayload,selectedYear,latest,PERIOD_LOADERS,mapCtx,controllers,deck,summaryPyramidView,fmtInt,fmtDeltaAbsPct,deltaClass,fmtDec,fmtSignedUnit,fmtPct,fmtSignedPp,fmtEur,fmtDeltaEurPct,fmtSignedEur,createWorldChoroplethView,geo,rankedMetricExplorerView,distState,getMapController,mapModeInput,syncMapFilterVisibility,yoyDiff,diffPpRow) => {
+const report = await loadPeriodPayload(selectedYear, latest, PERIOD_LOADERS);
+mapCtx.report = report;
+if (controllers.map) controllers.map.refresh();
+
+// View 1 · Municipality
+deck.setView("1", () => {
+  const m = report.municipio || {};
+  const yAyto = m.yoy_ayto || {};
+  const bench = m.benchmarks || {};
+  const contItems = [...(m.continentes_6 || [])]
+    .sort((a, b) => (b.total || 0) - (a.total || 0))
+    .map((c) => ({
+      id: c.continente,
+      label: c.continente,
+      value: c.total,
+      pct: c.pct,
+      yoyPct: c.yoy_pct,
+    }));
+  return summaryPyramidView({
+    ariaLabel: "Indicadores demográficos y socioeconómicos principales",
+    kpis: [
+      {
+        label: "Población residente",
+        source: "Padrón Municipal",
+        value: fmtInt(m.poblacion_ayto),
+        lines: [
+          [fmtDeltaAbsPct(yAyto.poblacion_abs, yAyto.poblacion_pct), "interanual", deltaClass(yAyto.poblacion_abs, true)],
+        ],
+      },
+      {
+        label: "Edad media",
+        source: "Padrón Municipal",
+        value: fmtDec(m.edad_media_ayto),
+        unit: "años",
+        lines: [
+          [fmtSignedUnit(yAyto.edad_media, " años"), "interanual"],
+        ],
+      },
+      {
+        label: "Población extranjera",
+        source: "Padrón Municipal",
+        value: fmtPct(m.extranjeros_pct_ayto),
+        lines: [
+          [fmtSignedPp(yAyto.extranjeros_pp), "interanual"],
+        ],
+      },
+      {
+        label: "Estudios superiores",
+        source: "Padrón Municipal",
+        value: fmtPct(m.estudios_superiores_pct_ayto),
+        lines: [
+          [fmtSignedPp(yAyto.estudios_superiores_pp), "interanual", deltaClass(yAyto.estudios_superiores_pp, true)],
+        ],
+      },
+      {
+        label: "Tasa de paro anual",
+        source: "ISTAC EPAREG",
+        value: fmtPct(m.tasa_paro),
+        lines: [
+          [fmtSignedPp(m.tasa_paro_yoy_pp), "interanual", deltaClass(m.tasa_paro_yoy_pp, false)],
+          [fmtSignedPp(bench.tasa_paro_diff_tf_pp), "frente a Tenerife", deltaClass(bench.tasa_paro_diff_tf_pp, false)],
+          [fmtSignedPp(bench.tasa_paro_diff_can_pp), "frente a Canarias", deltaClass(bench.tasa_paro_diff_can_pp, false)],
+        ],
+      },
+      {
+        label: "Renta mediana equivalente",
+        source: "INE ADRH",
+        value: fmtEur(m.renta_uc_mediana),
+        lines: [
+          [fmtDeltaEurPct(m.renta_uc_mediana_yoy_eur, m.renta_uc_mediana_yoy_pct), "interanual", deltaClass(m.renta_uc_mediana_yoy_eur, true)],
+          [fmtSignedEur(bench.renta_uc_mediana_diff_tf_eur), "frente a Tenerife", deltaClass(bench.renta_uc_mediana_diff_tf_eur, true)],
+          [fmtSignedEur(bench.renta_uc_mediana_diff_can_eur), "frente a Canarias", deltaClass(bench.renta_uc_mediana_diff_can_eur, true)],
+        ],
+      },
+    ],
+    pyramid: {
+      title: "Pirámide de población municipal",
+      source: "Padrón Municipal",
+      subtitle: m.p00a14_pct_ayto != null ? `0–14 años: ${fmtPct(m.p00a14_pct_ayto)} · 15–64 años: ${fmtPct(m.p15a64_pct_ayto)} · 65+ años: ${fmtPct(m.p65mas_pct_ayto)}` : "Estructura por edad y sexo",
+      data: m.piramide_ayto,
+      ariaLabel: "Pirámide poblacional de Santa Cruz de Tenerife",
+    },
+    sideElement: createWorldChoroplethView({
+      atlas: geo.world,
+      useRegions: true,
+      title: "Extranjeros por continente",
+      source: "Padrón Municipal",
+      subtitle: m.extranjeros_ayto != null ? `${fmtInt(m.extranjeros_ayto)} residentes extranjeros (${fmtPct(m.extranjeros_pct_ayto)} del total)` : "Distribución por continente de nacionalidad",
+      legendTitle: "Residentes (hab.)",
+      metricLabel: "Residentes",
+      unit: "hab.",
+      referenceId: "724",
+      referenceLabel: "España (país de residencia)",
+      items: contItems,
+      totalForPct: Math.max(1, m.extranjeros_ayto || 1),
+      badgeCount: 6,
+      ariaLabel: "Mapa mundial de extranjeros por continente en Santa Cruz de Tenerife",
+      emptyText: "Sin datos de nacionalidad publicados para este periodo.",
+    }),
+  });
+});
+
+// View 2 · Districts
+deck.setView("2", () => {
+  const mun = report.municipio || {};
+  const cat = report.catalogs || {};
+  const salarioPct = (mun.fuentes_renta || []).find((f) => f.fuente === "Salario")?.pct;
+  const pensionesPct = (mun.fuentes_renta || []).find((f) => f.fuente === "Pensiones")?.pct;
+  const edadRef = mun.edad_media_ayto ?? mun.edad_media;
+
+  return rankedMetricExplorerView({
+    railLabel: "Indicador",
+    items: report.distritos || [],
+    initialMetricId: distState.activeMetricId,
+    onSelectMetric: (id) => { distState.activeMetricId = id; },
+    itemActionLabel: (d) => `${d.num_barrios} barrios · ver en mapa →`,
+    refLabel: "Media SC",
+    gapLabel: "Brecha 1.º–5.º",
+    onSelectItem: (districtId) => {
+      const ctrl = getMapController();
+      mapModeInput.value = "admin";
+      syncMapFilterVisibility("barrios", districtId);
+      deck.switchView("3");
+      requestAnimationFrame(() => ctrl.focus({ mode: "admin", granularity: "barrios", districtFilter: districtId }));
+    },
+    metrics: [
+      {
+        id: "poblacion",
+        label: "Población residente",
+        source: "Padrón Municipal",
+        subtitle: (ranked) => ranked.length >= 2 ? `Residentes empadronados por distrito; ${ranked[0].nombre} y ${ranked[1].nombre} reúnen el ${fmtPct((ranked[0].peso_pct || 0) + (ranked[1].peso_pct || 0))} del municipio` : "Residentes empadronados por distrito administrativo",
+        get: (d) => d.poblacion,
+        fmt: fmtInt,
+        refVal: null,
+        railRef: mun.poblacion_ayto != null ? `${fmtInt(mun.poblacion_ayto)} hab.` : "—",
+        refCaption: `Total SC: ${fmtInt(mun.poblacion_ayto)} hab.`,
+        gapFmt: (maxV, minV) => `${fmtInt(maxV - minV)} hab.`,
+        sub: (d) => ({ text: `${fmtPct(d.peso_pct)} del municipio`, cls: "" }),
+        tooltip: (d, { rank, total }) => {
+          const y = d.yoy || {};
+          const mPct = d.poblacion > 0 && d.mujeres != null ? (d.mujeres * 100) / d.poblacion : null;
+          const hPct = d.poblacion > 0 && d.hombres != null ? (d.hombres * 100) / d.poblacion : null;
+          return {
+            head: d.nombre,
+            tag: `${rank}.º de ${total}`,
+            rows: [
+              { dot: true, label: "Población residente", value: `${fmtInt(d.poblacion)} hab.`, sub: `(${fmtPct(d.peso_pct)} de SC)` },
+              y.poblacion_abs != null
+                ? { label: "Var. interanual", value: fmtDeltaAbsPct(y.poblacion_abs, y.poblacion_pct), isSub: true, deltaClass: deltaClass(y.poblacion_abs, true) }
+                : null,
+              d.mujeres != null
+                ? { label: "Mujeres", value: fmtInt(d.mujeres), sub: mPct !== null ? `(${fmtPct(mPct)})` : "", section: true }
+                : null,
+              d.hombres != null
+                ? { label: "Hombres", value: fmtInt(d.hombres), sub: hPct !== null ? `(${fmtPct(hPct)})` : "", isSub: true }
+                : null,
+              d.num_barrios != null
+                ? { label: "Barrios del distrito", value: fmtInt(d.num_barrios), isSub: true }
+                : null,
+            ].filter(Boolean),
+          };
+        },
+      },
+      {
+        id: "edad_media",
+        label: "Edad media",
+        source: "Padrón Municipal",
+        subtitle: (ranked) => {
+          const p65 = ranked.map((d) => d.p65mas_pct).filter((v) => v !== null && v !== undefined);
+          return p65.length ? `Promedio de edad de los residentes por distrito; el peso de mayores de 65 años oscila entre ${fmtPct(Math.min(...p65))} y ${fmtPct(Math.max(...p65))}` : "Promedio de edad de la población residente por distrito";
+        },
+        get: (d) => d.edad_media,
+        fmt: (v) => `${fmtDec(v)} años`,
+        refVal: edadRef,
+        railRef: edadRef != null ? `${fmtDec(edadRef)} años` : "—",
+        refCaption: `Media SC: ${fmtDec(edadRef)} años`,
+        gapFmt: (maxV, minV) => `${fmtDec(maxV - minV)} años`,
+        sub: (d) => ({ text: `${fmtSignedUnit(yoyDiff(d.edad_media, edadRef), " años")} vs SC · ${fmtPct(d.p65mas_pct)} 65+`, cls: "" }),
+        tooltip: (d, { rank, total }) => {
+          const y = d.yoy || {};
+          const diffSc = yoyDiff(d.edad_media, edadRef);
+          return {
+            head: d.nombre,
+            tag: `${rank}.º de ${total}`,
+            rows: [
+              { dot: true, label: "Edad media", value: `${fmtDec(d.edad_media)} años` },
+              diffSc != null
+                ? { label: "Frente a Santa Cruz", value: fmtSignedUnit(diffSc, " años"), sub: `(${fmtDec(edadRef)} años)`, isSub: true }
+                : null,
+              y.edad_media != null
+                ? { label: "Var. interanual", value: fmtSignedUnit(y.edad_media, " años"), isSub: true }
+                : null,
+              d.p00a14_pct != null ? { label: "0–14 años", value: fmtPct(d.p00a14_pct), section: true } : null,
+              d.p15a64_pct != null ? { label: "15–64 años", value: fmtPct(d.p15a64_pct), isSub: true } : null,
+              d.p65mas_pct != null ? { label: "65 y más años", value: fmtPct(d.p65mas_pct), isSub: true } : null,
+            ].filter(Boolean),
+          };
+        },
+      },
+      {
+        id: "extranjeros_pct",
+        label: "Población extranjera",
+        source: "Padrón Municipal",
+        subtitle: () => mun.extranjeros_ayto !== null && mun.extranjeros_ayto !== undefined ? `Porcentaje de residentes con nacionalidad extranjera sobre la población del distrito (${fmtInt(mun.extranjeros_ayto)} personas en total)` : "Porcentaje de residentes con nacionalidad extranjera sobre la población del distrito",
+        get: (d) => d.extranjeros_pct,
+        fmt: fmtPct,
+        refVal: mun.extranjeros_pct_ayto,
+        railRef: fmtPct(mun.extranjeros_pct_ayto),
+        refCaption: `Media SC: ${fmtPct(mun.extranjeros_pct_ayto)}`,
+        gapFmt: (maxV, minV) => `${fmtDec(maxV - minV)} pp`,
+        sub: (d) => ({ text: `${fmtSignedPp(yoyDiff(d.extranjeros_pct, mun.extranjeros_pct_ayto))} vs SC · ${fmtInt(d.extranjeros)} pers.`, cls: "" }),
+        tooltip: (d, { rank, total }) => {
+          const y = d.yoy || {};
+          const contTot = (d.continentes || []).reduce((a, b) => a + (Number(b) || 0), 0);
+          const topConts = contTot > 0 && Array.isArray(cat.continentes_6)
+            ? cat.continentes_6
+                .map((lbl, i) => ({ label: lbl, value: Number(d.continentes?.[i]) || 0 }))
+                .filter((x) => x.value > 0)
+                .sort((a, b) => b.value - a.value)
+                .slice(0, 2)
+            : [];
+          return {
+            head: d.nombre,
+            tag: `${rank}.º de ${total}`,
+            rows: [
+              { dot: true, label: "Residentes extranjeros", value: fmtInt(d.extranjeros), sub: `(${fmtPct(d.extranjeros_pct)})` },
+              diffPpRow("Frente a Santa Cruz", d.extranjeros_pct, mun.extranjeros_pct_ayto),
+              y.extranjeros_pp != null
+                ? { label: "Var. interanual", value: fmtSignedPp(y.extranjeros_pp), isSub: true }
+                : null,
+              ...topConts.map((c, idx) => ({
+                label: idx === 0 ? "Origen principal" : "2.º origen",
+                value: c.label,
+                sub: `(${fmtPct((c.value * 100) / contTot)})`,
+                section: idx === 0,
+                isSub: idx > 0,
+              })),
+            ].filter(Boolean),
+          };
+        },
+      },
+      {
+        id: "estudios_superiores_pct",
+        label: "Estudios superiores",
+        source: "Padrón Municipal",
+        subtitle: () => "Porcentaje de residentes con titulación universitaria o FP de grado superior sobre la población total del distrito",
+        get: (d) => d.estudios_superiores_pct,
+        fmt: fmtPct,
+        refVal: mun.estudios_superiores_pct_ayto,
+        railRef: fmtPct(mun.estudios_superiores_pct_ayto),
+        refCaption: `Media SC: ${fmtPct(mun.estudios_superiores_pct_ayto)}`,
+        gapFmt: (maxV, minV) => `${fmtDec(maxV - minV)} pp`,
+        sub: (d) => {
+          const diff = yoyDiff(d.estudios_superiores_pct, mun.estudios_superiores_pct_ayto);
+          return { text: `${fmtSignedPp(diff)} vs SC`, cls: deltaClass(diff, true) };
+        },
+        tooltip: (d, { rank, total }) => {
+          const y = d.yoy || {};
+          const est = Array.isArray(d.estudios) ? d.estudios : [];
+          const estTot = est.reduce((a, b) => a + (Number(b) || 0), 0);
+          const supTot = est.length >= 3 ? (est[0] || 0) + (est[1] || 0) + (est[2] || 0) : null;
+          return {
+            head: d.nombre,
+            tag: `${rank}.º de ${total}`,
+            rows: [
+              {
+                dot: true,
+                label: "Con estudios superiores",
+                value: supTot !== null ? fmtInt(supTot) : fmtPct(d.estudios_superiores_pct),
+                sub: supTot !== null ? `(${fmtPct(d.estudios_superiores_pct)})` : "",
+              },
+              diffPpRow("Frente a Santa Cruz", d.estudios_superiores_pct, mun.estudios_superiores_pct_ayto, { higherBetter: true }),
+              y.estudios_superiores_pp != null
+                ? { label: "Var. interanual", value: fmtSignedPp(y.estudios_superiores_pp), isSub: true, deltaClass: deltaClass(y.estudios_superiores_pp, true) }
+                : null,
+              estTot > 0 && est.length >= 3
+                ? { label: "Grado universitario", value: fmtInt(est[1]), sub: `(${fmtPct((est[1] * 100) / estTot)})`, section: true }
+                : null,
+              estTot > 0 && est.length >= 3
+                ? { label: "Doctorado / Máster", value: fmtInt(est[0]), sub: `(${fmtPct((est[0] * 100) / estTot)})`, isSub: true }
+                : null,
+              estTot > 0 && est.length >= 3
+                ? { label: "FP grado superior", value: fmtInt(est[2]), sub: `(${fmtPct((est[2] * 100) / estTot)})`, isSub: true }
+                : null,
+            ].filter(Boolean),
+          };
+        },
+      },
+      {
+        id: "tasa_paro",
+        label: "Tasa de paro anual",
+        source: "ISTAC EPAREG",
+        subtitle: (ranked) => {
+          const par = ranked.reduce((s, d) => s + (d.parados || 0), 0);
+          const act = ranked.reduce((s, d) => s + (d.activos || 0), 0);
+          return par > 0 && act > 0 ? `Proporción de personas demandantes de empleo registradas sobre la población activa (${fmtInt(par)} parados de ${fmtInt(act)} activos)` : "Proporción de personas demandantes de empleo registradas sobre la población activa del distrito";
+        },
+        get: (d) => d.tasa_paro,
+        fmt: fmtPct,
+        refVal: mun.tasa_paro,
+        railRef: fmtPct(mun.tasa_paro),
+        refCaption: `Media SC: ${fmtPct(mun.tasa_paro)}`,
+        gapFmt: (maxV, minV) => `${fmtDec(maxV - minV)} pp`,
+        sub: (d) => {
+          const diff = yoyDiff(d.tasa_paro, mun.tasa_paro);
+          const yoy = d.tasa_paro_yoy_pp !== null && d.tasa_paro_yoy_pp !== undefined ? ` · ${fmtSignedPp(d.tasa_paro_yoy_pp)} a/a` : "";
+          return { text: `${fmtSignedPp(diff)} vs SC${yoy}`, cls: deltaClass(diff, false) };
+        },
+        tooltip: (d, { rank, total }) => ({
+          head: d.nombre,
+          tag: `${rank}.º de ${total}`,
+          rows: [
+            { dot: true, label: "Tasa de paro anual", value: fmtPct(d.tasa_paro) },
+            diffPpRow("Frente a Santa Cruz", d.tasa_paro, mun.tasa_paro, { higherBetter: false }),
+            d.tasa_paro_yoy_pp != null
+              ? { label: "Var. interanual", value: fmtSignedPp(d.tasa_paro_yoy_pp), isSub: true, deltaClass: deltaClass(d.tasa_paro_yoy_pp, false) }
+              : null,
+            d.parados != null && d.activos != null
+              ? { label: "Parados / Activos", value: `${fmtInt(d.parados)} / ${fmtInt(d.activos)}`, section: true }
+              : null,
+            d.tasa_paro_f != null && d.tasa_paro_m != null
+              ? { label: "Mujeres / Hombres", value: `${fmtPct(d.tasa_paro_f)} / ${fmtPct(d.tasa_paro_m)}`, isSub: true }
+              : null,
+            d.epareg?.parados_ld_pct != null
+              ? { label: "Larga duración (≥12m)", value: fmtPct(d.epareg.parados_ld_pct), isSub: true }
+              : null,
+          ].filter(Boolean),
+        }),
+      },
+      {
+        id: "renta_uc_mediana",
+        label: "Renta mediana equivalente",
+        source: "INE ADRH",
+        subtitle: () => salarioPct !== undefined && pensionesPct !== undefined ? `Renta neta anual mediana por unidad de consumo (escala OCDE); en Santa Cruz, el ${fmtPct(salarioPct)} procede de salarios y el ${fmtPct(pensionesPct)} de pensiones` : "Renta neta anual mediana por unidad de consumo (escala OCDE)",
+        get: (d) => d.renta_uc_mediana,
+        fmt: fmtEur,
+        refVal: mun.renta_uc_mediana,
+        refLabel: "Mediana SC",
+        railRef: fmtEur(mun.renta_uc_mediana),
+        refCaption: `Mediana SC: ${fmtEur(mun.renta_uc_mediana)}`,
+        gapFmt: (maxV, minV) => `${fmtInt(maxV - minV)} €`,
+        sub: (d) => {
+          const diff = yoyDiff(d.renta_uc_mediana, mun.renta_uc_mediana);
+          return { text: `${fmtSignedEur(diff)} vs SC`, cls: deltaClass(diff, true) };
+        },
+        tooltip: (d, { rank, total }) => {
+          const diff = yoyDiff(d.renta_uc_mediana, mun.renta_uc_mediana);
+          return {
+            head: d.nombre,
+            tag: `${rank}.º de ${total}`,
+            rows: [
+              { dot: true, label: "Renta mediana equivalente", value: fmtEur(d.renta_uc_mediana) },
+              diff != null
+                ? { label: "Frente a Santa Cruz", value: fmtSignedEur(diff), sub: `(${fmtEur(mun.renta_uc_mediana)})`, isSub: true, deltaClass: deltaClass(diff, true) }
+                : null,
+              d.renta_neta_persona != null
+                ? { label: "Renta neta media / persona", value: fmtEur(d.renta_neta_persona), section: true }
+                : null,
+              d.renta_neta_hogar != null
+                ? { label: "Renta neta media / hogar", value: fmtEur(d.renta_neta_hogar), isSub: true }
+                : null,
+            ].filter(Boolean),
+          };
+        },
+      },
+    ],
+  });
+});
+return {report};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:640f6c3c:--></div>
+<div class="observablehq observablehq--block"><!--:2a328d8b:--></div>
+<div class="observablehq observablehq--block"><!--:d58d0c82:--></div>
+<div class="observablehq observablehq--block"><!--:f11d7e38:--></div>
+</main>
+</div>
+</body>
+</html>
