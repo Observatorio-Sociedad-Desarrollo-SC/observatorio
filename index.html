@@ -34,8 +34,9 @@
 <link rel="modulepreload" href="./_import/components/lines-shared.f2567c45.js">
 <link rel="modulepreload" href="./_import/components/territorial-shared.910eb4ca.js">
 <link rel="modulepreload" href="./_import/components/mirror-shared.7d6ad410.js">
+<meta name="robots" content="noindex, nofollow">
 <meta name="text-scale" content="scale">
-<script>(function(){var p=new URLSearchParams(location.search);var embedded=false;try{embedded=p.get("embed")==="1"||window.self!==window.top;}catch(e){embedded=true;}if(embedded){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
+<script>(function(){var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}var isLocal=/^(127\.0\.0\.1|localhost)$/.test(location.hostname);if(!isLocal){var allowed=/^https:\/\/(www\.)?sociedad-desarrollo\.com(\/|$)/i;var ref=document.referrer||(location.ancestorOrigins&&location.ancestorOrigins[0])||"";if(!inFrame||(ref&&!allowed.test(ref))){location.replace("https://sociedad-desarrollo.com/observatorio-socioeconomico/");}}var p=new URLSearchParams(location.search);if(inFrame||p.get("embed")==="1"){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
 <link rel="icon" type="image/svg+xml" href="./_file/images/favicon.19554102.svg">
 <link rel="icon" type="image/png" href="./_file/images/favicon.b62af6e3.png">
 <link rel="apple-touch-icon" href="./_file/images/favicon.b62af6e3.png">
@@ -45,7 +46,7 @@
 import {define} from "./_observablehq/client.bff5e309.js";
 import {registerFile} from "./_observablehq/stdlib.099e91c9.js";
 
-registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798543323350,"size":7491});
+registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798550117710,"size":7491});
 
 define({id: "15353708", inputs: ["FileAttachment","display"], outputs: ["portalHome","catalog"], body: async (FileAttachment,display) => {
 const {portalHome} = await import("./_import/components/index.fe248205.js");
