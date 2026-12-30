@@ -572,12 +572,16 @@ export function createChoroplethMapView({
     }
   }
 
-  function closeDrawer({ focusMap = false } = {}) {
+  function hideDetailPane() {
     state.selected = null;
     selectedBounds = null;
     workspace.classList.remove("is-detail-open");
     mapPane.inert = false;
     detailPane.inert = true;
+  }
+
+  function closeDrawer({ focusMap = false } = {}) {
+    hideDetailPane();
     renderLayer({ fitAll: false });
     scheduleReflow(activeLayer?.getBounds?.()?.isValid?.() ? activeLayer.getBounds() : null);
     if (focusMap && canvas) canvas.focus({ preventScroll: true });
@@ -616,7 +620,7 @@ export function createChoroplethMapView({
         else closeDrawer({ focusMap: false });
       }
     },
-    setFilters(patch = {}, { fitAll = true, closeOnChange = false, refreshDetail = false } = {}) {
+    setFilters(patch = {}, { fitAll = true, closeOnChange = true, refreshDetail = false } = {}) {
       let changed = false;
       for (const [k, v] of Object.entries(patch)) {
         if (v !== undefined && state[k] !== v) {
@@ -625,14 +629,13 @@ export function createChoroplethMapView({
         }
       }
       const isDetailOpen = workspace.classList.contains("is-detail-open");
-      if (changed && closeOnChange && isDetailOpen) {
-        state.selected = null;
-        selectedBounds = null;
-        workspace.classList.remove("is-detail-open");
-        mapPane.inert = false;
-        detailPane.inert = true;
+      const closedDetail = changed && closeOnChange && isDetailOpen;
+      if (closedDetail) hideDetailPane();
+      if (managed.map) {
+        const shouldFit = Boolean(fitAll && changed);
+        renderLayer({ fitAll: shouldFit });
+        if (closedDetail && !shouldFit) scheduleReflow(null);
       }
-      if (managed.map) renderLayer({ fitAll: Boolean(fitAll && changed) });
       if (changed && !closeOnChange && refreshDetail && isDetailOpen && state.selected) {
         const detail = buildDetail(state.selected, state);
         if (detail) openDrawer(state.selected, selectedBounds);
@@ -641,11 +644,7 @@ export function createChoroplethMapView({
     },
     focus(patch = {}, { openSelection = null, bbox = null } = {}) {
       Object.assign(state, patch);
-      state.selected = null;
-      selectedBounds = null;
-      workspace.classList.remove("is-detail-open");
-      mapPane.inert = false;
-      detailPane.inert = true;
+      hideDetailPane();
       managed.ensure();
       renderLayer({ fitAll: true });
       if (openSelection) {
