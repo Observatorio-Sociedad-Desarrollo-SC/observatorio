@@ -11,29 +11,29 @@
 <link rel="modulepreload" href="./_observablehq/client.bff5e309.js">
 <link rel="modulepreload" href="./_observablehq/runtime.13bc3751.js">
 <link rel="modulepreload" href="./_observablehq/stdlib.099e91c9.js">
-<link rel="modulepreload" href="./_import/components/index.fe248205.js">
-<link rel="modulepreload" href="./_import/components/deck.2a36b192.js">
-<link rel="modulepreload" href="./_import/components/stats.26cf804d.js">
-<link rel="modulepreload" href="./_import/components/ui.0c03e468.js">
-<link rel="modulepreload" href="./_import/components/kpi.5c02f6c5.js">
-<link rel="modulepreload" href="./_import/components/bars.99dc83e0.js">
-<link rel="modulepreload" href="./_import/components/lines.525d4cc7.js">
-<link rel="modulepreload" href="./_import/components/lines-evolution.6919eb32.js">
-<link rel="modulepreload" href="./_import/components/distributions.56059407.js">
-<link rel="modulepreload" href="./_import/components/nested-circles.6f656f3e.js">
-<link rel="modulepreload" href="./_import/components/pyramid.a8a5251c.js">
-<link rel="modulepreload" href="./_import/components/cards.42a7d3e6.js">
-<link rel="modulepreload" href="./_import/components/observatorio-views.e35ed253.js">
-<link rel="modulepreload" href="./_import/components/territorial-views.cb6b3e88.js">
-<link rel="modulepreload" href="./_import/components/crossfilter-mirror.b8ede3cf.js">
-<link rel="modulepreload" href="./_import/components/ranking-explorer.24513b86.js">
+<link rel="modulepreload" href="./_import/components/index.40506bad.js">
+<link rel="modulepreload" href="./_import/components/deck.0c83dcc3.js">
+<link rel="modulepreload" href="./_import/components/stats.7f12c366.js">
+<link rel="modulepreload" href="./_import/components/ui.63b4a3c4.js">
+<link rel="modulepreload" href="./_import/components/kpi.005a91d0.js">
+<link rel="modulepreload" href="./_import/components/bars.0f59ff90.js">
+<link rel="modulepreload" href="./_import/components/lines.d4d37535.js">
+<link rel="modulepreload" href="./_import/components/lines-evolution.c8d17781.js">
+<link rel="modulepreload" href="./_import/components/distributions.5155fb1e.js">
+<link rel="modulepreload" href="./_import/components/nested-circles.d8629896.js">
+<link rel="modulepreload" href="./_import/components/pyramid.296f0da1.js">
+<link rel="modulepreload" href="./_import/components/cards.9a3727db.js">
+<link rel="modulepreload" href="./_import/components/observatorio-views.6fb5b569.js">
+<link rel="modulepreload" href="./_import/components/territorial-views.391b5792.js">
+<link rel="modulepreload" href="./_import/components/crossfilter-mirror.1e521fd5.js">
+<link rel="modulepreload" href="./_import/components/ranking-explorer.20cb3d4f.js">
 <link rel="modulepreload" href="./_import/components/embed.10ae5c43.js">
-<link rel="modulepreload" href="./_import/components/theme.5f229fee.js">
+<link rel="modulepreload" href="./_import/components/theme.b3aea094.js">
 <link rel="modulepreload" href="./_import/components/dom.515bfffe.js">
-<link rel="modulepreload" href="./_import/components/svg-core.7fbae578.js">
+<link rel="modulepreload" href="./_import/components/svg-core.dc0efe3d.js">
 <link rel="modulepreload" href="./_import/components/lines-shared.f2567c45.js">
-<link rel="modulepreload" href="./_import/components/territorial-shared.910eb4ca.js">
-<link rel="modulepreload" href="./_import/components/mirror-shared.7d6ad410.js">
+<link rel="modulepreload" href="./_import/components/territorial-shared.321f1b72.js">
+<link rel="modulepreload" href="./_import/components/mirror-shared.648d8c18.js">
 <meta name="robots" content="noindex, nofollow">
 <meta name="text-scale" content="scale">
 <script>(function(){var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}var isLocal=/^(127\.0\.0\.1|localhost)$/.test(location.hostname);if(!isLocal){var allowed=/^https:\/\/(www\.)?sociedad-desarrollo\.com(\/|$)/i;var ref=document.referrer||(location.ancestorOrigins&&location.ancestorOrigins[0])||"";if(!inFrame||(ref&&!allowed.test(ref))){location.replace("https://sociedad-desarrollo.com/observatorio-socioeconomico/");}}var p=new URLSearchParams(location.search);if(inFrame||p.get("embed")==="1"){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
@@ -46,10 +46,10 @@
 import {define} from "./_observablehq/client.bff5e309.js";
 import {registerFile} from "./_observablehq/stdlib.099e91c9.js";
 
-registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798627729498,"size":7491});
+registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798629654441,"size":7491});
 
 define({id: "15353708", inputs: ["FileAttachment","display"], outputs: ["portalHome","catalog"], body: async (FileAttachment,display) => {
-const {portalHome} = await import("./_import/components/index.fe248205.js");
+const {portalHome} = await import("./_import/components/index.40506bad.js");
 
 const catalog = await FileAttachment("./data/projects.json").json();
 
