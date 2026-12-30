@@ -6,34 +6,33 @@
 <meta name="generator" content="Observable Framework v1.13.4">
 <title>Portal de Datos · Sociedad de Desarrollo</title>
 
-<link rel="preload" as="style" href="./_import/style.195364d8.css">
-<link rel="stylesheet" type="text/css" href="./_import/style.195364d8.css">
+<link rel="preload" as="style" href="./_import/style.1f055bd0.css">
+<link rel="stylesheet" type="text/css" href="./_import/style.1f055bd0.css">
 <link rel="modulepreload" href="./_observablehq/client.bff5e309.js">
 <link rel="modulepreload" href="./_observablehq/runtime.13bc3751.js">
 <link rel="modulepreload" href="./_observablehq/stdlib.099e91c9.js">
-<link rel="modulepreload" href="./_import/components/index.40506bad.js">
-<link rel="modulepreload" href="./_import/components/deck.0c83dcc3.js">
+<link rel="modulepreload" href="./_import/components/index.2dd3b9cc.js">
+<link rel="modulepreload" href="./_import/components/deck.8778a9a3.js">
 <link rel="modulepreload" href="./_import/components/stats.7f12c366.js">
-<link rel="modulepreload" href="./_import/components/ui.63b4a3c4.js">
-<link rel="modulepreload" href="./_import/components/kpi.005a91d0.js">
-<link rel="modulepreload" href="./_import/components/bars.0f59ff90.js">
-<link rel="modulepreload" href="./_import/components/lines.d4d37535.js">
-<link rel="modulepreload" href="./_import/components/lines-evolution.c8d17781.js">
-<link rel="modulepreload" href="./_import/components/distributions.5155fb1e.js">
-<link rel="modulepreload" href="./_import/components/nested-circles.d8629896.js">
-<link rel="modulepreload" href="./_import/components/pyramid.296f0da1.js">
-<link rel="modulepreload" href="./_import/components/cards.9a3727db.js">
-<link rel="modulepreload" href="./_import/components/observatorio-views.6fb5b569.js">
-<link rel="modulepreload" href="./_import/components/territorial-views.391b5792.js">
-<link rel="modulepreload" href="./_import/components/crossfilter-mirror.1e521fd5.js">
-<link rel="modulepreload" href="./_import/components/ranking-explorer.20cb3d4f.js">
+<link rel="modulepreload" href="./_import/components/ui.8856e4b7.js">
+<link rel="modulepreload" href="./_import/components/kpi.e80a5294.js">
+<link rel="modulepreload" href="./_import/components/bars.43674417.js">
+<link rel="modulepreload" href="./_import/components/lines.fc9cb464.js">
+<link rel="modulepreload" href="./_import/components/lines-evolution.359353fa.js">
+<link rel="modulepreload" href="./_import/components/distributions.17ee5c02.js">
+<link rel="modulepreload" href="./_import/components/nested-circles.20e1d223.js">
+<link rel="modulepreload" href="./_import/components/pyramid.903e7e61.js">
+<link rel="modulepreload" href="./_import/components/cards.852daa28.js">
+<link rel="modulepreload" href="./_import/components/observatorio-views.1298e3f7.js">
+<link rel="modulepreload" href="./_import/components/territorial-views.5ef1058e.js">
+<link rel="modulepreload" href="./_import/components/crossfilter-mirror.e8c8a5eb.js">
+<link rel="modulepreload" href="./_import/components/ranking-explorer.89969ef1.js">
 <link rel="modulepreload" href="./_import/components/embed.10ae5c43.js">
-<link rel="modulepreload" href="./_import/components/theme.b3aea094.js">
-<link rel="modulepreload" href="./_import/components/dom.515bfffe.js">
-<link rel="modulepreload" href="./_import/components/svg-core.dc0efe3d.js">
-<link rel="modulepreload" href="./_import/components/lines-shared.f2567c45.js">
-<link rel="modulepreload" href="./_import/components/territorial-shared.321f1b72.js">
-<link rel="modulepreload" href="./_import/components/mirror-shared.648d8c18.js">
+<link rel="modulepreload" href="./_import/components/theme.aa3fd86f.js">
+<link rel="modulepreload" href="./_import/components/dom.a018970d.js">
+<link rel="modulepreload" href="./_import/components/svg-core.9e4eb3a2.js">
+<link rel="modulepreload" href="./_import/components/lines-shared.3567b6c7.js">
+<link rel="modulepreload" href="./_import/components/mirror-shared.44053d37.js">
 <meta name="robots" content="noindex, nofollow">
 <meta name="text-scale" content="scale">
 <script>(function(){var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}var isLocal=/^(127\.0\.0\.1|localhost)$/.test(location.hostname);if(!isLocal){var allowed=/^https:\/\/(www\.)?sociedad-desarrollo\.com(\/|$)/i;var ref=document.referrer||(location.ancestorOrigins&&location.ancestorOrigins[0])||"";if(!inFrame||(ref&&!allowed.test(ref))){location.replace("https://sociedad-desarrollo.com/observatorio-socioeconomico/");}}var p=new URLSearchParams(location.search);if(inFrame||p.get("embed")==="1"){document.documentElement.dataset.embed="true";}if(false){document.documentElement.dataset.preview="true";}window.__PORTAL_BASE__="/observatorio/";window.__PORTAL_AUDIENCE__="public";window.__PORTAL_PREVIEW__=false;})();</script>
@@ -46,10 +45,10 @@
 import {define} from "./_observablehq/client.bff5e309.js";
 import {registerFile} from "./_observablehq/stdlib.099e91c9.js";
 
-registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798630057948,"size":7491});
+registerFile("./data/projects.json", {"name":"./data/projects.json","mimeType":"application/json","path":"./_file/data/projects.8c9db16a.json","lastModified":1798636560435,"size":7491});
 
 define({id: "15353708", inputs: ["FileAttachment","display"], outputs: ["portalHome","catalog"], body: async (FileAttachment,display) => {
-const {portalHome} = await import("./_import/components/index.40506bad.js");
+const {portalHome} = await import("./_import/components/index.2dd3b9cc.js");
 
 const catalog = await FileAttachment("./data/projects.json").json();
 
