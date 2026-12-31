@@ -1,0 +1,15 @@
+import { FileAttachment } from "../../../_observablehq/stdlib.099e91c9.js";
+
+export const PERIOD_LOADERS = {
+  "2026-11": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-11.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-11.615437eb.json","lastModified":1798711424044,"size":142511}, import.meta.url).json(),
+  "2026-10": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-10.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-10.b14c93f7.json","lastModified":1798711424043,"size":143774}, import.meta.url).json(),
+  "2026-T3": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-T3.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-T3.e3d02ae2.json","lastModified":1798711424043,"size":150473}, import.meta.url).json(),
+  "2026-09": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-09.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-09.d96db8d4.json","lastModified":1798711424044,"size":142561}, import.meta.url).json(),
+  "2026-08": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-08.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-08.e08dc7a5.json","lastModified":1798711424044,"size":142026}, import.meta.url).json(),
+  "2026-07": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-07.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-07.3dd817bc.json","lastModified":1798711424044,"size":143402}, import.meta.url).json(),
+  "2026-T2": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-T2.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-T2.c626611c.json","lastModified":1798711424043,"size":148474}, import.meta.url).json(),
+  "2026-06": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-06.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-06.6f398a93.json","lastModified":1798711424044,"size":142211}, import.meta.url).json(),
+  "2026-05": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-05.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-05.ebe930a0.json","lastModified":1798711424044,"size":141255}, import.meta.url).json(),
+  "2026-04": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-04.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-04.591d5362.json","lastModified":1798711424043,"size":140317}, import.meta.url).json(),
+  "2026-03": () => FileAttachment({"name":"../../../data/mercado-laboral/periods/2026-03.json","mimeType":"application/json","path":"../../../_file/data/mercado-laboral/periods/2026-03.cb1fb0ee.json","lastModified":1798711424044,"size":142701}, import.meta.url).json(),
+};
